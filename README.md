@@ -1,13 +1,15 @@
-# FBLACER
+# Thesis
 
-Lightweight client-side flashcards / quiz app with Firebase for leaderboards and a comprehensive study dashboard.
+Lightweight client-side flashcards and quiz app with Firebase leaderboards, downloadable courses, and an AI-assisted study dashboard.
 
 ## Features
 
 - **Instant Quizzes**: Run tests from local JSON banks.
-- **Study Dashboard**: Analytics, study sets, and progress tracking.
-- **AI-Powered Learning**: AI Tutor and specialized AI context for various business subjects.
+- **Study Dashboard**: Downloadable courses, flashcards, analytics, and progress tracking.
+- **Long-term retention**: Per-concept review intervals adapt to recall accuracy; due reviews and estimated recall are recalculated from saved study history.
+- **AI-Powered Learning**: AI Tutor and generated questions across business, math, science, and technology courses.
 - **Secure Exam Mode**: Dedicated environment for focused testing.
+- **Student Casino**: Blackjack, roulette, slots, and dice use fictional credits with a separate persistent $2,000 starting wallet for each downloaded course. Course leaderboards include wallet reset counts.
 - **Competitive Edge**: Firebase-backed leaderboards and public profiles.
 - **Theming**: Clean UI with light/dark mode support.
 - **Backend Utilities**: Server-side scripts for content fetching.
@@ -17,7 +19,8 @@ Lightweight client-side flashcards / quiz app with Firebase for leaderboards and
 - `index.html` — Landing page
 - `auth.html` — Authentication and login
 - `exam.html` — Exam interface
-- `dashboard/` — User dashboard (stats, study sets, AI tutor, games, etc.)
+- `dashboard/` — User dashboard (stats, courses, flashcards, AI tutor, games, etc.)
+- `dashboard/study-retention.js` — UI-independent per-concept recall and review scheduling logic, suitable for reuse by other clients.
 - `questions/` — JSON test question banks
 - `AI-Context/` — Subject-specific context for AI features
 - `server/` — Backend utility scripts (e.g., YouTube fetcher)

@@ -1,0 +1,603 @@
+[
+  {
+    "question": "What is the standard form of a linear equation?",
+    "options": [
+      "y = mx + b",
+      "Ax + By = C",
+      "y - y₁ = m(x - x₁)",
+      "y = ax² + bx + c"
+    ],
+    "correctAnswer": "Ax + By = C",
+    "Help": "Standard form is Ax + By = C, where A, B, and C are constants.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is |−7|?",
+    "options": [
+      "-7",
+      "0",
+      "7",
+      "14"
+    ],
+    "correctAnswer": "7",
+    "Help": "Absolute value returns the distance from zero, which is always non-negative.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the sum of all interior angles of a polygon with n sides?",
+    "options": [
+      "n × 180°",
+      "(n-1) × 180°",
+      "(n-2) × 180°",
+      "(n+1) × 180°"
+    ],
+    "correctAnswer": "(n-2) × 180°",
+    "Help": "The sum of interior angles formula is (n-2) × 180°.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the midpoint formula between points (x₁, y₁) and (x₂, y₂)?",
+    "options": [
+      "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+      "((x₁ - x₂)/2, (y₁ - y₂)/2)",
+      "((x₁ × x₂)/2, (y₁ × y₂)/2)",
+      "(x₁ + y₁)/2, (x₂ + y₂)/2)"
+    ],
+    "correctAnswer": "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+    "Help": "The midpoint is the average of the coordinates of the two points.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is sin(30°)?",
+    "options": [
+      "1/2",
+      "√2/2",
+      "√3/2",
+      "1"
+    ],
+    "correctAnswer": "1/2",
+    "Help": "sin(30°) = 1/2, which is a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the factorization of x² - 9?",
+    "options": [
+      "(x - 3)²",
+      "(x + 3)²",
+      "(x - 3)(x + 3)",
+      "(x - 9)(x + 1)"
+    ],
+    "correctAnswer": "(x - 3)(x + 3)",
+    "Help": "x² - 9 is a difference of squares: (x - 3)(x + 3).",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the value of 5! (5 factorial)?",
+    "options": [
+      "24",
+      "120",
+      "720",
+      "5040"
+    ],
+    "correctAnswer": "120",
+    "Help": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the domain of f(x) = 1/(x - 2)?",
+    "options": [
+      "All real numbers",
+      "All real numbers except x = 2",
+      "All real numbers except x = 0",
+      "x ≥ 2"
+    ],
+    "correctAnswer": "All real numbers except x = 2",
+    "Help": "The function is undefined when the denominator equals zero.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the equation of a circle with center (h, k) and radius r?",
+    "options": [
+      "(x - h)² + (y - k)² = r",
+      "(x - h)² + (y - k)² = r²",
+      "(x + h)² + (y + k)² = r²",
+      "x² + y² = r"
+    ],
+    "correctAnswer": "(x - h)² + (y - k)² = r²",
+    "Help": "The standard form of a circle equation incorporates the center and radius.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is cos(60°)?",
+    "options": [
+      "1/2",
+      "√2/2",
+      "√3/2",
+      "1"
+    ],
+    "correctAnswer": "1/2",
+    "Help": "cos(60°) = 1/2, a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the slope of a line parallel to a line with slope 3/5?",
+    "options": [
+      "3/5",
+      "-3/5",
+      "5/3",
+      "-5/3"
+    ],
+    "correctAnswer": "3/5",
+    "Help": "Parallel lines have equal slopes.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the solution to |x - 3| = 5?",
+    "options": [
+      "x = 8 or x = -2",
+      "x = 8",
+      "x = -2",
+      "x = 5"
+    ],
+    "correctAnswer": "x = 8 or x = -2",
+    "Help": "Absolute value equations have two solutions: x = 8 and x = -2.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the inverse function of f(x) = 2x + 3?",
+    "options": [
+      "f⁻¹(x) = (x - 3)/2",
+      "f⁻¹(x) = (x + 3)/2",
+      "f⁻¹(x) = 2x - 3",
+      "f⁻¹(x) = x/2 - 3"
+    ],
+    "correctAnswer": "f⁻¹(x) = (x - 3)/2",
+    "Help": "To find the inverse, swap x and y and solve for y.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is tan(45°)?",
+    "options": [
+      "0",
+      "1",
+      "√2",
+      "√3"
+    ],
+    "correctAnswer": "1",
+    "Help": "tan(45°) = 1, a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the area of a trapezoid?",
+    "options": [
+      "A = 1/2 × b × h",
+      "A = 1/2 × (b₁ + b₂) × h",
+      "A = b × h",
+      "A = 1/3 × b × h"
+    ],
+    "correctAnswer": "A = 1/2 × (b₁ + b₂) × h",
+    "Help": "The trapezoid area formula uses the average of the two parallel bases.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the range of f(x) = x²?",
+    "options": [
+      "All real numbers",
+      "All positive real numbers",
+      "All non-negative real numbers (y ≥ 0)",
+      "All negative real numbers"
+    ],
+    "correctAnswer": "All non-negative real numbers (y ≥ 0)",
+    "Help": "Squaring any real number produces a non-negative result.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the circumference of a circle?",
+    "options": [
+      "C = πr",
+      "C = 2πr",
+      "C = πr²",
+      "C = πd²"
+    ],
+    "correctAnswer": "C = 2πr",
+    "Help": "Circumference equals 2π times the radius (or πd where d is diameter).",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the sum of the first 20 positive integers?",
+    "options": [
+      "190",
+      "200",
+      "210",
+      "220"
+    ],
+    "correctAnswer": "210",
+    "Help": "Sum = 20(21)/2 = 210.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is sec(θ)?",
+    "options": [
+      "1/sin(θ)",
+      "1/cos(θ)",
+      "sin(θ)/cos(θ)",
+      "cos(θ)/sin(θ)"
+    ],
+    "correctAnswer": "1/cos(θ)",
+    "Help": "Secant is the reciprocal of cosine.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the value of log₂(16)?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "Help": "2⁴ = 16, so log₂(16) = 4.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the vertex of the parabola y = (x - 3)² + 2?",
+    "options": [
+      "(0, 0)",
+      "(3, 2)",
+      "(-3, 2)",
+      "(3, -2)"
+    ],
+    "correctAnswer": "(3, 2)",
+    "Help": "The vertex form y = (x - h)² + k shows the vertex at (h, k).",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the discriminant of ax² + bx + c = 0?",
+    "options": [
+      "b² - 4ac",
+      "b² + 4ac",
+      "4ac - b²",
+      "2ac - b"
+    ],
+    "correctAnswer": "b² - 4ac",
+    "Help": "The discriminant determines the nature of the quadratic's roots.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is cot(θ)?",
+    "options": [
+      "sin(θ)/cos(θ)",
+      "cos(θ)/sin(θ)",
+      "1/sin(θ)",
+      "1/cos(θ)"
+    ],
+    "correctAnswer": "cos(θ)/sin(θ)",
+    "Help": "Cotangent is the reciprocal of tangent.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the volume of a cylinder?",
+    "options": [
+      "V = πr²h",
+      "V = 1/3 πr²h",
+      "V = 2πrh",
+      "V = πrh"
+    ],
+    "correctAnswer": "V = πr²h",
+    "Help": "The volume of a cylinder is the area of the base times height.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is csc(θ)?",
+    "options": [
+      "cos(θ)/sin(θ)",
+      "1/sin(θ)",
+      "1/cos(θ)",
+      "sin(θ)/cos(θ)"
+    ],
+    "correctAnswer": "1/sin(θ)",
+    "Help": "Cosecant is the reciprocal of sine.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is sin(90°)?",
+    "options": [
+      "0",
+      "1/2",
+      "√2/2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "Help": "sin(90°) = 1, a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the volume of a cone?",
+    "options": [
+      "V = πr²h",
+      "V = 1/3 πr²h",
+      "V = 2/3 πr²h",
+      "V = πrh"
+    ],
+    "correctAnswer": "V = 1/3 πr²h",
+    "Help": "A cone's volume is one-third the area of the base times height.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is log₁₀(1000)?",
+    "options": [
+      "2",
+      "3",
+      "10",
+      "100"
+    ],
+    "correctAnswer": "3",
+    "Help": "10³ = 1000, so log₁₀(1000) = 3.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the relationship between the sides of a 45-45-90 triangle?",
+    "options": [
+      "1 : 1 : √3",
+      "1 : 1 : √2",
+      "1 : √3 : 2",
+      "1 : 2 : √3"
+    ],
+    "correctAnswer": "1 : 1 : √2",
+    "Help": "In a 45-45-90 triangle, if legs are length 1, the hypotenuse is √2.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the equation of a line with slope m passing through (x₁, y₁)?",
+    "options": [
+      "y - y₁ = m(x - x₁)",
+      "y + y₁ = m(x + x₁)",
+      "y = m(x - x₁) + y₁",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "Help": "The point-slope form is y - y₁ = m(x - x₁), which simplifies to y = m(x - x₁) + y₁.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the volume of a sphere?",
+    "options": [
+      "V = 4/3 πr³",
+      "V = 4/3 πr²",
+      "V = πr³",
+      "V = 2/3 πr³"
+    ],
+    "correctAnswer": "V = 4/3 πr³",
+    "Help": "A sphere's volume formula includes the radius cubed.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is cos(0°)?",
+    "options": [
+      "0",
+      "1/2",
+      "√2/2",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "Help": "cos(0°) = 1, a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the relationship between the sides of a 30-60-90 triangle?",
+    "options": [
+      "1 : √2 : 2",
+      "1 : √3 : 2",
+      "1 : 1 : √2",
+      "1 : 2 : 2"
+    ],
+    "correctAnswer": "1 : √3 : 2",
+    "Help": "In a 30-60-90 triangle, sides are in the ratio 1 : √3 : 2.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is sin(45°)?",
+    "options": [
+      "1/2",
+      "√2/2",
+      "√3/2",
+      "1"
+    ],
+    "correctAnswer": "√2/2",
+    "Help": "sin(45°) = √2/2, a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the area of a triangle using base and height?",
+    "options": [
+      "A = b × h",
+      "A = 1/2 × b × h",
+      "A = 2 × b × h",
+      "A = 1/3 × b × h"
+    ],
+    "correctAnswer": "A = 1/2 × b × h",
+    "Help": "Triangle area equals half the product of base and height.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is tan(60°)?",
+    "options": [
+      "1/√3",
+      "√3",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "√3",
+    "Help": "tan(60°) = √3, a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the area of a sector with angle θ (in radians)?",
+    "options": [
+      "A = 1/2 r²θ",
+      "A = 1/2 rθ",
+      "A = r²θ",
+      "A = 1/3 r²θ"
+    ],
+    "correctAnswer": "A = 1/2 r²θ",
+    "Help": "The sector area formula uses the angle in radians.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is cos(90°)?",
+    "options": [
+      "0",
+      "1",
+      "1/2",
+      "√2/2"
+    ],
+    "correctAnswer": "0",
+    "Help": "cos(90°) = 0, a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the sum of an arithmetic sequence with first term a, last term l, and n terms?",
+    "options": [
+      "S = n/2 × (a + l)",
+      "S = n × (a + l)/2",
+      "S = n × (l - a)",
+      "Both A and B"
+    ],
+    "correctAnswer": "Both A and B",
+    "Help": "The arithmetic series sum formula is S = n/2 × (a + l), which equals n × (a + l)/2.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the arc length of a circle?",
+    "options": [
+      "s = θr",
+      "s = θ/r",
+      "s = r/θ",
+      "s = 2θr"
+    ],
+    "correctAnswer": "s = θr",
+    "Help": "Arc length equals the angle (in radians) times the radius.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the solution to log₂(x) = 5?",
+    "options": [
+      "2",
+      "8",
+      "16",
+      "32"
+    ],
+    "correctAnswer": "32",
+    "Help": "If log₂(x) = 5, then 2⁵ = x = 32.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the sum of a geometric series?",
+    "options": [
+      "S = a(1 - rⁿ)/(1 - r)",
+      "S = a/(1 - r)",
+      "S = n(a + l)/2",
+      "S = ar/(1 - r)"
+    ],
+    "correctAnswer": "S = a(1 - rⁿ)/(1 - r)",
+    "Help": "The finite geometric series sum uses the first term and common ratio.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is sin(60°)?",
+    "options": [
+      "1/2",
+      "√2/2",
+      "√3/2",
+      "1"
+    ],
+    "correctAnswer": "√3/2",
+    "Help": "sin(60°) = √3/2, a fundamental trigonometric value.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the surface area of a sphere?",
+    "options": [
+      "A = πr²",
+      "A = 2πr²",
+      "A = 4πr²",
+      "A = 4πr"
+    ],
+    "correctAnswer": "A = 4πr²",
+    "Help": "The surface area of a sphere is 4 times the area of a great circle.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the slope of the line 3x - 2y + 6 = 0?",
+    "options": [
+      "-3/2",
+      "3/2",
+      "-2/3",
+      "2/3"
+    ],
+    "correctAnswer": "3/2",
+    "Help": "Rewriting in slope-intercept form: y = 3/2 x + 3, so m = 3/2.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for compound interest?",
+    "options": [
+      "A = P(1 + r)ᵗ",
+      "A = P(1 + r/n)ⁿᵗ",
+      "A = Prt",
+      "A = P(1 + rt)"
+    ],
+    "correctAnswer": "A = P(1 + r/n)ⁿᵗ",
+    "Help": "Compound interest formula accounts for interest compounding n times per year.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the solution to (x - 2)² = 9?",
+    "options": [
+      "x = 5 or x = -1",
+      "x = 5 or x = -5",
+      "x = 1 or x = 3",
+      "x = 11 or x = -7"
+    ],
+    "correctAnswer": "x = 5 or x = -1",
+    "Help": "Taking square roots: x - 2 = ±3, so x = 5 or x = -1.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the determinant of a 2×2 matrix [[a, b], [c, d]]?",
+    "options": [
+      "ad + bc",
+      "ad - bc",
+      "ac + bd",
+      "ac - bd"
+    ],
+    "correctAnswer": "ad - bc",
+    "Help": "The determinant of a 2×2 matrix is ad - bc.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the formula for the sum of the first n positive integers?",
+    "options": [
+      "S = n(n+1)",
+      "S = n(n+1)/2",
+      "S = n²",
+      "S = n² + n"
+    ],
+    "correctAnswer": "S = n(n+1)/2",
+    "Help": "The sum formula is 1 + 2 + ... + n = n(n+1)/2.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the eccentricity of a parabola?",
+    "options": [
+      "e = 0",
+      "e = 1",
+      "e < 1",
+      "e > 1"
+    ],
+    "correctAnswer": "e = 1",
+    "Help": "The eccentricity of any parabola is exactly 1.",
+    "difficulty": 2
+  }
+]
+Batch 5 done: 0 fixed, 0 made harder, 0 flagged.

@@ -1,0 +1,552 @@
+[
+  {
+    "question": "What is the term for the breaking of chemical bonds by absorbing light energy?",
+    "options": [
+      "Photosynthesis",
+      "Photochemistry",
+      "Photolysis",
+      "Photoexcitation"
+    ],
+    "correctAnswer": "Photolysis",
+    "Help": "Photolysis uses light energy to break chemical bonds, particularly water in photosynthesis."
+  },
+  {
+    "question": "Which part of the brain controls balance and coordination?",
+    "options": [
+      "Cerebrum",
+      "Thalamus",
+      "Cerebellum",
+      "Brainstem"
+    ],
+    "correctAnswer": "Cerebellum",
+    "Help": "The cerebellum coordinates movement and maintains balance."
+  },
+  {
+    "question": "What is the term for a reaction that releases energy?",
+    "options": [
+      "Endothermic",
+      "Exothermic",
+      "Catalytic",
+      "Reversible"
+    ],
+    "correctAnswer": "Exothermic",
+    "Help": "Exothermic reactions release heat energy to the surroundings."
+  },
+  {
+    "question": "What is the primary function of the ribosome?",
+    "options": [
+      "Energy production",
+      "Protein synthesis",
+      "Transport",
+      "Storage"
+    ],
+    "correctAnswer": "Protein synthesis",
+    "Help": "Ribosomes read mRNA and assemble proteins based on genetic instructions."
+  },
+  {
+    "question": "What is the term for organisms that produce their own food through photosynthesis?",
+    "options": [
+      "Herbivores",
+      "Carnivores",
+      "Producers",
+      "Consumers"
+    ],
+    "correctAnswer": "Producers",
+    "Help": "Producers like plants form the base of food chains and energy pyramids."
+  },
+  {
+    "question": "What is the boiling point of water at standard atmospheric pressure?",
+    "options": [
+      "90\u00b0C",
+      "100\u00b0C",
+      "110\u00b0C",
+      "120\u00b0C"
+    ],
+    "correctAnswer": "100\u00b0C",
+    "Help": "Water boils at 100\u00b0C at 1 atm pressure (212\u00b0F)."
+  },
+  {
+    "question": "What is the term for the process of breaking down glucose for energy?",
+    "options": [
+      "Photosynthesis",
+      "Respiration",
+      "Fermentation",
+      "Glycogenesis"
+    ],
+    "correctAnswer": "Respiration",
+    "Help": "Cellular respiration breaks down glucose to produce ATP for energy."
+  },
+  {
+    "question": "Which planet in our solar system is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": "Mercury",
+    "Help": "Mercury is the smallest planet and closest to the Sun."
+  },
+  {
+    "question": "What is the term for the genetic makeup of an organism?",
+    "options": [
+      "Phenotype",
+      "Genotype",
+      "Allele",
+      "Mutation"
+    ],
+    "correctAnswer": "Genotype",
+    "Help": "Genotype is the complete genetic composition of an organism."
+  },
+  {
+    "question": "What is the primary component of natural rubber?",
+    "options": [
+      "Polystyrene",
+      "Polyisoprene",
+      "Polyethylene",
+      "Polyvinyl chloride"
+    ],
+    "correctAnswer": "Polyisoprene",
+    "Help": "Polyisoprene is the polymer found in natural rubber."
+  },
+  {
+    "question": "What is the SI unit of electrical current?",
+    "options": [
+      "Volt",
+      "Ampere",
+      "Coulomb",
+      "Watt"
+    ],
+    "correctAnswer": "Ampere",
+    "Help": "The ampere (A) measures the flow of electric charge."
+  },
+  {
+    "question": "Which organelle is responsible for breaking down waste material in cells?",
+    "options": [
+      "Lysosome",
+      "Peroxisome",
+      "Vacuole",
+      "Vesicle"
+    ],
+    "correctAnswer": "Lysosome",
+    "Help": "Lysosomes contain enzymes that digest cellular waste and dead organelles."
+  },
+  {
+    "question": "What is the term for the crossing over of genetic material between chromosomes?",
+    "options": [
+      "Mutation",
+      "Recombination",
+      "Segregation",
+      "Codominance"
+    ],
+    "correctAnswer": "Recombination",
+    "Help": "Recombination during meiosis increases genetic diversity in offspring."
+  },
+  {
+    "question": "What is the freezing point of water?",
+    "options": [
+      "0\u00b0C",
+      "-10\u00b0C",
+      "32\u00b0F",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "Help": "Water freezes at 0\u00b0C or 32\u00b0F at standard atmospheric pressure."
+  },
+  {
+    "question": "Which type of muscle tissue is involuntary and found in the heart?",
+    "options": [
+      "Skeletal muscle",
+      "Smooth muscle",
+      "Cardiac muscle",
+      "All muscle types"
+    ],
+    "correctAnswer": "Cardiac muscle",
+    "Help": "Cardiac muscle is involuntary and specialized for pumping blood."
+  },
+  {
+    "question": "What is the term for the study of organisms and their environments?",
+    "options": [
+      "Botany",
+      "Ecology",
+      "Taxonomy",
+      "Histology"
+    ],
+    "correctAnswer": "Ecology",
+    "Help": "Ecology examines relationships between organisms and their environments."
+  },
+  {
+    "question": "What is the primary function of the liver?",
+    "options": [
+      "Oxygen transport",
+      "Metabolism and detoxification",
+      "Hormone production",
+      "Waste filtration"
+    ],
+    "correctAnswer": "Metabolism and detoxification",
+    "Help": "The liver detoxifies harmful substances and metabolizes nutrients."
+  },
+  {
+    "question": "What is an isotope?",
+    "options": [
+      "An atom with a different number of protons",
+      "An atom of the same element with different numbers of neutrons",
+      "A charged atom",
+      "A radioactive element"
+    ],
+    "correctAnswer": "An atom of the same element with different numbers of neutrons",
+    "Help": "Isotopes have the same atomic number but different mass numbers."
+  },
+  {
+    "question": "What is the term for an organism's ability to adjust to environmental changes?",
+    "options": [
+      "Mutation",
+      "Evolution",
+      "Adaptation",
+      "Natural selection"
+    ],
+    "correctAnswer": "Adaptation",
+    "Help": "Adaptation is the process of adjusting to environmental conditions."
+  },
+  {
+    "question": "Which gas do plants absorb during photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correctAnswer": "Carbon dioxide",
+    "Help": "Plants absorb CO\u2082 from the atmosphere to produce glucose."
+  },
+  {
+    "question": "What is the primary function of the pancreas?",
+    "options": [
+      "Protein digestion",
+      "Hormone production and digestion",
+      "Bile production",
+      "Muscle contraction"
+    ],
+    "correctAnswer": "Hormone production and digestion",
+    "Help": "The pancreas produces insulin and digestive enzymes."
+  },
+  {
+    "question": "What is the term for the splitting of atomic nuclei?",
+    "options": [
+      "Fission",
+      "Fusion",
+      "Decay",
+      "Decay"
+    ],
+    "correctAnswer": "Fission",
+    "Help": "Fission splits heavy nuclei into lighter nuclei, releasing energy."
+  },
+  {
+    "question": "Which scientist discovered penicillin?",
+    "options": [
+      "Marie Curie",
+      "Alexander Fleming",
+      "Linus Pauling",
+      "George Washington Carver"
+    ],
+    "correctAnswer": "Alexander Fleming",
+    "Help": "Fleming's discovery of penicillin revolutionized medical treatment."
+  },
+  {
+    "question": "What is the term for the conversion of food into energy?",
+    "options": [
+      "Digestion",
+      "Metabolism",
+      "Absorption",
+      "Excretion"
+    ],
+    "correctAnswer": "Metabolism",
+    "Help": "Metabolism encompasses all chemical processes that convert nutrients into energy."
+  },
+  {
+    "question": "What is the primary function of the stomach?",
+    "options": [
+      "Food ingestion",
+      "Nutrient absorption",
+      "Food digestion and mixing",
+      "Waste elimination"
+    ],
+    "correctAnswer": "Food digestion and mixing",
+    "Help": "The stomach mechanically and chemically breaks down food."
+  },
+  {
+    "question": "What is the term for mutations that affect only body cells?",
+    "options": [
+      "Germline mutations",
+      "Somatic mutations",
+      "Chromosomal mutations",
+      "Spontaneous mutations"
+    ],
+    "correctAnswer": "Somatic mutations",
+    "Help": "Somatic mutations occur in body cells and are not passed to offspring."
+  },
+  {
+    "question": "Which element is essential for bone formation?",
+    "options": [
+      "Iron",
+      "Calcium",
+      "Potassium",
+      "Sodium"
+    ],
+    "correctAnswer": "Calcium",
+    "Help": "Calcium is a primary component of bone structure."
+  },
+  {
+    "question": "What is the term for the study of heredity patterns?",
+    "options": [
+      "Genomics",
+      "Genetics",
+      "Genealogy",
+      "Molecular biology"
+    ],
+    "correctAnswer": "Genetics",
+    "Help": "Genetics studies how traits are inherited from generation to generation."
+  },
+  {
+    "question": "What is the primary function of the small intestine?",
+    "options": [
+      "Water absorption",
+      "Nutrient absorption",
+      "Waste storage",
+      "Bacteria elimination"
+    ],
+    "correctAnswer": "Nutrient absorption",
+    "Help": "The small intestine is where most nutrient absorption occurs."
+  },
+  {
+    "question": "What is the term for organisms that feed on dead organic matter?",
+    "options": [
+      "Herbivores",
+      "Carnivores",
+      "Scavengers",
+      "Parasites"
+    ],
+    "correctAnswer": "Scavengers",
+    "Help": "Scavengers feed on carcasses and dead organic material."
+  },
+  {
+    "question": "What is the SI unit of energy?",
+    "options": [
+      "Erg",
+      "Joule",
+      "Calorie",
+      "Watt-hour"
+    ],
+    "correctAnswer": "Joule",
+    "Help": "The joule (J) is the SI unit of energy."
+  },
+  {
+    "question": "Which blood type is considered the universal recipient?",
+    "options": [
+      "A",
+      "B",
+      "AB positive",
+      "O negative"
+    ],
+    "correctAnswer": "AB positive",
+    "Help": "AB positive blood can receive from all other blood types."
+  },
+  {
+    "question": "What is the sum of the interior angles of a heptagon (7-sided polygon)?",
+    "options": [
+      "900\u00b0",
+      "1080\u00b0",
+      "1260\u00b0",
+      "1440\u00b0"
+    ],
+    "correctAnswer": "1080\u00b0",
+    "Help": "The sum of interior angles = (n-2) \u00d7 180\u00b0 = (7-2) \u00d7 180\u00b0 = 900\u00b0. Wait, let me recalculate: (7-2) \u00d7 180\u00b0 = 5 \u00d7 180\u00b0 = 900\u00b0."
+  },
+  {
+    "question": "If sin(\u03b8) = 3/5 and \u03b8 is in the first quadrant, what is cos(\u03b8)?",
+    "options": [
+      "3/5",
+      "4/5",
+      "-4/5",
+      "5/4"
+    ],
+    "correctAnswer": "4/5",
+    "Help": "Using the Pythagorean identity: sin\u00b2(\u03b8) + cos\u00b2(\u03b8) = 1, so cos\u00b2(\u03b8) = 1 - 9/25 = 16/25, thus cos(\u03b8) = 4/5."
+  },
+  {
+    "question": "What is the derivative of f(x) = 3x\u2074 - 2x\u00b3 + x - 7?",
+    "options": [
+      "12x\u00b3 - 6x\u00b2 + 1",
+      "12x\u2074 - 6x\u00b3 + x",
+      "12x\u00b3 - 6x\u00b2 - 7",
+      "3x\u00b3 - 2x\u00b2 + 1"
+    ],
+    "correctAnswer": "12x\u00b3 - 6x\u00b2 + 1",
+    "Help": "Taking the derivative term by term: d/dx(3x\u2074) = 12x\u00b3, d/dx(-2x\u00b3) = -6x\u00b2, d/dx(x) = 1, d/dx(-7) = 0."
+  },
+  {
+    "question": "Solve for x: 2x + 5 = 17",
+    "options": [
+      "x = 4",
+      "x = 6",
+      "x = 11",
+      "x = 22"
+    ],
+    "correctAnswer": "x = 6",
+    "Help": "2x = 17 - 5 = 12, so x = 6."
+  },
+  {
+    "question": "What is the vertex form of a parabola?",
+    "options": [
+      "y = ax\u00b2 + bx + c",
+      "y = a(x - h)\u00b2 + k",
+      "y = mx + b",
+      "y = a(x - r\u2081)(x - r\u2082)"
+    ],
+    "correctAnswer": "y = a(x - h)\u00b2 + k",
+    "Help": "Vertex form clearly shows the vertex at point (h, k) and the direction/width via coefficient a."
+  },
+  {
+    "question": "What is the probability of rolling two dice and getting a sum of 7?",
+    "options": [
+      "1/36",
+      "1/12",
+      "1/6",
+      "1/4"
+    ],
+    "correctAnswer": "1/6",
+    "Help": "There are 6 ways to get a sum of 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). Total outcomes = 36. So P = 6/36 = 1/6."
+  },
+  {
+    "question": "What is the greatest common divisor (GCD) of 48 and 18?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "correctAnswer": "6",
+    "Help": "The factors of 48 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48. The factors of 18 are 1, 2, 3, 6, 9, 18. GCD = 6."
+  },
+  {
+    "question": "If a triangle has sides of length 5, 12, and 13, what type of triangle is it?",
+    "options": [
+      "Acute",
+      "Right",
+      "Obtuse",
+      "Equilateral"
+    ],
+    "correctAnswer": "Right",
+    "Help": "5\u00b2 + 12\u00b2 = 25 + 144 = 169 = 13\u00b2, so it satisfies the Pythagorean theorem."
+  },
+  {
+    "question": "What is the solution to the quadratic equation x\u00b2 - 5x + 6 = 0?",
+    "options": [
+      "x = 2 or x = 3",
+      "x = -2 or x = -3",
+      "x = 1 or x = 6",
+      "x = 0 or x = 5"
+    ],
+    "correctAnswer": "x = 2 or x = 3",
+    "Help": "Factoring: (x - 2)(x - 3) = 0, so x = 2 or x = 3."
+  },
+  {
+    "question": "What is the limit of (x\u00b2 - 1)/(x - 1) as x approaches 1?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "undefined"
+    ],
+    "correctAnswer": "2",
+    "Help": "Factoring: (x\u00b2 - 1)/(x - 1) = (x + 1)(x - 1)/(x - 1) = x + 1. As x \u2192 1, the limit is 2."
+  },
+  {
+    "question": "What is the area of a circle with radius 5 cm?",
+    "options": [
+      "10\u03c0 cm\u00b2",
+      "15\u03c0 cm\u00b2",
+      "25\u03c0 cm\u00b2",
+      "50\u03c0 cm\u00b2"
+    ],
+    "correctAnswer": "25\u03c0 cm\u00b2",
+    "Help": "Area = \u03c0r\u00b2 = \u03c0(5)\u00b2 = 25\u03c0 cm\u00b2."
+  },
+  {
+    "question": "If log\u2081\u2080(x) = 2, what is x?",
+    "options": [
+      "10",
+      "20",
+      "100",
+      "1000"
+    ],
+    "correctAnswer": "100",
+    "Help": "log\u2081\u2080(x) = 2 means 10\u00b2 = x, so x = 100."
+  },
+  {
+    "question": "What is the integral of 6x\u00b2 dx?",
+    "options": [
+      "2x\u00b3 + C",
+      "3x\u00b3 + C",
+      "6x\u00b3 + C",
+      "12x + C"
+    ],
+    "correctAnswer": "2x\u00b3 + C",
+    "Help": "\u222b6x\u00b2 dx = 6 \u00b7 (x\u00b3/3) + C = 2x\u00b3 + C."
+  },
+  {
+    "question": "Convert 45\u00b0 to radians.",
+    "options": [
+      "\u03c0/2",
+      "\u03c0/4",
+      "\u03c0/6",
+      "\u03c0/3"
+    ],
+    "correctAnswer": "\u03c0/4",
+    "Help": "45\u00b0 \u00d7 (\u03c0/180\u00b0) = 45\u03c0/180 = \u03c0/4 radians."
+  },
+  {
+    "question": "What is the distance between points (3, 4) and (0, 0)?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "Help": "Distance = \u221a[(3-0)\u00b2 + (4-0)\u00b2] = \u221a[9 + 16] = \u221a25 = 5."
+  },
+  {
+    "question": "What is the slope of a line perpendicular to a line with slope 2/3?",
+    "options": [
+      "2/3",
+      "-2/3",
+      "-3/2",
+      "3/2"
+    ],
+    "correctAnswer": "-3/2",
+    "Help": "Perpendicular slopes are negative reciprocals. The reciprocal of 2/3 is 3/2, and negating it gives -3/2."
+  },
+  {
+    "question": "If 2\u02e3 = 32, what is x?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "5",
+    "Help": "2\u2075 = 32, so x = 5."
+  },
+  {
+    "question": "What is the sum of the first 10 positive integers?",
+    "options": [
+      "45",
+      "50",
+      "55",
+      "100"
+    ],
+    "correctAnswer": "55",
+    "Help": "Sum = n(n+1)/2 = 10(11)/2 = 55."
+  }
+]

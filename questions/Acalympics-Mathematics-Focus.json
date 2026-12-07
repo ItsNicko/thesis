@@ -1,0 +1,1311 @@
+{
+  "testName": "Acalympics Mathematics Focus",
+  "topics": [
+    {
+      "topic": "Mathematics",
+      "questions": [
+        {
+          "question": "If tan(theta) = 5/12 and theta is in the third quadrant, what is the exact value of sin(theta)?",
+          "options": [
+            "-5/13",
+            "12/13",
+            "-12/13",
+            "5/13"
+          ],
+          "correctAnswer": "-5/13",
+          "Help": "In QIII, sine is negative. Using a 5-12-13 right triangle, sin(theta) = opposite / hypotenuse = -5/13.",
+          "topic": "Trigonometry",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the third derivative of the polynomial function f(x) = 4x^3 - 5x^2 + 7x - 2?",
+          "options": [
+            "24",
+            "12x - 10",
+            "24x - 10",
+            "12"
+          ],
+          "correctAnswer": "24",
+          "Help": "First derivative is 12x^2 - 10x + 7, second derivative is 24x - 10, and third derivative is 24.",
+          "topic": "Calculus",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the remainder when the polynomial P(x) = x^3 - 4x^2 + x + 6 is divided by (x - 2)?",
+          "options": [
+            "0",
+            "4",
+            "-2",
+            "6"
+          ],
+          "correctAnswer": "0",
+          "Help": "By the Remainder Theorem, evaluate P(2): (2)^3 - 4(2)^2 + (2) + 6 = 8 - 16 + 2 + 6 = 0.",
+          "topic": "Polynomials",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the magnitude of the vector v = <-3, 4, -12> in three-dimensional space?",
+          "options": [
+            "13",
+            "14",
+            "sqrt(119)",
+            "15"
+          ],
+          "correctAnswer": "13",
+          "Help": "Magnitude is sqrt((-3)^2 + 4^2 + (-12)^2) = sqrt(9 + 16 + 144) = sqrt(169) = 13.",
+          "topic": "Vectors",
+          "difficulty": 2
+        },
+        {
+          "question": "If matrix A = [[2, 1], [5, 3]], what is the entry in the top-left position of its inverse matrix A^(-1)?",
+          "options": [
+            "3",
+            "-1",
+            "2",
+            "-3"
+          ],
+          "correctAnswer": "3",
+          "Help": "Determinant is (2)(3) - (1)(5) = 1. The inverse is [[3, -1], [-5, 2]], so the top-left entry is 3.",
+          "topic": "Matrices",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the limit of (sin 3x) / x as x approaches 0?",
+          "options": [
+            "3",
+            "1",
+            "0",
+            "1/3"
+          ],
+          "correctAnswer": "3",
+          "Help": "Using L'Hopital's rule or the standard limit property, the derivative of the numerator divided by the derivative of the denominator gives 3(cos 3x) / 1, which evaluates to 3 at x = 0.",
+          "topic": "Calculus",
+          "difficulty": 2
+        },
+        {
+          "question": "Find the critical points of the function f(x) = x^3 - 3x^2 - 9x + 5.",
+          "options": [
+            "x = -1 and x = 3",
+            "x = 1 and x = -3",
+            "x = 0 and x = 3",
+            "x = -1 and x = -3"
+          ],
+          "correctAnswer": "x = -1 and x = 3",
+          "Help": "Set the first derivative f'(x) = 3x^2 - 6x - 9 to zero and solve for x.",
+          "topic": "Calculus optimization",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the coefficient of x^3 in the binomial expansion of (2x + 3)^5?",
+          "options": [
+            "720",
+            "1080",
+            "360",
+            "540"
+          ],
+          "correctAnswer": "720",
+          "Help": "Use the binomial theorem term formula: C(5,3) * (2x)^3 * (3)^2 = 10 * 8 * 9 * x^3 = 720x^3.",
+          "topic": "Binomial theorem",
+          "difficulty": 2
+        },
+        {
+          "question": "Evaluate the indefinite integral of the function f(x) = 4x^3 - 2/x + e^x.",
+          "options": [
+            "x^4 - 2 ln|x| + e^x + C",
+            "12x^2 + 2/x^2 + e^x + C",
+            "x^4 - ln|x| + e^x + C",
+            "4x^4 - 2 ln|x| + e^x + C"
+          ],
+          "correctAnswer": "x^4 - 2 ln|x| + e^x + C",
+          "Help": "Integrate term by term: x^4 for 4x^3, -2 ln|x| for -2/x, and e^x for e^x.",
+          "topic": "Integration",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the solutions to the logarithmic equation log_3(x) + log_3(x - 6) = 3?",
+          "options": [
+            "9",
+            "3",
+            "6",
+            "12"
+          ],
+          "correctAnswer": "9",
+          "Help": "Combine logs to get x(x - 6) = 27, yielding x^2 - 6x - 27 = 0, which factors to (x - 9)(x + 3) = 0. Only x = 9 is valid.",
+          "topic": "Logarithmic equations",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the probability of drawing either a face card or a heart from a standard 52-card deck?",
+          "options": [
+            "4 / 13",
+            "25 / 52",
+            "11 / 26",
+            "4 / 52"
+          ],
+          "correctAnswer": "4 / 13",
+          "Help": "Add probabilities of drawing a heart (13/52) and a face card (12/52), then subtract the overlap of face cards that are hearts (3/52).",
+          "topic": "Probability theory",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the Cartesian equation corresponding to the polar equation r = 4 cos(theta)?",
+          "options": [
+            "x^2 + y^2 - 4x = 0",
+            "x^2 + y^2 - 4y = 0",
+            "(x - 2)^2 + y^2 = 2",
+            "x^2 + y^2 = 16"
+          ],
+          "correctAnswer": "x^2 + y^2 - 4x = 0",
+          "Help": "Multiply both sides by r to get r^2 = 4r cos(theta), then substitute r^2 = x^2 + y^2 and r cos(theta) = x.",
+          "topic": "Polar coordinates",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the infinite geometric series 12 - 4 + 4/3 - 4/9 + ...?",
+          "options": [
+            "9",
+            "8",
+            "6",
+            "9.5"
+          ],
+          "correctAnswer": "9",
+          "Help": "Use the infinite geometric sum formula S = a / (1 - r), where a = 12 and r = -1/3.",
+          "topic": "Geometric Series",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the roots of the quadratic equation 3x^2 - 12x + 7 = 0?",
+          "options": [
+            "3",
+            "4",
+            "7/3",
+            "12/5"
+          ],
+          "correctAnswer": "4",
+          "Help": "By Vieta's formulas, the sum of the roots is -b/a, which is -(-12)/3 = 4.",
+          "topic": "Quadratic Equations",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the coefficient of x^2 in the Taylor series expansion of f(x) = e^(2x) centered at x = 0?",
+          "options": [
+            "2",
+            "4",
+            "1",
+            "8/3"
+          ],
+          "correctAnswer": "2",
+          "Help": "The Taylor series for e^(2x) is 1 + 2x + (2x)^2/2! + ... Thus the coefficient of x^2 is 4/2 = 2.",
+          "topic": "Series Expansions",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the solution set for the inequality |2x - 3| < 5?",
+          "options": [
+            "(-1, 4)",
+            "(-4, 1)",
+            "(-infinity, -1) U (4, infinity)",
+            "(-1, 5)"
+          ],
+          "correctAnswer": "(-1, 4)",
+          "Help": "Rewrite the inequality as -5 < 2x - 3 < 5, add 3 to all parts, and divide by 2.",
+          "topic": "Inequalities",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the conjugate of the complex number z = 3 - 4i?",
+          "options": [
+            "-3 + 4i",
+            "3 + 4i",
+            "-3 - 4i",
+            "4 - 3i"
+          ],
+          "correctAnswer": "3 + 4i",
+          "Help": "The complex conjugate of a + bi is a - bi, so the conjugate of 3 - 4i is 3 + 4i.",
+          "topic": "Complex Numbers",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the coefficient of x^4 in the polynomial expansion of (x + 2)^6?",
+          "options": [
+            "160",
+            "240",
+            "60",
+            "480"
+          ],
+          "correctAnswer": "60",
+          "Help": "Using the Binomial Theorem, the term is C(6,2) * x^4 * 2^2 = 15 * x^4 * 4 = 60x^4.",
+          "topic": "Combinatorics and Algebra",
+          "difficulty": 2
+        },
+        {
+          "question": "If a matrix A has an inverse, what is the determinant of A^(-1) given that det(A) = 4?",
+          "options": [
+            "1/4",
+            "4",
+            "-4",
+            "1/16"
+          ],
+          "correctAnswer": "1/4",
+          "Help": "The determinant of the inverse of a matrix is the reciprocal of the matrix's determinant: det(A^(-1)) = 1 / det(A) = 1/4.",
+          "topic": "Linear Algebra",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the limit of (tan 4x) / x as x approaches 0?",
+          "options": [
+            "4",
+            "1",
+            "0",
+            "Infinity"
+          ],
+          "correctAnswer": "4",
+          "Help": "Use the standard trigonometric limit property or L'Hopital's Rule, yielding 4.",
+          "topic": "Trigonometric Limits",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the roots of the cubic equation 2x^3 - 8x^2 + 5x - 3 = 0?",
+          "options": [
+            "4",
+            "-4",
+            "2.5",
+            "1.5"
+          ],
+          "correctAnswer": "4",
+          "Help": "By Vieta's formulas, the sum of the roots equals -(-8)/2 = 4.",
+          "topic": "Vieta's Formulas",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the Cartesian equation corresponding to the polar equation r = 6 sin(theta)?",
+          "options": [
+            "x^2 + y^2 - 6y = 0",
+            "x^2 + y^2 - 6x = 0",
+            "x^2 + y^2 = 36",
+            "(x - 3)^2 + y^2 = 9"
+          ],
+          "correctAnswer": "x^2 + y^2 - 6y = 0",
+          "Help": "Multiply both sides by r to get r^2 = 6 r sin(theta), substituting r^2 = x^2 + y^2 and r sin(theta) = y.",
+          "topic": "Polar Coordinates",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the magnitude of the complex number z = 5 - 12i?",
+          "options": [
+            "7",
+            "13",
+            "17",
+            "169"
+          ],
+          "correctAnswer": "13",
+          "Help": "The magnitude of a complex number a + bi is sqrt(a^2 + b^2). Here, sqrt(5^2 + (-12)^2) = sqrt(25 + 144) = sqrt(169) = 13.",
+          "topic": "Complex Numbers",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the limit of (1 - cos(x)) / x as x approaches 0?",
+          "options": [
+            "0",
+            "1/2",
+            "1",
+            "Does not exist"
+          ],
+          "correctAnswer": "0",
+          "Help": "Applying L'Hopital's Rule or standard trigonometric limits, the derivative of the numerator is sin(x) and denominator is 1, yielding sin(0)/1 = 0.",
+          "topic": "Trigonometric Limits",
+          "difficulty": 2
+        },
+        {
+          "question": "Evaluate the definite integral from 1 to 3 of 2x dx.",
+          "options": [
+            "4",
+            "8",
+            "12",
+            "16"
+          ],
+          "correctAnswer": "8",
+          "Help": "The antiderivative of 2x is x^2. Evaluating from 1 to 3 gives 3^2 - 1^2 = 9 - 1 = 8.",
+          "topic": "Definite Integrals",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the slope of the asymptotic lines for the hyperbola given by the equation (x^2)/16 - (y^2)/9 = 1?",
+          "options": [
+            "plus or minus 4/3",
+            "plus or minus 3/4",
+            "plus or minus 9/16",
+            "plus or minus 16/9"
+          ],
+          "correctAnswer": "plus or minus 3/4",
+          "Help": "For a horizontal hyperbola x^2/a^2 - y^2/b^2 = 1, the asymptotes have slopes equal to plus or minus b/a. Here b=3 and a=4.",
+          "topic": "Conic Sections",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the period of the trigonometric function f(x) = 3 sin(4x - pi) + 2?",
+          "options": [
+            "pi / 2",
+            "2 pi / 3",
+            "pi / 4",
+            "2 pi"
+          ],
+          "correctAnswer": "pi / 2",
+          "Help": "The period of a sine wave y = A sin(Bx - C) + D is given by 2pi / |B|. Here B = 4, so the period is 2pi / 4 = pi / 2.",
+          "topic": "Trigonometry",
+          "difficulty": 2
+        },
+        {
+          "question": "How many distinguishable permutations can be formed using all the letters of the word 'BANANA'?",
+          "options": [
+            "60",
+            "120",
+            "36",
+            "720"
+          ],
+          "correctAnswer": "60",
+          "Help": "There are 6 letters total with 3 'A's and 2 'N's. The number of permutations is 6! / (3! * 2!) = 720 / (6 * 2) = 60.",
+          "topic": "Combinatorics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the interior angles of a convex heptagon (7-sided polygon)?",
+          "options": [
+            "900 degrees",
+            "1080 degrees",
+            "1260 degrees",
+            "720 degrees"
+          ],
+          "correctAnswer": "900 degrees",
+          "Help": "The sum of interior angles is given by (n - 2) * 180 degrees. For a heptagon, n = 7, so (7 - 2) * 180 = 5 * 180 = 900 degrees.",
+          "topic": "Geometry",
+          "difficulty": 2
+        },
+        {
+          "question": "If the angle of elevation from a point on the ground 50 meters away from the base of a vertical tower to its top is 45 degrees, what is the height of the tower?",
+          "options": [
+            "50 meters",
+            "25 meters",
+            "50 * sqrt(3) meters",
+            "100 meters"
+          ],
+          "correctAnswer": "50 meters",
+          "Help": "Height = distance * tan(theta). Here distance = 50 and theta = 45 degrees. Since tan(45) = 1, the height is 50 meters.",
+          "topic": "Trigonometry",
+          "difficulty": 2
+        },
+        {
+          "question": "Find the product of the complex numbers (2 + 3i) and (1 - 4i).",
+          "options": [
+            "14 - 5i",
+            "2 - 12i",
+            "-10 - 5i",
+            "14 - 11i"
+          ],
+          "correctAnswer": "14 - 5i",
+          "Help": "Using FOIL: 2(1) + 2(-4i) + 3i(1) + 3i(-4i) = 2 - 8i + 3i - 12(-1) = 2 + 12 - 5i = 14 - 5i.",
+          "topic": "Complex numbers",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the horizontal asymptote of the rational function f(x) = (3x^2 + 1) / (x^2 - 4)?",
+          "options": [
+            "y = 3",
+            "y = 0",
+            "y = -1/4",
+            "y = 3/4"
+          ],
+          "correctAnswer": "y = 3",
+          "Help": "The degrees of the numerator and denominator are equal (both are 2). The horizontal asymptote is the ratio of the leading coefficients: 3/1 = 3.",
+          "topic": "Rational functions",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the radius of the circle defined by the equation x^2 + y^2 - 6x + 8y = 0?",
+          "options": [
+            "5",
+            "25",
+            "10",
+            "sqrt(7)"
+          ],
+          "correctAnswer": "5",
+          "Help": "Complete the square: (x - 3)^2 + (y + 4)^2 = 9 + 16 = 25. Thus, r^2 = 25, so r = 5.",
+          "topic": "Conic sections",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the minor axis length of the ellipse given by the equation x^2 / 25 + y^2 / 9 = 1?",
+          "options": [
+            "6",
+            "10",
+            "3",
+            "5"
+          ],
+          "correctAnswer": "6",
+          "Help": "Here a^2 = 25 (so a = 5) and b^2 = 9 (so b = 3). The length of the minor axis is 2b = 2(3) = 6.",
+          "topic": "Conic sections",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the focus distance p from the vertex for the parabola given by y^2 = 12x?",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "12"
+          ],
+          "correctAnswer": "3",
+          "Help": "The standard form is y^2 = 4px. Therefore, 4p = 12, which means p = 3.",
+          "topic": "Conic Sections",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the angle between the vectors u = <3, 4> and v = <-4, 3>?",
+          "options": [
+            "90 degrees",
+            "0 degrees",
+            "45 degrees",
+            "180 degrees"
+          ],
+          "correctAnswer": "90 degrees",
+          "Help": "Compute the dot product: 3(-4) + 4(3) = -12 + 12 = 0. Since the dot product is zero, the vectors are orthogonal (90 degrees).",
+          "topic": "Vectors",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the product of the solutions to the quadratic equation 2x^2 - 7x + 3 = 0?",
+          "options": [
+            "1.5",
+            "3.5",
+            "3.0",
+            "-1.5"
+          ],
+          "correctAnswer": "1.5",
+          "Help": "By Vieta's formulas, the product of the roots is c/a = 3/2 = 1.5.",
+          "topic": "Quadratic equations",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the slope of the linear equation 4x - 5y = 20 written in standard form?",
+          "options": [
+            "-1.25",
+            "0.8",
+            "1.25",
+            "-0.8"
+          ],
+          "correctAnswer": "0.8",
+          "Help": "Rearranging into slope-intercept form gives 5y = 4x - 20, so y = (4/5)x - 4, making the slope 4/5 or 0.8.",
+          "topic": "Linear equations",
+          "difficulty": 2
+        },
+        {
+          "question": "If a bag contains 4 red marbles and 6 blue marbles, what is the probability of drawing two blue marbles in succession without replacement?",
+          "options": [
+            "1/3",
+            "2/5",
+            "1/4",
+            "3/10"
+          ],
+          "correctAnswer": "1/3",
+          "Help": "Calculate P(first blue) * P(second blue | first blue) = (6/10) * (5/9) = 30/90 = 1/3.",
+          "topic": "Probability",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the coefficient of x in the expansion of (x + 4)(x - 3)?",
+          "options": [
+            "-1",
+            "1",
+            "7",
+            "-12"
+          ],
+          "correctAnswer": "1",
+          "Help": "Expanding gives x^2 - 3x + 4x - 12 = x^2 + x - 12. The coefficient of x is 1.",
+          "topic": "Algebraic expansion",
+          "difficulty": 2
+        },
+        {
+          "question": "Find the derivative of the function f(x) = 5e^(2x) with respect to x.",
+          "options": [
+            "10e^(2x)",
+            "5e^(2x)",
+            "2.5e^(2x)",
+            "10xe^(2x)"
+          ],
+          "correctAnswer": "10e^(2x)",
+          "Help": "Apply the chain rule: d/dx [5e^(2x)] = 5 * e^(2x) * d/dx [2x] = 10e^(2x).",
+          "topic": "Calculus derivatives",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the degree of the polynomial resulting from the multiplication of a cubic polynomial and a quadratic polynomial?",
+          "options": [
+            "Degree 5",
+            "Degree 6",
+            "Degree 9",
+            "Degree 12"
+          ],
+          "correctAnswer": "Degree 5",
+          "Help": "Multiplying two polynomials results in a polynomial whose degree is the sum of the degrees of the factors (3 + 2 = 5).",
+          "topic": "Polynomial Algebra",
+          "difficulty": 2
+        },
+        {
+          "question": "If a function f(x) is an even function, which of the following symmetries must its graph possess?",
+          "options": [
+            "Symmetry about the y-axis",
+            "Symmetry about the origin",
+            "Symmetry about the line y = x",
+            "Symmetry about the x-axis"
+          ],
+          "correctAnswer": "Symmetry about the y-axis",
+          "Help": "An even function satisfies f(-x) = f(x), which creates a graph symmetric with respect to the y-axis.",
+          "topic": "Functions and Graphs",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the derivative of f(x) = ln(5x) with respect to x?",
+          "options": [
+            "1 / x",
+            "5 / x",
+            "1 / (5x)",
+            "5"
+          ],
+          "correctAnswer": "1 / x",
+          "Help": "Using properties of logarithms, ln(5x) = ln(5) + ln(x). The derivative of ln(5) is 0, and the derivative of ln(x) is 1/x.",
+          "topic": "Calculus",
+          "difficulty": 2
+        },
+        {
+          "question": "How many ways can a committee of 3 people be chosen from a group of 8 distinct people?",
+          "options": [
+            "56",
+            "336",
+            "24",
+            "112"
+          ],
+          "correctAnswer": "56",
+          "Help": "Use the combination formula C(8,3) = 8! / (3! * 5!) = (8 * 7 * 6) / (3 * 2 * 1) = 56.",
+          "topic": "Combinatorics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the amplitude of the trigonometric function f(x) = -4 sin(3x + pi) + 2?",
+          "options": [
+            "4",
+            "-4",
+            "3",
+            "2"
+          ],
+          "correctAnswer": "4",
+          "Help": "The amplitude is always the absolute value of the coefficient of the sine function, which is |-4| = 4.",
+          "topic": "Trigonometry",
+          "difficulty": 2
+        },
+        {
+          "question": "If f(x) = 3x^2 - 5x + 2, what is the value of the derivative f'(x) evaluated at x = 2?",
+          "options": [
+            "7",
+            "4",
+            "12",
+            "2"
+          ],
+          "correctAnswer": "7",
+          "Help": "The derivative is f'(x) = 6x - 5. Substituting x = 2 gives 6(2) - 5 = 12 - 5 = 7.",
+          "topic": "Calculus",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the domain of the real-valued function f(x) = sqrt(5 - x)?",
+          "options": [
+            "x >= 5",
+            "x <= 5",
+            "x > 5",
+            "All real numbers"
+          ],
+          "correctAnswer": "x <= 5",
+          "Help": "The expression inside the square root must be non-negative: 5 - x >= 0, which means x <= 5.",
+          "topic": "Functions and Domains",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the roots of the quadratic equation 4x^2 - 16x + 9 = 0?",
+          "options": [
+            "9 / 4",
+            "-4",
+            "4",
+            "-9 / 4"
+          ],
+          "correctAnswer": "4",
+          "Help": "By Vieta's formulas, the sum of the roots is -b/a = -(-16)/4 = 4.",
+          "topic": "Quadratic Equations",
+          "difficulty": 2
+        },
+        {
+          "question": "If a card is drawn from a standard 52-card deck, what is the probability that it is neither a king nor a spade?",
+          "options": [
+            "9 / 13",
+            "3 / 4",
+            "10 / 13",
+            "7 / 13"
+          ],
+          "correctAnswer": "9 / 13",
+          "Help": "There are 13 spades and 3 additional kings (not including the king of spades), totaling 16 cards to exclude. 52 - 16 = 36 favorable cards. 36/52 = 9/13.",
+          "topic": "Probability",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the cross product of the unit vectors i and j in a standard 3D Cartesian coordinate system?",
+          "options": [
+            "k",
+            "-k",
+            "0",
+            "i + j"
+          ],
+          "correctAnswer": "k",
+          "Help": "By the right-hand rule for standard unit vectors, the cross product of i and j yields k.",
+          "topic": "Vectors",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the third term in the binomial expansion of (x + 3)^4?",
+          "options": [
+            "54x^2",
+            "27x",
+            "9x^3",
+            "108x^2"
+          ],
+          "correctAnswer": "54x^2",
+          "Help": "Use the binomial theorem: C(4,2) * x^2 * 3^2 = 6 * x^2 * 9 = 54x^2.",
+          "topic": "Binomial Theorem",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the vectors u = <2, -5> and v = <-3, 7>?",
+          "options": [
+            "<-1, 2>",
+            "<1, -2>",
+            "<-5, 12>",
+            "<5, -12>"
+          ],
+          "correctAnswer": "<-1, 2>",
+          "Help": "Add corresponding components: (2 + (-3)) = -1 and (-5 + 7) = 2, yielding <-1, 2>.",
+          "topic": "Vector Addition",
+          "difficulty": 2
+        },
+        {
+          "question": "Evaluate the indefinite integral: int (4x^3 - 2x) dx.",
+          "options": [
+            "x^4 - x^2 + C",
+            "12x^2 - 2 + C",
+            "x^4 - 2x^2 + C",
+            "4x^4 - 2x^2 + C"
+          ],
+          "correctAnswer": "x^4 - x^2 + C",
+          "Help": "Integrate term by term: 4(x^4/4) - 2(x^2/2) + C = x^4 - x^2 + C.",
+          "topic": "Indefinite Integration",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the vertical asymptote of the rational function f(x) = (2x + 1) / (x - 4)?",
+          "options": [
+            "x = 4",
+            "x = -4",
+            "x = -1/2",
+            "y = 2"
+          ],
+          "correctAnswer": "x = 4",
+          "Help": "Vertical asymptotes occur where the denominator equals zero and the numerator is non-zero. Setting x - 4 = 0 gives x = 4.",
+          "topic": "Rational Functions",
+          "difficulty": 2
+        },
+        {
+          "question": "If matrix A = [[1, 2], [3, 4]], what is the element in the first row and second column of its inverse matrix A^(-1)?",
+          "options": [
+            "1",
+            "-1",
+            "-2",
+            "0.5"
+          ],
+          "correctAnswer": "-1",
+          "Help": "The determinant det(A) = (1)(4) - (2)(3) = -2. The inverse is A^(-1) = (1/-2) * [[4, -2], [-3, 1]] = [[-2, 1], [1.5, -0.5]]. The element in row 1, col 2 is -1.",
+          "topic": "Matrices",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the solutions to the absolute value equation |2x - 4| = 6?",
+          "options": [
+            "2",
+            "4",
+            "0",
+            "-2"
+          ],
+          "correctAnswer": "2",
+          "Help": "Solving 2x - 4 = 6 gives x = 5. Solving 2x - 4 = -6 gives x = -1. The sum of the solutions is 5 + (-1) = 4.",
+          "topic": "Absolute Value Equations",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the coefficients in the polynomial expansion of (2x - 1)^4?",
+          "options": [
+            "1",
+            "0",
+            "8",
+            "16"
+          ],
+          "correctAnswer": "1",
+          "Help": "The sum of coefficients is found by evaluating the polynomial at x = 1, giving (2(1) - 1)^4 = 1^4 = 1.",
+          "topic": "Polynomials",
+          "difficulty": 2
+        },
+        {
+          "question": "If the sequence 3, 12, 48, ... is geometric, what is the value of its 5th term?",
+          "options": [
+            "192",
+            "384",
+            "768",
+            "3072"
+          ],
+          "correctAnswer": "768",
+          "Help": "The common ratio is r = 4. The nth term formula is a_n = a_1 * r^(n-1). Thus, a_5 = 3 * (4)^4 = 3 * 256 = 768.",
+          "topic": "Geometric Sequences",
+          "difficulty": 2
+        },
+        {
+          "question": "In a triangle ABC, if angle A = 45 degrees, angle B = 60 degrees, and side a = 10, what is the exact length of side b using the Law of Sines?",
+          "options": [
+            "5 * sqrt(2)",
+            "10 * sqrt(3) / 2",
+            "5 * sqrt(6)",
+            "10 * sqrt(2)"
+          ],
+          "correctAnswer": "5 * sqrt(6)",
+          "Help": "b / sin(60) = a / sin(45) => b / (sqrt(3)/2) = 10 / (sqrt(2)/2) => b = 10 * (sqrt(3)/sqrt(2)) = 10 * sqrt(6)/2 = 5 * sqrt(6).",
+          "topic": "Law of Sines",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the focal length of the parabola defined by the equation x^2 = 16y?",
+          "options": [
+            "4",
+            "2",
+            "8",
+            "16"
+          ],
+          "correctAnswer": "4",
+          "Help": "For x^2 = 4py, 4p = 16, so p = 4.",
+          "topic": "Conics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the integral of 3e^(3x) with respect to x?",
+          "options": [
+            "e^(3x) + C",
+            "3e^(3x) + C",
+            "e^(3x)/3 + C",
+            "9e^(3x) + C"
+          ],
+          "correctAnswer": "e^(3x) + C",
+          "Help": "The antiderivative of k*e^(kx) is e^(kx) + C.",
+          "topic": "Calculus Integration",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the common ratio of the geometric sequence whose first term is 5 and fourth term is 40?",
+          "options": [
+            "2",
+            "3",
+            "1.5",
+            "2.5"
+          ],
+          "correctAnswer": "2",
+          "Help": "Using a_n = a_1 * r^(n-1), 40 = 5 * r^3, so r^3 = 8, meaning r = 2.",
+          "topic": "Geometric Sequences",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the domain of the function f(x) = ln(x - 3)?",
+          "options": [
+            "x > 3",
+            "x >= 3",
+            "x < 3",
+            "All real numbers"
+          ],
+          "correctAnswer": "x > 3",
+          "Help": "The argument of a natural logarithm must be strictly positive, so x - 3 > 0, which means x > 3.",
+          "topic": "Functions and Domains",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the derivative of f(x) = sin(5x) with respect to x?",
+          "options": [
+            "5 cos(5x)",
+            "cos(5x)",
+            "-5 cos(5x)",
+            "5 sin(5x)"
+          ],
+          "correctAnswer": "5 cos(5x)",
+          "Help": "Using the chain rule, the derivative of sin(u) is cos(u) * u', where u = 5x and u' = 5.",
+          "topic": "Calculus Derivatives",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the center of the ellipse given by the equation ((x - 2)^2)/25 + ((y + 4)^2)/9 = 1?",
+          "options": [
+            "(2, -4)",
+            "(-2, 4)",
+            "(2, 4)",
+            "(-2, -4)"
+          ],
+          "correctAnswer": "(2, -4)",
+          "Help": "The standard ellipse equation is ((x - h)^2)/a^2 + ((y - k)^2)/b^2 = 1, giving center (h, k) = (2, -4).",
+          "topic": "Conic Sections",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the solutions to the quadratic equation x^2 - 9x + 14 = 0?",
+          "options": [
+            "9",
+            "-9",
+            "14",
+            "-14"
+          ],
+          "correctAnswer": "9",
+          "Help": "By Vieta's formulas, the sum of the roots of ax^2 + bx + c = 0 is -b/a, which is -(-9)/1 = 9.",
+          "topic": "algebra",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the magnitude of the vector v = <5, -12>?",
+          "options": [
+            "13",
+            "17",
+            "7",
+            "sqrt(119)"
+          ],
+          "correctAnswer": "13",
+          "Help": "The magnitude is sqrt(5^2 + (-12)^2) = sqrt(25 + 144) = sqrt(169) = 13.",
+          "topic": "vectors",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the y-intercept of the line given by the equation 4x - 2y = 10?",
+          "options": [
+            "-5",
+            "5",
+            "-2",
+            "2.5"
+          ],
+          "correctAnswer": "-5",
+          "Help": "Set x = 0 to get -2y = 10, which means y = -5.",
+          "topic": "linear equations",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the period of the trigonometric function f(x) = 3cos(4x - \\pi)?",
+          "options": [
+            "\\pi / 2",
+            "\\pi / 4",
+            "2\\pi / 3",
+            "\\pi"
+          ],
+          "correctAnswer": "\\pi / 2",
+          "Help": "The period of a cosine function of the form a*cos(bx + c) is given by 2\\pi / |b|.",
+          "topic": "Trigonometry",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the 7th term of the arithmetic sequence starting with 3 and having a common difference of 4?",
+          "options": [
+            "25",
+            "27",
+            "31",
+            "The seventh term value is twenty-seven"
+          ],
+          "correctAnswer": "27",
+          "Help": "Use the formula a_n = a_1 + (n-1)d. Here, 3 + (7-1)*4 = 3 + 24 = 27.",
+          "topic": "Arithmetic Sequences",
+          "difficulty": 2
+        },
+        {
+          "question": "If the point (3, y) lies on the circle centered at the origin with a radius of 5, and y > 0, what is the value of y?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "The positive coordinate value equals four"
+          ],
+          "correctAnswer": "4",
+          "Help": "Using x^2 + y^2 = r^2, 3^2 + y^2 = 5^2, so 9 + y^2 = 25, giving y = 4 since y > 0.",
+          "topic": "Analytic Geometry",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the sum of the roots of the cubic polynomial equation x^3 - 6x^2 + 11x - 6 = 0?",
+          "options": [
+            "3",
+            "6",
+            "11",
+            "The negative coefficient of the second term"
+          ],
+          "correctAnswer": "6",
+          "Help": "By Vieta's formulas for a cubic ax^3 + bx^2 + cx + d = 0, the sum of the roots is -b/a = -(-6)/1 = 6.",
+          "topic": "Polynomial Roots",
+          "difficulty": 2
+        },
+        {
+          "question": "If a coin is flipped 4 times, what is the exact probability of getting exactly 2 heads?",
+          "options": [
+            "3/8",
+            "1/4",
+            "1/2",
+            "5/16"
+          ],
+          "correctAnswer": "3/8",
+          "Help": "Use the binomial probability formula: C(4,2) * (1/2)^2 * (1/2)^2 = 6 * 1/16 = 3/8.",
+          "topic": "Probability",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the slant height of a right circular cone with a radius of 6 cm and a height of 8 cm?",
+          "options": [
+            "10 cm",
+            "14 cm",
+            "100 cm",
+            "7.21 cm"
+          ],
+          "correctAnswer": "10 cm",
+          "Help": "Use the Pythagorean theorem: l^2 = r^2 + h^2, giving l = sqrt(36 + 64) = 10.",
+          "topic": "Geometry",
+          "difficulty": 2
+        },
+        {
+          "question": "How many distinguishable permutations are there of the letters in the word \"BANANA\"?",
+          "options": [
+            "120",
+            "36",
+            "60",
+            "720"
+          ],
+          "correctAnswer": "60",
+          "Help": "Use the permutation formula for multiset: 6! / (3! * 2!) = 720 / (6 * 2) = 60.",
+          "topic": "Combinatorics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the product of the eigenvalues of the matrix A = [[2, 5], [1, 3]]?",
+          "options": [
+            "1",
+            "6",
+            "11",
+            "5"
+          ],
+          "correctAnswer": "1",
+          "Help": "The product of the eigenvalues of a matrix is equal to its determinant. Det(A) = (2)(3) - (5)(1) = 6 - 5 = 1.",
+          "topic": "Linear Algebra",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the radius of the sphere defined by the equation x^2 + y^2 + z^2 - 6x + 4y - 2z - 2 = 0?",
+          "options": [
+            "4",
+            "16",
+            "sqrt(14)",
+            "2"
+          ],
+          "correctAnswer": "4",
+          "Help": "Complete the square for each variable: (x-3)^2 + (y+2)^2 + (z-1)^2 = 2 + 9 + 4 + 1 = 16, so r = 4.",
+          "topic": "Analytic Geometry in 3D",
+          "difficulty": 2
+        },
+        {
+          "question": "Find the x-intercept of the tangent line to the curve y = x^2 at the point (2, 4).",
+          "options": [
+            "(1, 0)",
+            "(0, 0)",
+            "(2, 0)",
+            "(1/2, 0)"
+          ],
+          "correctAnswer": "(1, 0)",
+          "Help": "Derivative is y' = 2x, so slope at x=2 is 4. Equation: y - 4 = 4(x - 2) => y = 4x - 4. Set y=0 to find x = 1.",
+          "topic": "Tangent Lines",
+          "difficulty": 2
+        },
+        {
+          "question": "If the probability of an event occurring is 0.35, what is the odds in favor of the event occurring?",
+          "options": [
+            "7 to 13",
+            "7 to 20",
+            "13 to 7",
+            "35 to 65"
+          ],
+          "correctAnswer": "7 to 13",
+          "Help": "Odds in favor = P(event) / P(not event) = 0.35 / 0.65 = 35/65 = 7/13.",
+          "topic": "Probability and Odds",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the value of the definite integral from 0 to 1 of (3x^2 + 2x) dx?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "1.5"
+          ],
+          "correctAnswer": "2",
+          "Help": "Antiderivative is x^3 + x^2. Evaluating from 0 to 1 gives (1^3 + 1^2) - (0) = 2.",
+          "topic": "Definite Integrals",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the length of the transverse axis of the hyperbola given by the equation ((x - 1)^2)/16 - ((y + 2)^2)/9 = 1?",
+          "options": [
+            "8",
+            "6",
+            "10",
+            "4"
+          ],
+          "correctAnswer": "8",
+          "Help": "The length of the transverse axis for a horizontal hyperbola is 2a, where a^2 = 16, so a = 4 and 2a = 8.",
+          "topic": "Hyperbola Properties",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the domain of the vector-valued function r(t) = <ln(t), sqrt(4 - t)>?",
+          "options": [
+            "(0, 4]",
+            "[0, 4)",
+            "(-inf, 4]",
+            "(0, inf)"
+          ],
+          "correctAnswer": "(0, 4]",
+          "Help": "ln(t) requires t > 0, and sqrt(4 - t) requires 4 - t >= 0, meaning t <= 4. Combining gives (0, 4].",
+          "topic": "Vector-Valued Functions Domain",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the probability of drawing a face card or a red card from a standard 52-card deck?",
+          "options": [
+            "8/13",
+            "7/13",
+            "15/26",
+            "1/2"
+          ],
+          "correctAnswer": "8/13",
+          "Help": "Use the principle of inclusion-exclusion: P(Red) + P(Face) - P(Red and Face) = 26/52 + 12/52 - 6/52 = 32/52 = 8/13.",
+          "topic": "Probability",
+          "difficulty": 2
+        },
+        {
+          "question": "If the matrix M = [[3, 1], [2, 4]], what is its trace?",
+          "options": [
+            "7",
+            "10",
+            "5",
+            "12"
+          ],
+          "correctAnswer": "7",
+          "Help": "The trace of a square matrix is the sum of its main diagonal elements: 3 + 4 = 7.",
+          "topic": "Linear Algebra",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the dot product of the vectors u = <4, -2, 1> and v = <-1, 3, 5>?",
+          "options": [
+            "-5",
+            "5",
+            "-15",
+            "15"
+          ],
+          "correctAnswer": "-5",
+          "Help": "The dot product is calculated as u1*v1 + u2*v2 + u3*v3 = 4(-1) + (-2)(3) + 1(5) = -4 - 6 + 5 = -5.",
+          "topic": "Vectors",
+          "difficulty": 2
+        },
+        {
+          "question": "If the position of a particle at time t is given by s(t) = t^3 - 6t^2 + 9t, what is its acceleration when t = 2?",
+          "options": [
+            "0",
+            "3",
+            "-6",
+            "6"
+          ],
+          "correctAnswer": "0",
+          "Help": "Find the second derivative s''(t) and evaluate it at t=2.",
+          "topic": "Kinematics calculus",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the angle between the two vectors v = <3, 4> and w = <-4, 3>?",
+          "options": [
+            "45°",
+            "90°",
+            "180°",
+            "60°"
+          ],
+          "correctAnswer": "90°",
+          "Help": "Calculate the dot product, which is 3(-4) + 4(3) = 0, indicating orthogonality.",
+          "topic": "Vector geometry",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the degree of the polynomial resulting from the product of (x^3 - 2x + 1) and (4x^4 + 3x^2 - 5)?",
+          "options": [
+            "12",
+            "7",
+            "4",
+            "1"
+          ],
+          "correctAnswer": "7",
+          "Help": "The degree of the product of two polynomials is the sum of their individual degrees (3 + 4 = 7).",
+          "topic": "polynomials",
+          "difficulty": 2
+        },
+        {
+          "question": "Find the sum of the matrices A = [[1, -2], [3, 4]] and B = [[-1, 5], [0, -2]].",
+          "options": [
+            "[[0, 3], [3, 2]]",
+            "[[2, -7], [3, 6]]",
+            "[[0, -10], [0, -8]]",
+            "[[1, 3], [3, 2]]"
+          ],
+          "correctAnswer": "[[0, 3], [3, 2]]",
+          "Help": "Add corresponding elements of the two 2x2 matrices: 1+(-1)=0, -2+5=3, 3+0=3, 4+(-2)=2.",
+          "topic": "matrix operations",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the standard equation of an ellipse centered at the origin with horizontal major axis of length 10 and minor axis of length 6?",
+          "options": [
+            "x^2/25 + y^2/9 = 1",
+            "x^2/9 + y^2/25 = 1",
+            "x^2/10 + y^2/6 = 1",
+            "x^2/100 + y^2/36 = 1"
+          ],
+          "correctAnswer": "x^2/25 + y^2/9 = 1",
+          "Help": "The semi-major axis a = 10/2 = 5 so a^2 = 25, and semi-minor axis b = 6/2 = 3 so b^2 = 9.",
+          "topic": "conic sections",
+          "difficulty": 2
+        },
+        {
+          "question": "Evaluate the definite integral: int from 0 to e of (1 / x) dx is divergent, but what is the definite integral from 1 to e of (1 / x) dx?",
+          "options": [
+            "1",
+            "e",
+            "0",
+            "1/e"
+          ],
+          "correctAnswer": "1",
+          "Help": "The antiderivative of 1/x is ln|x|. Evaluating from 1 to e gives ln(e) - ln(1) = 1 - 0 = 1.",
+          "topic": "definite integrals",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the maximum value of the function f(x) = -3(x - 2)^2 + 7?",
+          "options": [
+            "7",
+            "-3",
+            "2",
+            "14"
+          ],
+          "correctAnswer": "7",
+          "Help": "In vertex form y = a(x - h)^2 + k with a < 0, the maximum value is the y-coordinate of the vertex, k.",
+          "topic": "Quadratic Optimization",
+          "difficulty": 2
+        },
+        {
+          "question": "If the point (k, 3) lies on the line given by 2x - 4y = 6, what is the value of k?",
+          "options": [
+            "9",
+            "3",
+            "-3",
+            "12"
+          ],
+          "correctAnswer": "9",
+          "Help": "Substitute y = 3 into the equation and solve for x: 2k - 4(3) = 6 -> 2k - 12 = 6 -> 2k = 18 -> k = 9.",
+          "topic": "Linear Equations",
+          "difficulty": 2
+        },
+        {
+          "question": "If a card is drawn from a standard 52-card deck, what is the probability that it is a diamond or a king?",
+          "options": [
+            "4/13",
+            "17/52",
+            "15/52",
+            "11/39"
+          ],
+          "correctAnswer": "4/13",
+          "Help": "Use inclusion-exclusion: P(Diamond) + P(King) - P(King of Diamonds) = 13/52 + 4/52 - 1/52 = 16/52 = 4/13.",
+          "topic": "Probability",
+          "difficulty": 2
+        },
+        {
+          "question": "If f(x) = e^(2x), what is the value of the third derivative f'''(0)?",
+          "options": [
+            "8",
+            "4",
+            "16",
+            "2"
+          ],
+          "correctAnswer": "8",
+          "Help": "Successive derivatives are 2e^(2x), 4e^(2x), and 8e^(2x). Evaluating at x = 0 gives 8(1) = 8.",
+          "topic": "Higher-Order Derivatives",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the polar coordinate form of the rectangular coordinate point (0, 5)?",
+          "options": [
+            "(5, pi/2)",
+            "(5, 0)",
+            "(5, pi)",
+            "(5, 3pi/2)"
+          ],
+          "correctAnswer": "(5, pi/2)",
+          "Help": "The radius r = sqrt(0^2 + 5^2) = 5, and the angle theta for the positive y-axis is pi/2 radians.",
+          "topic": "Polar Coordinates",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the directional derivative of f(x, y) = x^2 y + 3y^3 at the point (1, 2) in the direction of the unit vector u = <3/5, 4/5>?",
+          "options": [
+            "70/5",
+            "14",
+            "66/5",
+            "15"
+          ],
+          "correctAnswer": "14",
+          "Help": "Calculate the gradient vector and take its dot product with the unit vector.",
+          "topic": "Multivariable calculus",
+          "difficulty": 2
+        },
+        {
+          "question": "For a connected planar graph with 8 vertices and 14 edges, how many regions, including the exterior, does it divide the plane into?",
+          "options": [
+            "8 regions",
+            "7 regions",
+            "9 regions",
+            "10 regions"
+          ],
+          "correctAnswer": "8 regions",
+          "Help": "Euler?s formula for a connected planar graph is V ? E + F = 2. Substituting 8 vertices and 14 edges gives F = 8.",
+          "topic": "Graph Theory",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the greatest number of edges a simple undirected graph can have if it has 6 vertices?",
+          "options": [
+            "15 edges",
+            "12 edges",
+            "18 edges",
+            "20 possible edges"
+          ],
+          "correctAnswer": "15 edges",
+          "Help": "A complete simple graph has one edge for each pair of distinct vertices, so there are 6 times 5 divided by 2, or 15 edges.",
+          "topic": "Graph Theory",
+          "difficulty": 2
+        }
+      ]
+    }
+  ],
+  "displayName": "Acalympics: Mathematics"
+}

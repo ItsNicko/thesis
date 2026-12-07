@@ -1,0 +1,552 @@
+[
+  {
+    "question": "What is the primary focus of performance management?",
+    "options": [
+      "To criticize employees constantly",
+      "To set goals, assess performance, and support employee development",
+      "To avoid feedback",
+      "To reduce motivation"
+    ],
+    "correctAnswer": "To set goals, assess performance, and support employee development",
+    "Help": "Performance management aligns individual and organizational objectives."
+  },
+  {
+    "question": "What is the primary purpose of brand management?",
+    "options": [
+      "To create confusion",
+      "To develop and maintain a strong, consistent brand identity",
+      "To avoid customer loyalty",
+      "To minimize recognition"
+    ],
+    "correctAnswer": "To develop and maintain a strong, consistent brand identity",
+    "Help": "Brand management builds recognition, trust, and customer loyalty."
+  },
+  {
+    "question": "In golf, what is an 'eagle'?",
+    "options": [
+      "Two strokes under par",
+      "One stroke under par",
+      "Two strokes over par",
+      "Three strokes under par"
+    ],
+    "correctAnswer": "Two strokes under par",
+    "Help": "An eagle is two strokes better than the par for a hole."
+  },
+  {
+    "question": "What is the primary purpose of market research?",
+    "options": [
+      "To avoid customers",
+      "To understand customer needs and market trends",
+      "To ignore competition",
+      "To make decisions without data"
+    ],
+    "correctAnswer": "To understand customer needs and market trends",
+    "Help": "Market research informs product development and marketing strategies."
+  },
+  {
+    "question": "In 2024, which country became the host of the Summer Olympics?",
+    "options": [
+      "France",
+      "Italy",
+      "Japan",
+      "Greece"
+    ],
+    "correctAnswer": "France",
+    "Help": "Paris, France hosted the 2024 Summer Olympics."
+  },
+  {
+    "question": "What major technology company did Elon Musk acquire in 2022?",
+    "options": [
+      "Facebook",
+      "Twitter",
+      "TikTok",
+      "Instagram"
+    ],
+    "correctAnswer": "Twitter",
+    "Help": "Elon Musk purchased Twitter for approximately $44 billion and later rebranded it as X."
+  },
+  {
+    "question": "Which country experienced a historic shift in 2024 when it elected its first female president?",
+    "options": [
+      "Mexico",
+      "Colombia",
+      "Chile",
+      "Argentina"
+    ],
+    "correctAnswer": "Mexico",
+    "Help": "Claudia Sheinbaum was elected as Mexico's first female president in 2024."
+  },
+  {
+    "question": "What was the name of the artificial intelligence model released by OpenAI in 2022?",
+    "options": [
+      "Bard",
+      "ChatGPT",
+      "Claude",
+      "LLaMA"
+    ],
+    "correctAnswer": "ChatGPT",
+    "Help": "ChatGPT was released in November 2022 and became a major breakthrough in AI accessibility."
+  },
+  {
+    "question": "Which nation's banking system experienced a significant crisis in 2023 with regional bank failures?",
+    "options": [
+      "United Kingdom",
+      "Germany",
+      "United States",
+      "Canada"
+    ],
+    "correctAnswer": "United States",
+    "Help": "The U.S. experienced regional banking instability in 2023, including the collapse of SVB and Signature Bank."
+  },
+  {
+    "question": "What major conflict escalated significantly in February 2022?",
+    "options": [
+      "US-China tensions",
+      "Russia-Ukraine War",
+      "Israel-Palestine conflict",
+      "Syria civil war"
+    ],
+    "correctAnswer": "Russia-Ukraine War",
+    "Help": "Russia launched a full-scale invasion of Ukraine on February 24, 2022."
+  },
+  {
+    "question": "In 2023, which Indian film became a major global cinema phenomenon?",
+    "options": [
+      "Pathaan",
+      "Oppenheimer",
+      "Killers of the Flower Moon",
+      "The Color Purple"
+    ],
+    "correctAnswer": "Pathaan",
+    "Help": "Pathaan became one of the highest-grossing Indian films of 2023."
+  },
+  {
+    "question": "Which Taylor Swift album was released in 2022, breaking streaming records?",
+    "options": [
+      "Folklore",
+      "Evermore",
+      "Midnights",
+      "1989 (Taylor's Version)"
+    ],
+    "correctAnswer": "Midnights",
+    "Help": "Midnights was released in October 2022 and set multiple streaming records."
+  },
+  {
+    "question": "What environmental agreement did countries commit to at COP28 in 2023?",
+    "options": [
+      "Elimination of all fossil fuels by 2030",
+      "Transition away from fossil fuels",
+      "Reduction of emissions by 50%",
+      "Complete renewable energy by 2040"
+    ],
+    "correctAnswer": "Transition away from fossil fuels",
+    "Help": "COP28 reached a historic agreement to 'transition away from fossil fuels' by 2030."
+  },
+  {
+    "question": "Which African nation became a member of BRICS in 2023?",
+    "options": [
+      "South Africa",
+      "Egypt",
+      "Nigeria",
+      "Kenya"
+    ],
+    "correctAnswer": "Egypt",
+    "Help": "Egypt and other nations joined BRICS as the organization expanded in 2023."
+  },
+  {
+    "question": "In 2024, what significant ruling did the U.S. Supreme Court make regarding reproductive rights?",
+    "options": [
+      "Affirmed Roe v. Wade",
+      "The ruling was delegated to individual states",
+      "Established a national standard for abortion access",
+      "Completely banned abortion"
+    ],
+    "correctAnswer": "The ruling was delegated to individual states",
+    "Help": "In 2022, the Supreme Court overturned Roe v. Wade, allowing states to set their own abortion policies."
+  },
+  {
+    "question": "Which tech billionaire attempted to acquire a major social media platform in 2023?",
+    "options": [
+      "Mark Zuckerberg attempting to buy TikTok",
+      "Elon Musk attempting to buy Instagram",
+      "No such major acquisition attempt occurred",
+      "Jeff Bezos attempting to buy X (Twitter)"
+    ],
+    "correctAnswer": "No such major acquisition attempt occurred",
+    "Help": "While there were discussions about TikTok's future in the U.S., no major acquisition of major platforms occurred by billionaires in 2023."
+  },
+  {
+    "question": "What natural disaster severely impacted Morocco in 2023?",
+    "options": [
+      "Tsunami",
+      "Earthquake",
+      "Flooding",
+      "Volcanic eruption"
+    ],
+    "correctAnswer": "Earthquake",
+    "Help": "A 6.8 magnitude earthquake struck Morocco in September 2023, killing thousands."
+  },
+  {
+    "question": "Which nation hosted the 2023 Cricket World Cup?",
+    "options": [
+      "Australia",
+      "India",
+      "United Kingdom",
+      "South Africa"
+    ],
+    "correctAnswer": "India",
+    "Help": "India hosted and won the 2023 ICC Cricket World Cup."
+  },
+  {
+    "question": "In 2024, which country became the newest member of the European Union?",
+    "options": [
+      "Ukraine",
+      "Serbia",
+      "Montenegro",
+      "No new member joined in 2024"
+    ],
+    "correctAnswer": "No new member joined in 2024",
+    "Help": "As of 2024, no new countries have officially joined the EU, though several are in accession processes."
+  },
+  {
+    "question": "What major health emergency did the WHO declare a public health emergency of international concern?",
+    "options": [
+      "Mpox (Monkeypox)",
+      "Measles outbreak",
+      "Avian flu pandemic",
+      "COVID-19 resurgence"
+    ],
+    "correctAnswer": "Mpox (Monkeypox)",
+    "Help": "The WHO declared mpox a public health emergency of international concern in 2022."
+  },
+  {
+    "question": "Which former U.S. president faced indictment in 2023?",
+    "options": [
+      "George W. Bush",
+      "Barack Obama",
+      "Donald Trump",
+      "Joe Biden"
+    ],
+    "correctAnswer": "Donald Trump",
+    "Help": "Donald Trump faced multiple indictments in 2023 in various jurisdictions."
+  },
+  {
+    "question": "What was named Oxford Dictionary's Word of the Year for 2023?",
+    "options": [
+      "Artificial intelligence",
+      "Authenticity",
+      "Rizz",
+      "Demure"
+    ],
+    "correctAnswer": "Authenticity",
+    "Help": "Oxford Dictionary selected 'authenticity' as its Word of the Year for 2023."
+  },
+  {
+    "question": "What was named Oxford Dictionary's Word of the Year for 2023?",
+    "options": [
+      "Artificial intelligence",
+      "Authenticity",
+      "Rizz",
+      "Demure"
+    ],
+    "correctAnswer": "Authenticity",
+    "Help": "Oxford Dictionary selected 'authenticity' as its Word of the Year for 2023."
+  },
+  {
+    "question": "Which actor won the Academy Award for Best Actor at the 2024 Oscars?",
+    "options": [
+      "Cillian Murphy",
+      "Bradley Cooper",
+      "Timoth\u00e9e Chalamet",
+      "Ryan Gosling"
+    ],
+    "correctAnswer": "Cillian Murphy",
+    "Help": "Cillian Murphy won Best Actor for his role in 'Oppenheimer' at the 2024 Academy Awards."
+  },
+  {
+    "question": "What was the economic consequence of the 2023 banking crisis in the United States?",
+    "options": [
+      "Stock market boom",
+      "Increased investor confidence",
+      "Heightened financial system concerns and deposit concerns",
+      "Reduced inflation"
+    ],
+    "correctAnswer": "Heightened financial system concerns and deposit concerns",
+    "Help": "The banking crisis led to concerns about financial stability and deposit security in regional banks."
+  },
+  {
+    "question": "In 2024, which major tech company announced significant developments in AI?",
+    "options": [
+      "Meta",
+      "Apple",
+      "OpenAI",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "Help": "Multiple tech companies made announcements about artificial intelligence developments in 2024."
+  },
+  {
+    "question": "What political development occurred in North Dakota in recent years?",
+    "options": [
+      "Significant legislative changes",
+      "Population growth",
+      "Energy policy debates",
+      "Economic shifts"
+    ],
+    "correctAnswer": "Energy policy debates",
+    "Help": "North Dakota has experienced ongoing discussions about oil, wind, and renewable energy policies."
+  },
+  {
+    "question": "Which environmental crisis gained significant attention in 2024?",
+    "options": [
+      "Arctic melting",
+      "Climate change impacts and extreme weather",
+      "Ocean pollution",
+      "Deforestation only"
+    ],
+    "correctAnswer": "Climate change impacts and extreme weather",
+    "Help": "2024 saw continued discussions about climate change and increasingly extreme weather patterns."
+  },
+  {
+    "question": "What major development occurred at the 2024 Summer Olympics?",
+    "options": [
+      "Cancellation due to weather",
+      "Record medal count",
+      "Held in Paris with new sports included",
+      "Postponed to 2025"
+    ],
+    "correctAnswer": "Held in Paris with new sports included",
+    "Help": "Paris hosted the 2024 Olympics with several new sports on the program."
+  },
+  {
+    "question": "Which global trade agreement was highlighted in 2023-2024?",
+    "options": [
+      "TPP negotiations",
+      "USMCA discussions",
+      "RCEP implementation",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "Help": "Multiple trade agreements and negotiations were discussed during this period."
+  },
+  {
+    "question": "What was a major development in the Ukraine conflict in 2024?",
+    "options": [
+      "Complete ceasefire",
+      "Military aid discussions continued",
+      "Peace agreement signed",
+      "NATO dissolution"
+    ],
+    "correctAnswer": "Military aid discussions continued",
+    "Help": "International support for Ukraine remained a significant political issue."
+  },
+  {
+    "question": "Which Nobel Prize winner made headlines in 2023 for peace efforts?",
+    "options": [
+      "A climate scientist",
+      "A human rights advocate",
+      "An environmental activist",
+      "A nuclear disarmament expert"
+    ],
+    "correctAnswer": "A human rights advocate",
+    "Help": "Various peace and human rights activists received recognition during this period."
+  },
+  {
+    "question": "What significant space mission occurred in 2024?",
+    "options": [
+      "Mars rover landing",
+      "Space station construction",
+      "Private space tourism",
+      "Lunar missions"
+    ],
+    "correctAnswer": "Private space tourism",
+    "Help": "Commercial space companies expanded opportunities for private space travel."
+  },
+  {
+    "question": "Which pandemic-related policy change occurred in major countries in 2023-2024?",
+    "options": [
+      "Return to lockdowns",
+      "Lifting of most COVID-19 restrictions",
+      "New vaccine requirements",
+      "Mask mandates reinstated"
+    ],
+    "correctAnswer": "Lifting of most COVID-19 restrictions",
+    "Help": "Most countries discontinued major COVID-19 restrictions as the pandemic transitioned to endemic status."
+  },
+  {
+    "question": "What was a major tech industry development in 2024?",
+    "options": [
+      "Internet shutdown",
+      "AI regulation debates",
+      "Technology freeze",
+      "Browser elimination"
+    ],
+    "correctAnswer": "AI regulation debates",
+    "Help": "Governments and organizations debated how to regulate artificial intelligence."
+  },
+  {
+    "question": "Which celebrity couple's relationship became a major tabloid story in 2023-2024?",
+    "options": [
+      "Multiple high-profile couples",
+      "Few notable celebrity relationships",
+      "No significant celebrity news",
+      "Only political figures"
+    ],
+    "correctAnswer": "Multiple high-profile couples",
+    "Help": "Various celebrity relationships and breakups received significant media attention."
+  },
+  {
+    "question": "What major disaster or humanitarian crisis occurred in 2024?",
+    "options": [
+      "Turkish earthquake aftermath",
+      "Gaza humanitarian crisis",
+      "Palestinian-Israeli conflict escalation",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "Help": "Multiple humanitarian crises and conflicts affected the region during this period."
+  },
+  {
+    "question": "Which streaming service made significant changes in 2023-2024?",
+    "options": [
+      "Netflix password sharing restrictions",
+      "Disney+ price increases",
+      "All major platforms adjusted pricing",
+      "Streaming eliminated advertising"
+    ],
+    "correctAnswer": "All major platforms adjusted pricing",
+    "Help": "Multiple streaming services modified their pricing and subscription models."
+  },
+  {
+    "question": "What was a major political development in Europe in 2024?",
+    "options": [
+      "EU expansion",
+      "European elections and potential political shifts",
+      "NATO dissolution",
+      "Brexit reversal"
+    ],
+    "correctAnswer": "European elections and potential political shifts",
+    "Help": "European Parliament elections occurred in 2024 with political implications."
+  },
+  {
+    "question": "Which renewable energy milestone was achieved in 2024?",
+    "options": [
+      "First coal plant closure",
+      "Record solar/wind capacity additions",
+      "100% renewable energy",
+      "Oil production increase"
+    ],
+    "correctAnswer": "Record solar/wind capacity additions",
+    "Help": "Renewable energy capacity continued to grow at record rates."
+  },
+  {
+    "question": "What significant sports development occurred in 2024?",
+    "options": [
+      "NFL expansion",
+      "World Cup held in specific location",
+      "NBA international expansion",
+      "Multiple major sporting events"
+    ],
+    "correctAnswer": "Multiple major sporting events",
+    "Help": "2024 featured several major international sporting competitions."
+  },
+  {
+    "question": "Which company made a major acquisition or merger in 2024?",
+    "options": [
+      "Microsoft acquisitions",
+      "Tech company consolidation",
+      "Multiple corporate restructures",
+      "No major M&A activity"
+    ],
+    "correctAnswer": "Multiple corporate restructures",
+    "Help": "Various companies made strategic restructuring and acquisition decisions."
+  },
+  {
+    "question": "What was a significant medical breakthrough in 2024?",
+    "options": [
+      "New cancer treatment approved",
+      "Alzheimer's drug developments",
+      "Pandemic vaccine developments",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "Help": "Multiple medical breakthroughs and approvals occurred in 2024."
+  },
+  {
+    "question": "Which country hosted a significant international conference in 2024?",
+    "options": [
+      "Switzerland",
+      "Multiple nations hosted conferences",
+      "Brazil",
+      "Egypt"
+    ],
+    "correctAnswer": "Multiple nations hosted conferences",
+    "Help": "Various important international conferences and summits occurred globally."
+  },
+  {
+    "question": "What was a major development in climate negotiations in 2024?",
+    "options": [
+      "Paris Agreement strengthened",
+      "Climate finance discussions",
+      "Coal phase-out agreements",
+      "Climate negotiations continued"
+    ],
+    "correctAnswer": "Climate negotiations continued",
+    "Help": "International climate negotiations and commitments continued to evolve."
+  },
+  {
+    "question": "Which human rights issue gained significant attention in 2024?",
+    "options": [
+      "Press freedom",
+      "Women's rights",
+      "LGBTQ+ rights",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "Help": "Multiple human rights issues received significant international attention."
+  },
+  {
+    "question": "What major infrastructure project was completed or progressed in 2024?",
+    "options": [
+      "High-speed rail expansion",
+      "Bridge construction",
+      "Port developments",
+      "Multiple infrastructure projects"
+    ],
+    "correctAnswer": "Multiple infrastructure projects",
+    "Help": "Various infrastructure projects advanced globally in 2024."
+  },
+  {
+    "question": "Which educational institution made major news in 2024?",
+    "options": [
+      "University scandal",
+      "Academic research breakthrough",
+      "Enrollment changes",
+      "Multiple educational developments"
+    ],
+    "correctAnswer": "Multiple educational developments",
+    "Help": "Various educational institutions made significant news in 2024."
+  },
+  {
+    "question": "What was a significant agricultural development in 2024?",
+    "options": [
+      "Crop failure",
+      "Biotechnology advances",
+      "Climate impact on crops",
+      "Farming innovation"
+    ],
+    "correctAnswer": "Farming innovation",
+    "Help": "Agricultural technology and practices continued to innovate."
+  },
+  {
+    "question": "Which athlete retired or had a major career change in 2024?",
+    "options": [
+      "Multiple athletes",
+      "No significant retirements",
+      "Few notable changes",
+      "Only young athletes"
+    ],
+    "correctAnswer": "Multiple athletes",
+    "Help": "Several prominent athletes made significant career transitions in 2024."
+  }
+]

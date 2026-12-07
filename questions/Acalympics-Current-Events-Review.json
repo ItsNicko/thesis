@@ -1,0 +1,1311 @@
+{
+  "testName": "Acalympics Current Events Review",
+  "topics": [
+    {
+      "topic": "Current Events",
+      "questions": [
+        {
+          "question": "Which financial institution was among those that collapsed during the U.S. regional banking instability in early 2023?",
+          "options": [
+            "Silicon Valley Bank",
+            "Lehman Brothers",
+            "Washington Mutual",
+            "First National Trust"
+          ],
+          "correctAnswer": "Silicon Valley Bank",
+          "Help": "Silicon Valley Bank (SVB) collapsed in March 2023, triggering a regional banking crisis.",
+          "topic": "Banking crisis",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific cinematic milestone did the Indian film 'Pathaan' achieve in early 2023?",
+          "options": [
+            "It won the Academy Award for Best International Feature",
+            "It became one of the highest-grossing Indian films of the year",
+            "It was the first Bollywood movie filmed entirely in outer space",
+            "It broke the record for longest runtime of a theatrical release"
+          ],
+          "correctAnswer": "It became one of the highest-grossing Indian films of the year",
+          "Help": "Pathaan achieved immense box office success globally upon its release in 2023.",
+          "topic": "Pathaan film success",
+          "difficulty": 2
+        },
+        {
+          "question": "Who achieved a historic political milestone in Mexico by winning the presidential election held in 2024?",
+          "options": [
+            "Xóchitl Gálvez",
+            "Claudia Sheinbaum",
+            "Andrés Manuel López Obrador",
+            "Beatriz Gutiérrez Müller"
+          ],
+          "correctAnswer": "Claudia Sheinbaum",
+          "Help": "Claudia Sheinbaum became Mexico's first female president following the 2024 election.",
+          "topic": "Mexico 2024 election",
+          "difficulty": 2
+        },
+        {
+          "question": "Which social media platform underwent a rebranding under its new owner Elon Musk, changing its name to a single letter?",
+          "options": [
+            "Instagram",
+            "Threads",
+            "X",
+            "BlueSky"
+          ],
+          "correctAnswer": "X",
+          "Help": "Elon Musk rebranded Twitter to X following his $44 billion acquisition.",
+          "topic": "Twitter rebrand to X",
+          "difficulty": 2
+        },
+        {
+          "question": "At the 96th Academy Awards held in March 2024, which biographical drama film dominated the ceremony by winning seven Oscars, including Best Picture?",
+          "options": [
+            "Barbie",
+            "Oppenheimer",
+            "Poor Things",
+            "Killers of the Flower Moon"
+          ],
+          "correctAnswer": "Oppenheimer",
+          "Help": "Christopher Nolan's biographical drama about J. Robert Oppenheimer swept the 2024 Academy Awards.",
+          "topic": "2024 Academy Awards",
+          "difficulty": 2
+        },
+        {
+          "question": "Which tech startup's board dramatically dismissed and then reinstated its CEO Sam Altman over a tumultuous weekend in November 2023?",
+          "options": [
+            "Anthropic",
+            "OpenAI",
+            "DeepMind",
+            "Cohere"
+          ],
+          "correctAnswer": "OpenAI",
+          "Help": "OpenAI experienced a high-profile boardroom coup and quick reinstatement of CEO Sam Altman.",
+          "topic": "Tech Industry Governance 2023",
+          "difficulty": 2
+        },
+        {
+          "question": "In June 2024, voters across the 27 member states participated in elections for which major transnational legislative body?",
+          "options": [
+            "European Parliament",
+            "Council of Europe",
+            "African Union Assembly",
+            "Association of Southeast Asian Nations"
+          ],
+          "correctAnswer": "European Parliament",
+          "Help": "The European Parliament elections were held across member nations in June 2024.",
+          "topic": "2024 European Elections",
+          "difficulty": 2
+        },
+        {
+          "question": "Which singer-songwriter achieved billionaire status in late 2023 largely driven by the unprecedented economic impact of the Eras Tour?",
+          "options": [
+            "Beyoncé",
+            "Rihanna",
+            "Taylor Swift",
+            "Billie Eilish"
+          ],
+          "correctAnswer": "Taylor Swift",
+          "Help": "Taylor Swift attained billionaire status in late 2023 due to the record-shattering success of her tour.",
+          "topic": "Entertainment Economy 2023",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the official theme or focus of the historic climate text adopted at the conclusion of COP28 in Dubai?",
+          "options": [
+            "Complete global ban on all petroleum extraction by 2040",
+            "Transition away from fossil fuels in energy systems",
+            "Immediate taxation of international maritime shipping",
+            "Mandatory carbon neutrality targets for all developing nations"
+          ],
+          "correctAnswer": "Transition away from fossil fuels in energy systems",
+          "Help": "COP28 marked the first time a UN climate pact explicitly mentioned moving away from fossil fuels.",
+          "topic": "COP28 Agreements",
+          "difficulty": 2
+        },
+        {
+          "question": "Which country's parliamentary elections in October 2023 resulted in the defeat of the long-ruling Law and Justice (PiS) party and the formation of a pro-EU coalition led by Donald Tusk?",
+          "options": [
+            "Poland",
+            "Hungary",
+            "Slovakia",
+            "Romania"
+          ],
+          "correctAnswer": "Poland",
+          "Help": "Poland's October 2023 election brought a significant political realignment toward European integration.",
+          "topic": "European Politics 2023",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent imprisoned human rights activist and anti-corruption campaigner was awarded the 2023 Nobel Peace Prize?",
+          "options": [
+            "Alexei Navalny",
+            "Narges Mohammadi",
+            "Sviatlana Tsikhanouskaya",
+            "Ilham Tohti"
+          ],
+          "correctAnswer": "Narges Mohammadi",
+          "Help": "Iranian activist Narges Mohammadi received the 2023 Nobel Peace Prize for her fight against the oppression of women in Iran.",
+          "topic": "2023 Nobel Peace Prize",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent tech executive stepped down as CEO of Amazon in 2021, but remained deeply influential in corporate strategy and media investments through 2024?",
+          "options": [
+            "Andy Jassy",
+            "Jeff Bezos",
+            "Satya Nadella",
+            "Sundar Pichai"
+          ],
+          "correctAnswer": "Jeff Bezos",
+          "Help": "Jeff Bezos transitioned to Executive Chairman while Andy Jassy took over as CEO, though Bezos remained a central figure in corporate headlines.",
+          "topic": "Tech Leadership Changes",
+          "difficulty": 2
+        },
+        {
+          "question": "What major global sporting event was awarded to the United States, Canada, and Mexico to be co-hosted across North America?",
+          "options": [
+            "2026 FIFA World Cup",
+            "2028 Summer Olympics",
+            "2025 Rugby World Cup",
+            "2027 FIBA Basketball World Cup"
+          ],
+          "correctAnswer": "2026 FIFA World Cup",
+          "Help": "The tri-nation bid successfully secured the hosting rights for the upcoming men's FIFA soccer tournament.",
+          "topic": "International Sports Hosting",
+          "difficulty": 2
+        },
+        {
+          "question": "Which company became the first publicly traded corporate entity to reach a historic market capitalization of $3 trillion during the mid-2023 trading period?",
+          "options": [
+            "Microsoft Corporation",
+            "Alphabet Inc.",
+            "Apple Inc.",
+            "NVIDIA Corporation"
+          ],
+          "correctAnswer": "Apple Inc.",
+          "Help": "Apple crossed the $3 trillion market cap milestone driven by strong investor confidence in its consumer hardware ecosystem.",
+          "topic": "Corporate Financial Milestones",
+          "difficulty": 2
+        },
+        {
+          "question": "In the context of the Hollywood labor strikes of 2023, which two major guilds authorized historic simultaneous walkouts that halted most U.S. film and television production?",
+          "options": [
+            "SAG-AFTRA and WGA",
+            "DGA and IATSE",
+            "WGA and Producers Guild",
+            "SAG-AFTRA and Teamsters"
+          ],
+          "correctAnswer": "SAG-AFTRA and WGA",
+          "Help": "Both the Writers Guild of America and the Screen Actors Guild went on strike to negotiate better residual pay and protections against artificial intelligence.",
+          "topic": "Entertainment Industry Strikes",
+          "difficulty": 2
+        },
+        {
+          "question": "Which deep-sea submersible imploded in June 2023 during an expedition to view the wreckage of the RMS Titanic, resulting in international media coverage?",
+          "options": [
+            "Titan",
+            "Nautile",
+            "Mir",
+            "Trieste"
+          ],
+          "correctAnswer": "Titan",
+          "Help": "Operated by OceanGate, the Titan submersible suffered a catastrophic structural failure during its descent.",
+          "topic": "2023 Maritime Incidents",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific generative artificial intelligence capability did OpenAI introduce in early 2024 with the announcement of its text-to-video model named Sora?",
+          "options": [
+            "Generating high-definition video clips from text prompts",
+            "Real-time translation of live television broadcasts",
+            "Automated composition of full symphonic orchestral scores",
+            "Autonomous drone navigation using spatial computing"
+          ],
+          "correctAnswer": "Generating high-definition video clips from text prompts",
+          "Help": "Sora demonstrated the ability to generate intricate and realistic video scenes up to a minute long directly from descriptive text instructions.",
+          "topic": "Artificial Intelligence Breakthroughs",
+          "difficulty": 2
+        },
+        {
+          "question": "Which pop superstar launched the blockbuster Renaissance World Tour in 2023, which later became a major concert film released in cinemas worldwide?",
+          "options": [
+            "Beyoncé",
+            "Rihanna",
+            "Lady Gaga",
+            "Adele"
+          ],
+          "correctAnswer": "Beyoncé",
+          "Help": "Beyoncé's Renaissance World Tour broke box office records and celebrated ballroom dance culture and house music history.",
+          "topic": "Music Industry Tours",
+          "difficulty": 2
+        },
+        {
+          "question": "Which semiconductor manufacturer experienced unprecedented stock valuation surges through 2023 and 2024 due to its dominance in supplying chips essential for training large AI models?",
+          "options": [
+            "NVIDIA",
+            "Intel",
+            "Qualcomm",
+            "AMD"
+          ],
+          "correctAnswer": "NVIDIA",
+          "Help": "NVIDIA's specialized graphics processing units (GPUs) became the primary hardware backbone for artificial intelligence research and deployment.",
+          "topic": "Semiconductor Industry Trends",
+          "difficulty": 2
+        },
+        {
+          "question": "Which financial institution acquired troubled rival Credit Suisse in an emergency government-brokered rescue deal finalized in 2023?",
+          "options": [
+            "UBS Group AG",
+            "Deutsche Bank",
+            "JPMorgan Chase",
+            "Barclays"
+          ],
+          "correctAnswer": "UBS Group AG",
+          "Help": "In March 2023, Swiss authorities orchestrated a takeover where UBS agreed to buy Credit Suisse to prevent a broader financial meltdown.",
+          "topic": "Banking and finance",
+          "difficulty": 2
+        },
+        {
+          "question": "Which country officially became the 32nd member of the North Atlantic Treaty Organization (NATO) in March 2024?",
+          "options": [
+            "Sweden",
+            "Finland",
+            "Ukraine",
+            "Austria"
+          ],
+          "correctAnswer": "Sweden",
+          "Help": "Sweden completed its accession process and officially joined NATO in March 2024, following Finland's entry the previous year.",
+          "topic": "International relations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which cinematic release directed by Greta Gerwig became the highest-grossing film worldwide of 2023?",
+          "options": [
+            "Barbie",
+            "The Super Mario Bros. Movie",
+            "Avatar: The Way of Water",
+            "Guardians of the Galaxy Vol. 3"
+          ],
+          "correctAnswer": "Barbie",
+          "Help": "Greta Gerwig's Barbie grossed over $1.4 billion globally to lead the box office charts for 2023.",
+          "topic": "Entertainment and culture",
+          "difficulty": 2
+        },
+        {
+          "question": "Which emerging market nation officially assumed the rotating presidency of the BRICS bloc for the year 2024?",
+          "options": [
+            "Russia",
+            "Brazil",
+            "South Africa",
+            "China"
+          ],
+          "correctAnswer": "Russia",
+          "Help": "Russia took over the rotating BRICS presidency for 2024, hosting the group's annual summit in Kazan in October.",
+          "topic": "Global geopolitics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which tech giant became the world's most valuable publicly traded company in mid-2024, briefly surpassing Microsoft and Apple due to soaring demand for artificial intelligence hardware?",
+          "options": [
+            "NVIDIA",
+            "Alphabet",
+            "Meta",
+            "Tesla"
+          ],
+          "correctAnswer": "NVIDIA",
+          "Help": "Driven by explosive demand for its AI graphics processing units, NVIDIA briefly claimed the title of the world's most valuable company in 2024.",
+          "topic": "Corporate business",
+          "difficulty": 2
+        },
+        {
+          "question": "Which country held the rotating presidency of the Council of the European Union from July through December 2024?",
+          "options": [
+            "Hungary",
+            "Poland",
+            "Czechia",
+            "Slovakia"
+          ],
+          "correctAnswer": "Hungary",
+          "Help": "EU member states hold the Council presidency for six months; Hungary held it in the second half of 2024.",
+          "topic": "European politics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which company launched its groundbreaking Starship rocket on multiple integrated flight tests throughout 2023 and 2024, achieving the first successful catch of a returning booster by launch tower arms?",
+          "options": [
+            "SpaceX",
+            "Blue Origin",
+            "Virgin Galactic",
+            "Rocket Lab"
+          ],
+          "correctAnswer": "SpaceX",
+          "Help": "SpaceX conducted several orbital flight tests of its Starship megarocket, achieving a historic catch of the Super Heavy booster in October 2024.",
+          "topic": "Aerospace innovation",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific institution faced massive public protests and a severe political crisis in early 2023 over proposed judicial overhaul legislation backed by Benjamin Netanyahu's government?",
+          "options": [
+            "The Supreme Court of Israel",
+            "The Knesset legislative assembly",
+            "The Bank of Israel regulatory board",
+            "The High Court of Justice in London"
+          ],
+          "correctAnswer": "The Knesset legislative assembly",
+          "Help": "The judicial reform package sparked widespread national demonstrations and legislative debates throughout early 2023.",
+          "topic": "Global Politics",
+          "difficulty": 2
+        },
+        {
+          "question": "In the historic 2023 streaming wars milestone, which subscription service surpassed Netflix in total global paid subscriber count by the end of that year?",
+          "options": [
+            "Amazon Prime Video",
+            "Disney+",
+            "Paramount+",
+            "Warner Bros. Discovery Max"
+          ],
+          "correctAnswer": "Disney+",
+          "Help": "Combined metrics across its bundle platforms propelled Disney's streaming services to major subscriber milestones.",
+          "topic": "Media and Entertainment",
+          "difficulty": 2
+        },
+        {
+          "question": "Which tech giant unveiled its long-anticipated Vision Pro mixed-reality headset during its Worldwide Developers Conference in mid-2023?",
+          "options": [
+            "Meta Platforms",
+            "Google Corporation",
+            "Apple Inc.",
+            "Microsoft Corporation"
+          ],
+          "correctAnswer": "Apple Inc.",
+          "Help": "The high-end spatial computing device marked the company's first major new hardware category in years.",
+          "topic": "Technology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which island nation experienced catastrophic and deadly wildfires in August 2023, largely devastating the historic town of Lahaina?",
+          "options": [
+            "Iceland",
+            "Hawaii",
+            "New Zealand",
+            "Japan"
+          ],
+          "correctAnswer": "Hawaii",
+          "Help": "Severe drought and hurricane-driven winds fueled the fast-moving wildfires on Maui.",
+          "topic": "Natural Disasters",
+          "difficulty": 2
+        },
+        {
+          "question": "What major regulatory milestone did the European Union formally adopt in early 2024 to establish comprehensive risk-based guardrails for artificial intelligence systems?",
+          "options": [
+            "The Artificial Intelligence Act",
+            "The Digital Markets Act",
+            "The General Data Protection Regulation II",
+            "The Trans-European Tech Accord"
+          ],
+          "correctAnswer": "The Artificial Intelligence Act",
+          "Help": "The EU's landmark legislation categorized AI applications by risk levels to protect safety and fundamental rights.",
+          "topic": "Technology Regulation",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent cryptocurrency exchange and its founder pleaded guilty to federal criminal charges and agreed to a multi-billion dollar penalty in late 2023?",
+          "options": [
+            "FTX",
+            "Coinbase",
+            "Binance",
+            "Kraken"
+          ],
+          "correctAnswer": "Binance",
+          "Help": "The settlement involved major structural compliance overhauls and leadership changes at the digital asset firm.",
+          "topic": "Financial Crime",
+          "difficulty": 2
+        },
+        {
+          "question": "Which nation successfully concluded a multi-party democratic general election in early 2024 that resulted in the return of a coalition government led by former Prime Minister Shehbaz Sharif?",
+          "options": [
+            "Pakistan",
+            "Bangladesh",
+            "Sri Lanka",
+            "Indonesia"
+          ],
+          "correctAnswer": "Pakistan",
+          "Help": "The parliamentary elections followed months of political uncertainty and legal maneuvers involving former leaders.",
+          "topic": "International Politics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which sports franchise secured victory in the 2023 Super Bowl LVII, defeating the Philadelphia Eagles in a tightly contested matchup?",
+          "options": [
+            "Kansas City Chiefs",
+            "San Francisco 49ers",
+            "Cincinnati Bengals",
+            "Dallas Cowboys"
+          ],
+          "correctAnswer": "Kansas City Chiefs",
+          "Help": "The thrilling championship game came down to a late-game field goal determining the final score.",
+          "topic": "Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major retail and technology conglomerate announced plans to significantly expand its drone delivery operations to multiple new metropolitan areas throughout 2023 and 2024?",
+          "options": [
+            "Amazon",
+            "Walmart",
+            "Target",
+            "Alibaba"
+          ],
+          "correctAnswer": "Amazon",
+          "Help": "Amazon continued expanding its Prime Air drone delivery network into suburban communities.",
+          "topic": "Corporate Technology Developments",
+          "difficulty": 2
+        },
+        {
+          "question": "What major global sporting organization officially recognized flag football as an official sport program for the upcoming 2028 Summer Olympic Games during a meeting in Mumbai in late 2023?",
+          "options": [
+            "International Olympic Committee",
+            "Global Association of International Sports Federations",
+            "World Games Association",
+            "International Sports Broadcasting Union"
+          ],
+          "correctAnswer": "International Olympic Committee",
+          "Help": "The IOC voted in Mumbai to include flag football alongside four other sports for Los Angeles 2028.",
+          "topic": "International Sports Governance",
+          "difficulty": 2
+        },
+        {
+          "question": "Which vaccine manufacturer announced positive late-stage clinical trial results for its combined messenger RNA-based influenza and COVID-19 booster shot during late 2023?",
+          "options": [
+            "Moderna",
+            "Pfizer",
+            "Novavax",
+            "AstraZeneca"
+          ],
+          "correctAnswer": "Moderna",
+          "Help": "Moderna shared promising data regarding its combination respiratory vaccine candidates in late 2023.",
+          "topic": "Medical and Pharmaceutical Breakthroughs",
+          "difficulty": 2
+        },
+        {
+          "question": "Which historic labor union in the United States executed the 'Stand Up Strike' strategy against Detroit's major automotive manufacturers in late 2023?",
+          "options": [
+            "United Auto Workers",
+            "Teamsters Union",
+            "Machinists and Aerospace Workers",
+            "Steelworkers of America"
+          ],
+          "correctAnswer": "United Auto Workers",
+          "Help": "The UAW targeted specific assembly plants selectively rather than executing a total industry walkout.",
+          "topic": "Labor Movements and Economic Strikes",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the title of the acclaimed biographical drama released in late 2023 that chronicled the life and career of legendary conductor Leonard Bernstein?",
+          "options": [
+            "Maestro",
+            "Tár",
+            "The Fabelmans",
+            "Babylon"
+          ],
+          "correctAnswer": "Maestro",
+          "Help": "Bradley Cooper directed and starred in Netflix's biographical drama 'Maestro', released in late 2023.",
+          "topic": "Cinema and Entertainment Releases",
+          "difficulty": 2
+        },
+        {
+          "question": "Which multinational energy corporation announced a massive acquisition of Pioneer Natural Resources in late 2023 valued at approximately $60 billion?",
+          "options": [
+            "ExxonMobil",
+            "Chevron",
+            "ConocoPhillips",
+            "BP"
+          ],
+          "correctAnswer": "ExxonMobil",
+          "Help": "ExxonMobil solidified its position in the Permian Basin by purchasing Pioneer Natural Resources in October 2023.",
+          "topic": "Energy Sector Mergers and Acquisitions",
+          "difficulty": 2
+        },
+        {
+          "question": "Which tech company faced a significant antitrust lawsuit filed by the U.S. Department of Justice and multiple state attorneys general in March 2024 regarding smartphone market dominance?",
+          "options": [
+            "Apple Inc.",
+            "Google",
+            "Meta Platforms",
+            "Microsoft"
+          ],
+          "correctAnswer": "Apple Inc.",
+          "Help": "The DOJ targeted Apple's ecosystem restrictions and competitive practices in a landmark 2024 antitrust complaint.",
+          "topic": "Antitrust and Regulatory Enforcement",
+          "difficulty": 2
+        },
+        {
+          "question": "What major cultural institution in London experienced a high-profile scandal involving the disappearance of approximately 2,000 catalogued artifacts discovered missing in mid-2023?",
+          "options": [
+            "British Museum",
+            "Natural History Museum",
+            "Victoria and Albert Museum",
+            "National Gallery"
+          ],
+          "correctAnswer": "British Museum",
+          "Help": "The British Museum faced severe international scrutiny after thousands of missing items were revealed to have been stolen or damaged.",
+          "topic": "Cultural Heritage and Museums",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major global energy firm was involved in a record-breaking $60 billion acquisition of Pioneer Natural Resources finalized in late 2023?",
+          "options": [
+            "ExxonMobil",
+            "Chevron Corporation",
+            "BP plc",
+            "Shell plc"
+          ],
+          "correctAnswer": "ExxonMobil",
+          "Help": "ExxonMobil solidified its position in the Permian Basin through its massive buyout of Pioneer Natural Resources.",
+          "topic": "Energy Sector Consolidation",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prestigious literary award recognized Paul Lynch in late 2023 for his dystopian novel 'Prophet Song'?",
+          "options": [
+            "The Booker Prize",
+            "The Pulitzer Prize for Fiction",
+            "The National Book Award",
+            "The International Dublin Literary Award"
+          ],
+          "correctAnswer": "The Booker Prize",
+          "Help": "Irish author Paul Lynch won the 2023 Booker Prize for his gripping novel set in a totalitarian Ireland.",
+          "topic": "Literature and Awards",
+          "difficulty": 2
+        },
+        {
+          "question": "Which country's government faced massive nationwide protests throughout 2023 regarding controversial judicial reform legislation advanced by Benjamin Netanyahu's coalition?",
+          "options": [
+            "Israel",
+            "Hungary",
+            "South Korea",
+            "Brazil"
+          ],
+          "correctAnswer": "Israel",
+          "Help": "The proposed judicial overhaul sparked unprecedented domestic unrest and societal division within Israel.",
+          "topic": "Global Politics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which company successfully completed the first-ever booster catch using mechanical arms on its launch tower during a 2024 orbital test flight?",
+          "options": [
+            "Blue Origin",
+            "SpaceX",
+            "Rocket Lab",
+            "Virgin Galactic"
+          ],
+          "correctAnswer": "SpaceX",
+          "Help": "SpaceX achieved a milestone by catching the Super Heavy booster with its launch tower 'chopsticks'.",
+          "topic": "Aerospace Development",
+          "difficulty": 2
+        },
+        {
+          "question": "Which streaming platform announced a major crackdown on password sharing across global markets starting in 2023?",
+          "options": [
+            "Paramount+",
+            "Max",
+            "Netflix",
+            "Disney+"
+          ],
+          "correctAnswer": "Netflix",
+          "Help": "Netflix rolled out paid sharing measures globally to boost subscriber monetization.",
+          "topic": "Streaming Media",
+          "difficulty": 2
+        },
+        {
+          "question": "Which pharmaceutical company achieved widespread regulatory approvals for its RSV vaccine for older adults in 2023?",
+          "options": [
+            "Pfizer",
+            "Moderna",
+            "Johnson & Johnson",
+            "Novavax"
+          ],
+          "correctAnswer": "Pfizer",
+          "Help": "Pfizer launched Abrysvo following approvals for adult immunization.",
+          "topic": "Medical Breakthroughs",
+          "difficulty": 2
+        },
+        {
+          "question": "Which country's central bank raised interest rates significantly through 2023 to combat persistent multi-decade inflation highs?",
+          "options": [
+            "Federal Reserve",
+            "Bank of Japan",
+            "Bank of China",
+            "People's Bank of Brazil"
+          ],
+          "correctAnswer": "Federal Reserve",
+          "Help": "The U.S. Federal Reserve implemented aggressive rate hikes throughout 2023.",
+          "topic": "Global Economy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which technology firm introduced Gemini as its next-generation multimodal artificial intelligence model family in late 2023?",
+          "options": [
+            "Meta",
+            "Microsoft",
+            "Google",
+            "Amazon"
+          ],
+          "correctAnswer": "Google",
+          "Help": "Google rebranded its Bard chatbot ecosystem around the Gemini model family.",
+          "topic": "Artificial Intelligence",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major social media platform introduced a paid verification subscription service called 'Verified' in early 2023?",
+          "options": [
+            "Snapchat",
+            "TikTok",
+            "Instagram",
+            "Meta"
+          ],
+          "correctAnswer": "Meta",
+          "Help": "Meta rolled out subscription verification for Facebook and Instagram accounts.",
+          "topic": "Social Media",
+          "difficulty": 2
+        },
+        {
+          "question": "Which luxury fashion conglomerate surpassed a $500 billion market capitalization in 2023, a first for a European company?",
+          "options": [
+            "Kering",
+            "LVMH",
+            "Hermès",
+            "Chanel"
+          ],
+          "correctAnswer": "LVMH",
+          "Help": "LVMH reached record valuations driven by strong global demand for high-end goods.",
+          "topic": "Corporate Finance",
+          "difficulty": 2
+        },
+        {
+          "question": "Which social media platform faced nationwide legislative bans or forced divestiture bills in the United States during 2024?",
+          "options": [
+            "Discord",
+            "TikTok",
+            "Telegram",
+            "Pinterest"
+          ],
+          "correctAnswer": "TikTok",
+          "Help": "U.S. lawmakers passed legislation requiring ByteDance to divest TikTok or face a ban.",
+          "topic": "Digital Regulation",
+          "difficulty": 2
+        },
+        {
+          "question": "Which tech giant released its 'Llama' family of open-source large language models throughout 2023 and 2024 to compete in the generative artificial intelligence market?",
+          "options": [
+            "Meta",
+            "Apple",
+            "Amazon",
+            "Microsoft"
+          ],
+          "correctAnswer": "Meta",
+          "Help": "Meta released multiple iterations of its Llama open-source models during this period.",
+          "topic": "Technology and Artificial Intelligence",
+          "difficulty": 2
+        },
+        {
+          "question": "Which international organization elected former Prime Minister of Luxembourg Xavier Bettel as its next president of the General Assembly?",
+          "options": [
+            "United Nations",
+            "World Health Organization",
+            "European Parliament",
+            "North Atlantic Treaty Organization"
+          ],
+          "correctAnswer": "United Nations",
+          "Help": "The UN General Assembly leadership rotates regularly among regional groups.",
+          "topic": "International Diplomacy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent video game developer and publisher was acquired by Microsoft for nearly $69 billion in late 2023 following prolonged antitrust regulatory reviews?",
+          "options": [
+            "Electronic Arts",
+            "Take-Two Interactive",
+            "Activision Blizzard",
+            "Ubisoft Entertainment"
+          ],
+          "correctAnswer": "Activision Blizzard",
+          "Help": "The historic gaming merger concluded after clearance from major international regulators.",
+          "topic": "Corporate Mergers",
+          "difficulty": 2
+        },
+        {
+          "question": "Which artist's record-breaking concert documentary film became the highest-grossing concert film of all time following its theatrical release in late 2023?",
+          "options": [
+            "Taylor Swift",
+            "Harry Styles",
+            "Billie Eilish",
+            "Bruce Springsteen"
+          ],
+          "correctAnswer": "Taylor Swift",
+          "Help": "The Eras Tour film shattered box office expectations during its autumn run.",
+          "topic": "Entertainment and Cinema",
+          "difficulty": 2
+        },
+        {
+          "question": "What major global sporting event concluded in February 2024 with the host nation defeating Jordan in the final match of the tournament?",
+          "options": [
+            "AFC Asian Cup",
+            "CAF Africa Cup of Nations",
+            "CONCACAF Gold Cup",
+            "Copa América"
+          ],
+          "correctAnswer": "AFC Asian Cup",
+          "Help": "Qatar hosted the 2023 AFC Asian Cup, which concluded early in 2024.",
+          "topic": "International Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent technology enterprise completed the acquisition of game developer Activision Blizzard for roughly $69 billion in late 2023?",
+          "options": [
+            "Sony Group Corporation",
+            "Microsoft Corporation",
+            "Amazon.com Inc.",
+            "Tencent Holdings"
+          ],
+          "correctAnswer": "Microsoft Corporation",
+          "Help": "Microsoft closed its massive acquisition of Activision Blizzard after clearing regulatory hurdles.",
+          "topic": "Tech Mergers",
+          "difficulty": 2
+        },
+        {
+          "question": "Which historic Nordic nation finalized its formal accession procedures to become a member of the North Atlantic Treaty Organization (NATO) in March 2024?",
+          "options": [
+            "Sweden",
+            "Finland",
+            "Austria",
+            "Ukraine"
+          ],
+          "correctAnswer": "Sweden",
+          "Help": "Sweden officially joined NATO in March 2024 following the approval of all member states.",
+          "topic": "International Alliances",
+          "difficulty": 2
+        },
+        {
+          "question": "Which cinematic release directed by Greta Gerwig achieved record-breaking ticket sales to become the highest-grossing global film of 2023?",
+          "options": [
+            "Barbie",
+            "Oppenheimer",
+            "The Super Mario Bros. Movie",
+            "Avatar: The Way of Water"
+          ],
+          "correctAnswer": "Barbie",
+          "Help": "Barbie dominated the global box office throughout the summer of 2023.",
+          "topic": "Entertainment",
+          "difficulty": 2
+        },
+        {
+          "question": "Which tech titan became the world's most valuable publicly traded company in mid-2024 due to soaring demand for hardware essential for training large AI models?",
+          "options": [
+            "Apple Inc.",
+            "NVIDIA",
+            "Microsoft",
+            "Alphabet Inc."
+          ],
+          "correctAnswer": "NVIDIA",
+          "Help": "NVIDIA experienced unprecedented stock valuation surges driven by its dominant market share in AI chips.",
+          "topic": "Corporate Markets",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary work by author Paul Lynch was awarded the prestigious Booker Prize in late 2023?",
+          "options": [
+            "Prophet Song",
+            "The Covenant",
+            "Western Lane",
+            "This Other Eden"
+          ],
+          "correctAnswer": "Prophet Song",
+          "Help": "Paul Lynch won the 2023 Booker Prize for his dystopian novel set in a collapsing Ireland.",
+          "topic": "Literature",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent cryptocurrency exchange platform and its founder agreed to plead guilty to federal criminal charges and pay billions in penalties in late 2023?",
+          "options": [
+            "Coinbase",
+            "Binance",
+            "FTX",
+            "Kraken"
+          ],
+          "correctAnswer": "Binance",
+          "Help": "Binance reached a massive settlement with U.S. authorities regarding regulatory and criminal violations.",
+          "topic": "Cryptocurrency",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major international athletic organization officially voted to include flag football on the sports program for the 2028 Summer Olympic Games?",
+          "options": [
+            "International Olympic Committee",
+            "World Games Association",
+            "Global Association of International Sports Federations",
+            "International Paralympic Committee"
+          ],
+          "correctAnswer": "International Olympic Committee",
+          "Help": "The IOC approved flag football along with several other sports during a session in Mumbai.",
+          "topic": "International Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent technology firm completed the multi-billion dollar acquisition of gaming giant Activision Blizzard in late 2023 after clearing prolonged international antitrust reviews?",
+          "options": [
+            "Microsoft Corporation",
+            "Sony Interactive Entertainment",
+            "Amazon Game Studios",
+            "Tencent Holdings"
+          ],
+          "correctAnswer": "Microsoft Corporation",
+          "Help": "Microsoft finalized the nearly $69 billion purchase of Activision Blizzard in October 2023.",
+          "topic": "Corporate Mergers",
+          "difficulty": 2
+        },
+        {
+          "question": "Which blockbuster cinematic release directed by Greta Gerwig dominated the global box office in 2023, setting multiple records for a film directed by a woman?",
+          "options": [
+            "Barbie",
+            "Little Women",
+            "Lady Bird",
+            "Wonka"
+          ],
+          "correctAnswer": "Barbie",
+          "Help": "The Barbie movie became the highest-grossing global film of 2023.",
+          "topic": "Cinema and Entertainment",
+          "difficulty": 2
+        },
+        {
+          "question": "Which semiconductor and hardware titan surpassed historic market valuation milestones in mid-2024 due to unprecedented global demand for its AI-accelerating graphics processing units?",
+          "options": [
+            "NVIDIA",
+            "Intel",
+            "AMD",
+            "Qualcomm"
+          ],
+          "correctAnswer": "NVIDIA",
+          "Help": "NVIDIA's valuation surged dramatically in 2024 driven by the generative AI boom.",
+          "topic": "Technology Markets",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary work by Irish author Paul Lynch was awarded the prestigious Booker Prize in late 2023 for its dystopian narrative set in a totalitarian Ireland?",
+          "options": [
+            "Prophet Song",
+            "The Colony",
+            "Old God's Time",
+            "Small Things Like These"
+          ],
+          "correctAnswer": "Prophet Song",
+          "Help": "Paul Lynch won the 2023 Booker Prize with his novel Prophet Song.",
+          "topic": "Literature and Awards",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major global sporting tournament concluded in early 2024 with the host nation defeating Jordan in the championship match?",
+          "options": [
+            "AFC Asian Cup",
+            "Africa Cup of Nations",
+            "CONCACAF Gold Cup",
+            "Copa America"
+          ],
+          "correctAnswer": "AFC Asian Cup",
+          "Help": "Qatar hosted and won the AFC Asian Cup tournament that concluded in February 2024.",
+          "topic": "International Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "Which pop superstar's cinematic concert film became the highest-grossing concert film of all time following its worldwide theatrical release in late 2023?",
+          "options": [
+            "Taylor Swift",
+            "Beyonce",
+            "Billie Eilish",
+            "Harry Styles"
+          ],
+          "correctAnswer": "Taylor Swift",
+          "Help": "The Eras Tour concert film shattered box office records after its late 2023 release.",
+          "topic": "Music and Culture",
+          "difficulty": 2
+        },
+        {
+          "question": "Which country won the 2024 UEFA European Football Championship (Euro 2024) held in Germany?",
+          "options": [
+            "France",
+            "England",
+            "Spain",
+            "Germany"
+          ],
+          "correctAnswer": "Spain",
+          "Help": "Spain secured their record-fourth European Championship title by defeating England in the final.",
+          "topic": "International sports",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the title of the fantasy adventure film sequel directed by Denis Villeneuve that dominated global box offices in early 2024?",
+          "options": [
+            "Avatar: Fire and Ash",
+            "Dune: Part Two",
+            "Furiosa: A Mad Max Saga",
+            "Gladiator II"
+          ],
+          "correctAnswer": "Dune: Part Two",
+          "Help": "Dune: Part Two was released in March 2024 to widespread critical acclaim and massive box office success.",
+          "topic": "Entertainment and cinema",
+          "difficulty": 2
+        },
+        {
+          "question": "Which commercial aerospace company successfully launched its massive Starship rocket on multiple integrated test flights throughout 2023 and 2024?",
+          "options": [
+            "Blue Origin",
+            "Virgin Galactic",
+            "SpaceX",
+            "Rocket Lab"
+          ],
+          "correctAnswer": "SpaceX",
+          "Help": "SpaceX conducted several high-profile orbital flight tests of its Starship megarocket system.",
+          "topic": "Space exploration",
+          "difficulty": 2
+        },
+        {
+          "question": "Which tech giant faced major European Union regulatory scrutiny and massive antitrust fines in early 2024 regarding its App Store rules for music streaming services?",
+          "options": [
+            "Apple Inc.",
+            "Google LLC",
+            "Microsoft Corporation",
+            "Meta Platforms"
+          ],
+          "correctAnswer": "Apple Inc.",
+          "Help": "The European Commission fined Apple nearly 1.84 billion euros for abusing its dominant position in the distribution of music streaming apps.",
+          "topic": "Global regulation and tech",
+          "difficulty": 2
+        },
+        {
+          "question": "Which cinematic masterpiece directed by Christopher Nolan dominated the 96th Academy Awards in March 2024, winning Best Picture and multiple other major Oscars?",
+          "options": [
+            "Killers of the Flower Moon",
+            "Poor Things",
+            "Oppenheimer",
+            "The Zone of Interest"
+          ],
+          "correctAnswer": "Oppenheimer",
+          "Help": "Oppenheimer swept the 2024 Academy Awards, securing seven Oscars including Best Picture, Best Director, and Best Actor.",
+          "topic": "Entertainment and cinema",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major global aerospace manufacturer experienced intense public and regulatory scrutiny throughout early 2024 following a high-profile door plug blowout incident on a 737 MAX 9 aircraft?",
+          "options": [
+            "Boeing",
+            "Airbus",
+            "Lockheed Martin",
+            "Bombardier"
+          ],
+          "correctAnswer": "Boeing",
+          "Help": "The Alaska Airlines flight incident involving a 737 MAX 9 led to major federal investigations and production caps for Boeing.",
+          "topic": "Aviation and Corporate News",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the title of the science fiction television adaptation released by Amazon Prime Video in April 2024 that received widespread critical acclaim and major Emmy nominations?",
+          "options": [
+            "Fallout",
+            "The Last of Us",
+            "Silos",
+            "The Foundation"
+          ],
+          "correctAnswer": "Fallout",
+          "Help": "Based on the popular video game franchise, 'Fallout' premiered in April 2024 and became a massive streaming hit.",
+          "topic": "Entertainment and Media",
+          "difficulty": 2
+        },
+        {
+          "question": "Which social media application experienced a temporary nationwide ban in the country of Nepal in late 2023 due to concerns over social harmony?",
+          "options": [
+            "TikTok",
+            "Instagram",
+            "Snapchat",
+            "Telegram"
+          ],
+          "correctAnswer": "TikTok",
+          "Help": "Nepal's government decided to restrict TikTok in November 2023, citing negative impacts on social structures.",
+          "topic": "Global Technology Regulation",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent retail pharmacy chain announced plans in 2024 to close hundreds of underperforming stores across the United States as part of a major corporate turnaround strategy?",
+          "options": [
+            "Walgreens",
+            "CVS Health",
+            "Rite Aid",
+            "Duane Reade"
+          ],
+          "correctAnswer": "Walgreens",
+          "Help": "Walgreens Boots Alliance announced extensive store footprint reductions in 2024 to improve financial stability.",
+          "topic": "Corporate Restructuring",
+          "difficulty": 2
+        },
+        {
+          "question": "Which African nation held a landmark general election in August 2023 that was later annulled by military leaders following a subsequent coup d'état?",
+          "options": [
+            "Gabon",
+            "Niger",
+            "Mali",
+            "Burkina Faso"
+          ],
+          "correctAnswer": "Gabon",
+          "Help": "Gabon's military officers seized power immediately after the disputed August 2023 election results that extended President Ali Bongo's rule.",
+          "topic": "International Politics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which country secured its first-ever UEFA European Championship title in women's football by winning the 2023 FIFA Women's World Cup?",
+          "options": [
+            "Spain",
+            "England",
+            "Sweden",
+            "Australia"
+          ],
+          "correctAnswer": "Spain",
+          "Help": "Spain defeated England in the 2023 final held in Sydney, Australia.",
+          "topic": "Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "Which social media platform officially introduced a text-based companion app called Threads in mid-2023 to compete directly with rival microblogging networks?",
+          "options": [
+            "Meta",
+            "Google",
+            "ByteDance",
+            "Snapchat"
+          ],
+          "correctAnswer": "Meta",
+          "Help": "Meta launched Threads as a text-based conversation app linked to Instagram.",
+          "topic": "Technology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major telecommunications and entertainment company agreed to a multi-billion dollar settlement with the U.S. Department of Justice regarding lead-sheathed cables in 2023?",
+          "options": [
+            "AT&T",
+            "Verizon",
+            "Comcast",
+            "T-Mobile"
+          ],
+          "correctAnswer": "AT&T",
+          "Help": "Lawsuits and environmental investigations focused on old telecom cables containing lead.",
+          "topic": "Business",
+          "difficulty": 2
+        },
+        {
+          "question": "Which professional golfer triumphed at The Masters tournament held at Augusta National in April 2023?",
+          "options": [
+            "Jon Rahm",
+            "Scottie Scheffler",
+            "Rory McIlroy",
+            "Brooks Koepka"
+          ],
+          "correctAnswer": "Jon Rahm",
+          "Help": "Spanish golfer Jon Rahm won the green jacket at the 2023 Masters Tournament.",
+          "topic": "Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "Which commercial shipping route suffered severe disruptions throughout late 2023 and 2024 due to militant attacks originating from Yemen?",
+          "options": [
+            "Red Sea",
+            "Panama Canal",
+            "Strait of Malacca",
+            "Suez Canal bypass routes"
+          ],
+          "correctAnswer": "Red Sea",
+          "Help": "Houthi attacks in the Red Sea forced shipping lines to reroute around Africa.",
+          "topic": "Geopolitics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent enterprise software company completed its massive $28 billion acquisition of cloud software provider Cerner in 2022?",
+          "options": [
+            "Oracle",
+            "Microsoft",
+            "Salesforce",
+            "IBM"
+          ],
+          "correctAnswer": "Oracle",
+          "Help": "Oracle finalized the acquisition to expand its presence in healthcare technology.",
+          "topic": "Technology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which private commercial space venture successfully achieved the first-ever 'catch' of a returning Super Heavy booster rocket using mechanical arms on the launch tower in late 2024?",
+          "options": [
+            "Blue Origin",
+            "Virgin Galactic",
+            "SpaceX",
+            "Rocket Lab"
+          ],
+          "correctAnswer": "SpaceX",
+          "Help": "SpaceX caught its Starship Super Heavy booster using the launch tower's 'chopsticks' mechanism during an October 2024 test flight.",
+          "topic": "Space Exploration",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prestigious literary award was granted in 2024 to author Samantha Harvey for her novel 'Orbital', which recounts a day aboard the International Space Station?",
+          "options": [
+            "The Booker Prize",
+            "The Pulitzer Prize for Fiction",
+            "The National Book Award",
+            "The Women's Prize for Fiction"
+          ],
+          "correctAnswer": "The Booker Prize",
+          "Help": "Samantha Harvey won the 2024 Booker Prize for 'Orbital', becoming the first woman to win since 2019.",
+          "topic": "Literature",
+          "difficulty": 2
+        },
+        {
+          "question": "Which historic capital city hosted the 2023 Pan American Games, marking the first time the multi-sport event was held in that country?",
+          "options": [
+            "Lima, Peru",
+            "Santiago, Chile",
+            "Bogota, Colombia",
+            "Buenos Aires, Argentina"
+          ],
+          "correctAnswer": "Santiago, Chile",
+          "Help": "Santiago, Chile successfully hosted the 2023 Pan American Games in October and November 2023.",
+          "topic": "International Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major global automaker announced a multi-billion dollar strategic investment and partnership in 2024 with American electric vehicle startup Rivian?",
+          "options": [
+            "Volkswagen Group",
+            "General Motors",
+            "Toyota Motor Corporation",
+            "Stellantis"
+          ],
+          "correctAnswer": "Volkswagen Group",
+          "Help": "Volkswagen Group formed a joint venture with Rivian in 2024 centered on electrical architecture and software.",
+          "topic": "Corporate Business",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the title of the acclaimed historical drama series released by FX on Hulu in 2024 that swept the Emmy Awards by winning a record number of trophies for a single season?",
+          "options": [
+            "The Bear",
+            "Shōgun",
+            "Succession",
+            "Fallout"
+          ],
+          "correctAnswer": "Shōgun",
+          "Help": "FX's epic historical drama 'Shōgun' set a record for the most Emmy wins in a single season in 2024.",
+          "topic": "Entertainment",
+          "difficulty": 2
+        },
+        {
+          "question": "Which South American nation suffered catastrophic, widespread flooding in its Rio Grande do Sul state during May 2024, displacing hundreds of thousands of residents?",
+          "options": [
+            "Uruguay",
+            "Brazil",
+            "Chile",
+            "Ecuador"
+          ],
+          "correctAnswer": "Brazil",
+          "Help": "Historic rainfall caused devastating floods in Brazil's southernmost state of Rio Grande do Sul in early 2024.",
+          "topic": "Natural Disasters",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent technology enterprise agreed to acquire workplace collaboration software developer HashiCorp for approximately $6.5 billion in 2024?",
+          "options": [
+            "Microsoft Corporation",
+            "IBM",
+            "Cisco Systems",
+            "Oracle Corporation"
+          ],
+          "correctAnswer": "IBM",
+          "Help": "IBM announced its definitive agreement to acquire HashiCorp to expand its hybrid cloud and automation capabilities.",
+          "topic": "Tech Industry",
+          "difficulty": 2
+        },
+        {
+          "question": "Which country experienced a nationwide constitutional referendum in late 2023 regarding an Indigenous Voice to Parliament advisory body, which ultimately failed to pass?",
+          "options": [
+            "New Zealand",
+            "Canada",
+            "Australia",
+            "South Africa"
+          ],
+          "correctAnswer": "Australia",
+          "Help": "Australia held a historic referendum in October 2023 proposing the establishment of an Indigenous Voice to Parliament, which was voted down.",
+          "topic": "Global Politics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which prominent enterprise software corporation completed its acquisition of cloud security firm Splunk for approximately $28 billion in 2024?",
+          "options": [
+            "Oracle",
+            "Cisco",
+            "Microsoft",
+            "Alphabet"
+          ],
+          "correctAnswer": "Cisco",
+          "Help": "Cisco acquired Splunk to bolster its cybersecurity and software capabilities.",
+          "topic": "Corporate Tech Mergers",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major global shipping conglomerate announced significant strategic adjustments and fleet re-routings in 2023 and 2024 to avoid volatile maritime transit regions?",
+          "options": [
+            "Maersk",
+            "Evergreen Marine",
+            "CMA CGM",
+            "Hapag-Lloyd"
+          ],
+          "correctAnswer": "Maersk",
+          "Help": "Maersk was among the primary shipping lines altering routes around the Cape of Good Hope.",
+          "topic": "Global Logistics Supply Chains",
+          "difficulty": 2
+        },
+        {
+          "question": "Which international organization formally granted full member status to the African Union during its annual leaders' summit in September 2023?",
+          "options": [
+            "The G20",
+            "The United Nations Security Council",
+            "The World Trade Organization",
+            "The European Union"
+          ],
+          "correctAnswer": "The G20",
+          "Help": "The African Union was officially admitted as a permanent member of the Group of Twenty (G20) economies at the 2023 summit in New Delhi.",
+          "topic": "International Diplomacy and Summits",
+          "difficulty": 2
+        },
+        {
+          "question": "Which historic strike involving the United Auto Workers concluded in late 2023 after securing unprecedented economic gains across the 'Big Three' American automakers?",
+          "options": [
+            "The Stand Up Strike",
+            "The Blue Oval Walkout",
+            "The Great Rust Belt Shutdown",
+            "The Motor City Labor Action"
+          ],
+          "correctAnswer": "The Stand Up Strike",
+          "Help": "The UAW famously utilized a targeted 'Stand Up Strike' strategy against Ford, General Motors, and Stellantis simultaneously.",
+          "topic": "Labor and Economic Events",
+          "difficulty": 2
+        },
+        {
+          "question": "Which U.S. agency, joined by 17 states, filed an antitrust lawsuit against Amazon in September 2023?",
+          "options": [
+            "Federal Trade Commission",
+            "Department of Justice",
+            "Federal Communications Commission",
+            "Securities and Exchange Commission"
+          ],
+          "correctAnswer": "Federal Trade Commission",
+          "Help": "The FTC and 17 state attorneys general filed the lawsuit, alleging Amazon unlawfully maintained monopoly power.",
+          "topic": "Business and regulation",
+          "difficulty": 2
+        }
+      ]
+    }
+  ],
+  "displayName": "Acalympics: Current Events Review (2023–2024)"
+}

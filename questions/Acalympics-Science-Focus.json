@@ -1,0 +1,1311 @@
+{
+  "testName": "Acalympics Science Focus",
+  "topics": [
+    {
+      "topic": "Science",
+      "questions": [
+        {
+          "question": "Which specific geological feature forms at divergent plate boundaries beneath oceanic crust?",
+          "options": [
+            "Mid-ocean ridge",
+            "Deep oceanic trench",
+            "Subduction trench zone",
+            "Continental rift valley"
+          ],
+          "correctAnswer": "Mid-ocean ridge",
+          "Help": "Divergent boundaries in oceanic crust pull apart, allowing magma to rise and form underwater mountain ranges called mid-ocean ridges.",
+          "topic": "Plate tectonics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary function of the enzyme DNA ligase during the replication process?",
+          "options": [
+            "Sealing nicks in the sugar-phosphate backbone by forming phosphodiester bonds",
+            "Unwinding the double helix ahead of the replication fork by breaking hydrogen bonds",
+            "Synthesizing short RNA primers required for initiation by DNA polymerase",
+            "Removing incorrect nucleotides and inserting the right ones via proofreading"
+          ],
+          "correctAnswer": "Sealing nicks in the sugar-phosphate backbone by forming phosphodiester bonds",
+          "Help": "DNA ligase joins Okazaki fragments on the lagging strand by catalyzing the formation of final phosphodiester links.",
+          "topic": "Molecular biology",
+          "difficulty": 2
+        },
+        {
+          "question": "According to the ideal gas law, if the absolute temperature of a confined gas is doubled while its volume remains constant, what happens to its pressure?",
+          "options": [
+            "It doubles",
+            "It halves",
+            "It quadruples",
+            "It stays constant"
+          ],
+          "correctAnswer": "It doubles",
+          "Help": "Pressure is directly proportional to absolute temperature at constant volume (Gay-Lussac's law), so doubling T doubles P.",
+          "topic": "Thermodynamics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which taxonomic category directly supersedes genus in the standard hierarchical biological classification system?",
+          "options": [
+            "Family",
+            "Order",
+            "Class",
+            "Species"
+          ],
+          "correctAnswer": "Family",
+          "Help": "The biological hierarchy runs from domain down to species: domain, kingdom, phylum, class, order, family, genus, species.",
+          "topic": "Taxonomy",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the term for a solution that resists drastic changes in pH when small amounts of strong acid or base are added?",
+          "options": [
+            "Buffer solution",
+            "Hypertonic fluid",
+            "Saturated mixture",
+            "Colloidal suspension"
+          ],
+          "correctAnswer": "Buffer solution",
+          "Help": "Buffers consist of a weak acid and its conjugate base (or vice versa) to neutralize added hydronium or hydroxide ions.",
+          "topic": "Chemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specialized plant tissue is primarily responsible for transporting manufactured sugars and organic nutrients downward from the leaves?",
+          "options": [
+            "Phloem",
+            "Xylem",
+            "Cortex",
+            "Cambium"
+          ],
+          "correctAnswer": "Phloem",
+          "Help": "Phloem translocation moves photosynthetic products throughout the plant, whereas xylem primarily transports water and minerals upward.",
+          "topic": "Plant biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What property of a wave is defined as the maximum displacement of points on a wave from its equilibrium position?",
+          "options": [
+            "Amplitude",
+            "Frequency",
+            "Wavelength",
+            "Propagation"
+          ],
+          "correctAnswer": "Amplitude",
+          "Help": "Amplitude measures the height of a wave crest or depth of a trough from the baseline, correlating with wave energy.",
+          "topic": "Physics",
+          "difficulty": 2
+        },
+        {
+          "question": "In stellar evolution, what dense stellar remnant is formed after a medium-mass star sheds its outer layers as a planetary nebula?",
+          "options": [
+            "White dwarf",
+            "Neutron star",
+            "Black hole",
+            "Red giant"
+          ],
+          "correctAnswer": "White dwarf",
+          "Help": "Stars like our Sun end their lives by expelling outer envelopes, leaving behind an extremely dense, hot carbon-oxygen core known as a white dwarf.",
+          "topic": "Astronomy",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary mechanism drives the circulation of magma within Earth's mantle, transferring thermal energy from the core toward the lithosphere?",
+          "options": [
+            "Radiative heat transfer through silicate crystals",
+            "Buoyancy-driven thermal convection currents",
+            "Direct conduction across solid rock layers",
+            "Magnetic reconnection within iron-rich plumes"
+          ],
+          "correctAnswer": "Buoyancy-driven thermal convection currents",
+          "Help": "Mantel plumes and plate tectonics are powered by the slow convective movement of heated, less dense rock rising and cooler rock sinking.",
+          "topic": "Geology",
+          "difficulty": 2
+        },
+        {
+          "question": "During which phase of the eukaryotic cell cycle does the replication of nuclear DNA take place?",
+          "options": [
+            "First gap phase",
+            "Mitotic phase",
+            "Synthesis phase",
+            "Second gap phase"
+          ],
+          "correctAnswer": "Synthesis phase",
+          "Help": "The S phase is dedicated entirely to the faithful duplication of the cell's genetic material prior to division.",
+          "topic": "Cell Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary physical reason why atmospheric pressure decreases exponentially with increasing altitude above sea level?",
+          "options": [
+            "Gas molecules undergo frequent chemical dissociation at higher elevations",
+            "Gravitational pull weakens significantly within the first few kilometers",
+            "Earth's magnetic field repels lighter gas molecules toward outer space",
+            "The cumulative weight of overlying air columns decreases upward"
+          ],
+          "correctAnswer": "The cumulative weight of overlying air columns decreases upward",
+          "Help": "Atmospheric pressure is simply the weight per unit area of the air column pressing down from above, which diminishes as altitude rises.",
+          "topic": "Earth Science",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specialized leukocyte type is primarily responsible for mounting a targeted cellular immune response against virus-infected host cells?",
+          "options": [
+            "Cytotoxic T lymphocyte",
+            "Plasma antibody producer",
+            "Eosinophilic granulocyte",
+            "Circulating erythrocyte"
+          ],
+          "correctAnswer": "Cytotoxic T lymphocyte",
+          "Help": "Cytotoxic T cells identify and destroy infected or cancerous host cells directly via cell-mediated immunity.",
+          "topic": "Immunology",
+          "difficulty": 2
+        },
+        {
+          "question": "According to Lenz's law, what determines the direction of an induced current in a closed conducting loop?",
+          "options": [
+            "It flows in a random orientation determined by initial thermal fluctuations",
+            "It opposes the specific change in magnetic flux that produced it",
+            "It always moves parallel to the external electric field gradient",
+            "It reinforces the primary magnetic field to maximize total energy storage"
+          ],
+          "correctAnswer": "It opposes the specific change in magnetic flux that produced it",
+          "Help": "Lenz's law is a consequence of conservation of energy, dictating that induced magnetic fields work against the alteration causing them.",
+          "topic": "Electromagnetism",
+          "difficulty": 2
+        },
+        {
+          "question": "What type of chemical bond holds the individual water molecules together internally through shared electron pairs between hydrogen and oxygen?",
+          "options": [
+            "Intermolecular hydrogen bonding",
+            "Polar covalent bonding",
+            "Ionic lattice bonding",
+            "Metallic coordination bonding"
+          ],
+          "correctAnswer": "Polar covalent bonding",
+          "Help": "Within a single water molecule, oxygen and hydrogen atoms share electrons unequally via polar covalent bonds.",
+          "topic": "Chemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "Which stellar property is plotted on the vertical axis of a standard Hertzsprung-Russell diagram?",
+          "options": [
+            "Surface temperature",
+            "Absolute magnitude",
+            "Rotational velocity",
+            "Mass-to-radius ratio"
+          ],
+          "correctAnswer": "Absolute magnitude",
+          "Help": "The H-R diagram plots luminosity or absolute magnitude vertically against temperature or spectral class horizontally.",
+          "topic": "Astronomy",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary evolutionary advantage conferred by C4 carbon fixation pathways in plants inhabiting arid environments?",
+          "options": [
+            "Elimination of all light-dependent reaction requirements",
+            "Complete suppression of photorespiratory energy loss",
+            "Storage of excess lipids within specialized root tubers",
+            "Prevention of nighttime herbivory through toxin release"
+          ],
+          "correctAnswer": "Complete suppression of photorespiratory energy loss",
+          "Help": "C4 plants spatially separate initial carbon fixation from the Calvin cycle, minimizing wasteful oxygenase activity by RuBisCO in hot conditions.",
+          "topic": "Plant Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "If a gas sample expands isothermally, absorbing 500 joules of heat from its surroundings, how much work does the gas perform on the environment?",
+          "options": [
+            "Zero joules",
+            "Exactly 500 joules",
+            "More than 500 joules",
+            "Less than 500 joules"
+          ],
+          "correctAnswer": "Exactly 500 joules",
+          "Help": "In an isothermal process for an ideal gas, internal energy is constant, so heat added equals work done.",
+          "topic": "Thermodynamics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which taxonomic rank is situated directly below the phylum level in the standard hierarchy of biological classification for animals?",
+          "options": [
+            "Class",
+            "Order",
+            "Domain",
+            "Kingdom"
+          ],
+          "correctAnswer": "Class",
+          "Help": "The hierarchy goes Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species.",
+          "topic": "Taxonomy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which plant vascular tissue is primarily responsible for the upward transport of water and dissolved mineral ions from the root system?",
+          "options": [
+            "Xylem",
+            "Pith",
+            "Cortex",
+            "Phloem"
+          ],
+          "correctAnswer": "Xylem",
+          "Help": "Xylem vessels transport water and minerals unidirectionally from roots to aerial parts.",
+          "topic": "Plant Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "During stellar evolution, what dense, Earth-sized stellar remnant is supported entirely against gravitational collapse by electron degeneracy pressure?",
+          "options": [
+            "White dwarf",
+            "Neutron star",
+            "Black hole",
+            "Red supergiant"
+          ],
+          "correctAnswer": "White dwarf",
+          "Help": "White dwarfs are the degenerate cores left behind by low to intermediate-mass stars.",
+          "topic": "Astronomy",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary mechanism drives the large-scale circulation of Earth's liquid outer core, generating our planet's magnetic field via dynamo action?",
+          "options": [
+            "Thermal and compositional convection currents",
+            "Gravitational tidal friction from the Moon",
+            "Solar radiation pressure acting on the crust",
+            "Radiative transfer through solid iron crystals"
+          ],
+          "correctAnswer": "Thermal and compositional convection currents",
+          "Help": "Heat escaping from the inner core drives buoyant fluid motions in the outer core.",
+          "topic": "Earth Science",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specialized organelle in plant cells contains oxidative enzymes responsible for breaking down fatty acids and carrying out photorespiration?",
+          "options": [
+            "Peroxisome",
+            "Golgi apparatus",
+            "Ribosome",
+            "Centrosome"
+          ],
+          "correctAnswer": "Peroxisome",
+          "Help": "Peroxisomes house metabolic enzymes including catalase and those involved in beta-oxidation.",
+          "topic": "Cell Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What term describes the mathematical property where an algebraic operation can be grouped arbitrarily without changing the final result, such as in vector addition?",
+          "options": [
+            "Associativity",
+            "Commutativity",
+            "Distributivity",
+            "Transitivity"
+          ],
+          "correctAnswer": "Associativity",
+          "Help": "Associative operations satisfy (a * b) * c = a * (b * c).",
+          "topic": "Mathematics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary evolutionary advantage provided by mycorrhizal fungal associations with vascular plant root systems?",
+          "options": [
+            "Enhanced mineral nutrient and water absorption",
+            "Direct production of structural lignin polymers",
+            "Elimination of all herbivorous pest organisms",
+            "Synthesis of chlorophyll for supplemental energy"
+          ],
+          "correctAnswer": "Enhanced mineral nutrient and water absorption",
+          "Help": "Mycorrhizae greatly expand the root surface area to scavenge immobile soil nutrients like phosphorus.",
+          "topic": "Ecology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific subatomic particle mediates the strong nuclear force binding quarks together inside protons and neutrons?",
+          "options": [
+            "Gluon",
+            "Photon",
+            "Graviton",
+            "W boson"
+          ],
+          "correctAnswer": "Gluon",
+          "Help": "Gluons are the exchange particles for the color force between quarks.",
+          "topic": "Physics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary product formed at the cathode during the standard electrolysis of molten sodium chloride?",
+          "options": [
+            "Liquid sodium metal",
+            "Gaseous chlorine",
+            "Hydrogen gas",
+            "Aqueous sodium hydroxide"
+          ],
+          "correctAnswer": "Liquid sodium metal",
+          "Help": "Reduction of sodium ions occurs at the cathode, yielding pure liquid sodium.",
+          "topic": "Chemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific human endocrine gland is responsible for producing melatonin, the hormone regulating circadian rhythms?",
+          "options": [
+            "Pineal gland",
+            "Pituitary gland",
+            "Adrenal gland",
+            "Thyroid gland"
+          ],
+          "correctAnswer": "Pineal gland",
+          "Help": "The pineal gland secretes melatonin in response to darkness.",
+          "topic": "Human Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "What major structural modification distinguishes eukaryotic messenger RNA transcripts from prokaryotic mRNA prior to translation?",
+          "options": [
+            "Splicing out of non-coding introns",
+            "Addition of multiple ribosomal subunits",
+            "Immediate degradation by extracellular nucleases",
+            "Absence of any terminal protective groups"
+          ],
+          "correctAnswer": "Splicing out of non-coding introns",
+          "Help": "Eukaryotic pre-mRNA undergoes extensive processing including intron removal via spliceosomes.",
+          "topic": "Genetics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific geological feature forms primarily at convergent plate boundaries where oceanic lithosphere subducts beneath continental lithosphere?",
+          "options": [
+            "Deep ocean trench",
+            "Continental rift valley",
+            "Abyssal plain sediment",
+            "Submarine hydrothermal vent"
+          ],
+          "correctAnswer": "Deep ocean trench",
+          "Help": "Subduction zones feature deep oceanic depressions caused by the bending of the descending plate.",
+          "topic": "Plate tectonics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary function of the enzyme aminoacyl-tRNA synthetase during protein translation?",
+          "options": [
+            "Attaching a specific amino acid to its cognate tRNA molecule",
+            "Forming peptide bonds between adjacent amino acids in the ribosome",
+            "Recognizing stop codons to terminate polypeptide chain elongation",
+            "Unwinding the messenger RNA secondary structure before ribosome binding"
+          ],
+          "correctAnswer": "Attaching a specific amino acid to its cognate tRNA molecule",
+          "Help": "This enzyme charges tRNA molecules by linking them to their corresponding amino acids using ATP energy.",
+          "topic": "Molecular biology",
+          "difficulty": 2
+        },
+        {
+          "question": "According to the first law of thermodynamics, what occurs when an isolated thermodynamic system undergoes a change of state?",
+          "options": [
+            "Total internal energy remains strictly constant",
+            "Entropy decreases while thermal energy increases",
+            "Work done equals the initial heat capacity",
+            "Pressure drops to absolute zero"
+          ],
+          "correctAnswer": "Total internal energy remains strictly constant",
+          "Help": "An isolated system cannot exchange heat or work with its surroundings, so its internal energy is conserved.",
+          "topic": "Thermodynamics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which taxonomic category sits directly between the order level and the species level in biological classification?",
+          "options": [
+            "Family",
+            "Phylum",
+            "Kingdom",
+            "Domain"
+          ],
+          "correctAnswer": "Family",
+          "Help": "The standard hierarchy flows from domain down to kingdom, phylum, class, order, family, genus, and species.",
+          "topic": "Taxonomy",
+          "difficulty": 2
+        },
+        {
+          "question": "What property of a transverse wave is measured as the distance between two consecutive identical points, such as successive crests?",
+          "options": [
+            "Wavelength",
+            "Frequency",
+            "Wave speed",
+            "Oscillation period"
+          ],
+          "correctAnswer": "Wavelength",
+          "Help": "Wavelength describes the spatial periodicity of a wave, expressed in units of distance.",
+          "topic": "Wave mechanics",
+          "difficulty": 2
+        },
+        {
+          "question": "In stellar evolution, what massive and dense stellar remnant is supported primarily by neutron degeneracy pressure following a core-collapse supernova?",
+          "options": [
+            "Neutron star",
+            "Red giant star",
+            "White dwarf star",
+            "Main sequence star"
+          ],
+          "correctAnswer": "Neutron star",
+          "Help": "Neutron stars form when stellar cores collapse past electron degeneracy, packing matter to nuclear densities.",
+          "topic": "Astronomy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific phase of mitosis involves the condensation of chromatin into visible chromosomes and the breakdown of the nuclear envelope?",
+          "options": [
+            "Prophase",
+            "Anaphase",
+            "Telophase",
+            "Metaphase"
+          ],
+          "correctAnswer": "Prophase",
+          "Help": "Prophase marks the preparatory phase where chromosomes compact and the mitotic apparatus begins to assemble.",
+          "topic": "Cell division",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specialized leukocyte variety is primarily responsible for mounting a rapid, non-specific innate immune response against tumor cells and virus-infected cells?",
+          "options": [
+            "Natural killer cell",
+            "Cytotoxic T lymphocyte",
+            "Plasma B lymphocyte",
+            "Helper T lymphocyte"
+          ],
+          "correctAnswer": "Natural killer cell",
+          "Help": "Natural killer cells patrol tissues and destroy abnormal cells without prior sensitization or antigen presentation.",
+          "topic": "Immunology",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary function of the enzyme aminoacyl-tRNA synthetase in cellular protein synthesis?",
+          "options": [
+            "Covalently charging each tRNA with its cognate amino acid",
+            "Forming peptide bonds between adjacent amino acids",
+            "Cleaving the mRNA transcript to terminate translation",
+            "Unwinding the double-stranded DNA template for transcription"
+          ],
+          "correctAnswer": "Covalently charging each tRNA with its cognate amino acid",
+          "Help": "This enzyme links specific amino acids to their corresponding tRNA molecules, ensuring accurate genetic translation.",
+          "topic": "Molecular Genetics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which taxonomic category sits immediately below the order level in the standard biological classification hierarchy for animals?",
+          "options": [
+            "Family",
+            "Species",
+            "Phylum",
+            "Kingdom"
+          ],
+          "correctAnswer": "Family",
+          "Help": "The standard hierarchy is Kingdom, Phylum, Class, Order, Family, Genus, Species.",
+          "topic": "Taxonomy",
+          "difficulty": 2
+        },
+        {
+          "question": "What mathematical property describes an operation where the grouping of elements does not affect the final outcome, such as in matrix multiplication?",
+          "options": [
+            "Associativity",
+            "Commutativity",
+            "Distributivity",
+            "Transitivity"
+          ],
+          "correctAnswer": "Associativity",
+          "Help": "Associativity means that (a * b) * c equals a * (b * c) for the given operation.",
+          "topic": "Mathematics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specialized plant tissue is primarily responsible for the lateral transport of water and nutrients across the stem via vascular rays?",
+          "options": [
+            "Ray parenchyma",
+            "Sieve tube elements",
+            "Companion cells",
+            "Tracheid fibers"
+          ],
+          "correctAnswer": "Ray parenchyma",
+          "Help": "Vascular rays consist of parenchyma cells that move water and nutrients horizontally between xylem and phloem.",
+          "topic": "Plant Anatomy",
+          "difficulty": 2
+        },
+        {
+          "question": "In stellar evolution, what dense stellar remnant is supported entirely against gravitational collapse by neutron degeneracy pressure?",
+          "options": [
+            "Neutron star",
+            "White dwarf",
+            "Black hole",
+            "Red supergiant"
+          ],
+          "correctAnswer": "Neutron star",
+          "Help": "Neutron stars are extremely dense objects formed from collapsed massive star cores where neutron degeneracy halts gravity.",
+          "topic": "Astronomy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific phase of the eukaryotic cell cycle involves the segregation of sister chromatids to opposite poles of the cell?",
+          "options": [
+            "Anaphase",
+            "Metaphase",
+            "Telophase",
+            "Interphase"
+          ],
+          "correctAnswer": "Anaphase",
+          "Help": "During anaphase, sister chromatids are pulled apart toward opposite spindle poles by shortening microtubules.",
+          "topic": "Cell Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What specialized plant tissue is responsible for transporting sugars and organic compounds downward from the leaves?",
+          "options": [
+            "Xylem",
+            "Phloem",
+            "Cambium",
+            "Cortex"
+          ],
+          "correctAnswer": "Phloem",
+          "Help": "Phloem is the vascular tissue that distributes photosynthetic products.",
+          "topic": "Plant vascular systems",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary mechanism of heat transfer through empty space, requiring no intervening medium?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation",
+            "Advection"
+          ],
+          "correctAnswer": "Radiation",
+          "Help": "Thermal radiation transfers energy via electromagnetic waves.",
+          "topic": "Heat transfer",
+          "difficulty": 2
+        },
+        {
+          "question": "Which endocrine gland produces hormones that regulate basal metabolic rate and calcium homeostasis in humans?",
+          "options": [
+            "Thyroid gland",
+            "Adrenal gland",
+            "Pituitary gland",
+            "Pineal gland"
+          ],
+          "correctAnswer": "Thyroid gland",
+          "Help": "The thyroid secretes thyroxine for metabolism and calcitonin for calcium balance.",
+          "topic": "Endocrine system",
+          "difficulty": 2
+        },
+        {
+          "question": "Which organelle in eukaryotic cells is primarily responsible for packaging and modifying proteins for secretion?",
+          "options": [
+            "Golgi apparatus",
+            "Ribosome",
+            "Endoplasmic reticulum",
+            "Lysosome"
+          ],
+          "correctAnswer": "Golgi apparatus",
+          "Help": "The Golgi apparatus modifies, sorts, and packages proteins for transport.",
+          "topic": "Cell organelles",
+          "difficulty": 2
+        },
+        {
+          "question": "What fundamental law of physics states that the total linear momentum of an isolated system remains constant if no external forces act upon it?",
+          "options": [
+            "Conservation of energy",
+            "Conservation of momentum",
+            "Newton's third law",
+            "Law of universal gravitation"
+          ],
+          "correctAnswer": "Conservation of momentum",
+          "Help": "Momentum is conserved in closed systems lacking net external forces.",
+          "topic": "Classical mechanics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which biomolecule consists of long chains of amino acid residues linked by peptide bonds and performs diverse structural and catalytic functions?",
+          "options": [
+            "Protein",
+            "Carbohydrate",
+            "Lipid",
+            "Nucleic acid"
+          ],
+          "correctAnswer": "Protein",
+          "Help": "Proteins are polymers built from amino acid building blocks.",
+          "topic": "Biochemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary mechanism allows desert plants to minimize water loss by opening their stomata only at night?",
+          "options": [
+            "CAM photosynthesis",
+            "C3 carbon fixation",
+            "Photorespiratory bypass",
+            "Stomatal turgor inversion"
+          ],
+          "correctAnswer": "CAM photosynthesis",
+          "Help": "Crassulacean acid metabolism allows temporal separation of carbon fixation.",
+          "topic": "Plant Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specialized sub-organelle within the nucleus is primarily responsible for the synthesis and assembly of ribosomal RNA?",
+          "options": [
+            "Nucleolus",
+            "Centrosome",
+            "Chromocenter",
+            "Nuclear lamina"
+          ],
+          "correctAnswer": "Nucleolus",
+          "Help": "The nucleolus is a dense non-membrane-bound structure inside the nucleus dedicated to ribosome biogenesis.",
+          "topic": "Cell Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "In an oscillating mass-spring system, where is the magnitude of the acceleration of the mass at its absolute maximum?",
+          "options": [
+            "At maximum displacement",
+            "At the equilibrium point",
+            "At half the amplitude",
+            "At zero velocity"
+          ],
+          "correctAnswer": "At maximum displacement",
+          "Help": "Restoring force and thus acceleration are greatest when displacement from equilibrium is maximized.",
+          "topic": "Physics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific region of the human brain acts as the primary relay station for sensory information heading to the cerebral cortex?",
+          "options": [
+            "Thalamus",
+            "Hypothalamus",
+            "Amygdala",
+            "Hippocampus"
+          ],
+          "correctAnswer": "Thalamus",
+          "Help": "The thalamus routes nearly all incoming sensory signals to appropriate cortical areas.",
+          "topic": "Neuroscience",
+          "difficulty": 2
+        },
+        {
+          "question": "What type of chemical bond is formed when two atomic orbitals overlap end-to-end along the internuclear axis, allowing free rotation?",
+          "options": [
+            "Sigma bond",
+            "Pi bond",
+            "Delta bond",
+            "Hydrogen bond"
+          ],
+          "correctAnswer": "Sigma bond",
+          "Help": "Sigma bonds possess cylindrical symmetry around the bond axis, permitting free rotation.",
+          "topic": "Chemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "Which thermodynamic property measures the degree of disorder or randomness in an isolated system?",
+          "options": [
+            "Entropy",
+            "Enthalpy",
+            "Gibbs free energy",
+            "Internal energy"
+          ],
+          "correctAnswer": "Entropy",
+          "Help": "Entropy quantifies the number of microscopic configurations available to a thermodynamic system.",
+          "topic": "Thermodynamics",
+          "difficulty": 2
+        },
+        {
+          "question": "What evolutionary mechanism describes the random fluctuation of allele frequencies in a population due to sampling error over generations?",
+          "options": [
+            "Genetic drift",
+            "Gene flow",
+            "Natural selection",
+            "Mutation pressure"
+          ],
+          "correctAnswer": "Genetic drift",
+          "Help": "Genetic drift alters allele frequencies purely by chance, especially pronounced in small populations.",
+          "topic": "Evolution",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific enzyme unzips the double-stranded DNA molecule during replication by breaking hydrogen bonds between bases?",
+          "options": [
+            "Helicase",
+            "Ligase",
+            "Topoisomerase",
+            "Primase"
+          ],
+          "correctAnswer": "Helicase",
+          "Help": "DNA helicase unwinds the double helix at the replication fork.",
+          "topic": "Molecular Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What optical phenomenon causes light to bend around the edges of an obstacle or aperture, producing interference fringes?",
+          "options": [
+            "Diffraction",
+            "Refraction",
+            "Polarization",
+            "Dispersion"
+          ],
+          "correctAnswer": "Diffraction",
+          "Help": "Diffraction occurs when waves encounter obstacles, bending and spreading around them.",
+          "topic": "Optics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific enzyme is responsible for synthesizing short RNA primers required for DNA polymerase to initiate replication on the lagging strand?",
+          "options": [
+            "DNA primase",
+            "DNA ligase",
+            "Topoisomerase",
+            "Single-strand binding protein"
+          ],
+          "correctAnswer": "DNA primase",
+          "Help": "DNA primase synthesizes a short RNA primer that provides a free 3'-OH group for DNA polymerase.",
+          "topic": "DNA replication",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary geological feature forms along divergent plate boundaries where two oceanic plates pull apart from one another?",
+          "options": [
+            "Mid-ocean ridge",
+            "Subduction trench",
+            "Continental rift valley",
+            "Fold mountain range"
+          ],
+          "correctAnswer": "Mid-ocean ridge",
+          "Help": "Divergent boundaries beneath oceans create extensive underwater mountain chains known as mid-ocean ridges.",
+          "topic": "Plate tectonics",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific type of chemical bond involves the electrostatic attraction between oppositely charged ions formed by the complete transfer of valence electrons?",
+          "options": [
+            "Ionic bond",
+            "Covalent bond",
+            "Metallic bond",
+            "Hydrogen bond"
+          ],
+          "correctAnswer": "Ionic bond",
+          "Help": "Ionic bonds form when one atom completely transfers electrons to another, creating ions held together by electrostatic forces.",
+          "topic": "Chemical bonding",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific human endocrine gland synthesizes and secretes mineralocorticoids like aldosterone to regulate sodium and potassium balance?",
+          "options": [
+            "Adrenal cortex",
+            "Adrenal medulla",
+            "Posterior pituitary",
+            "Thyroid gland"
+          ],
+          "correctAnswer": "Adrenal cortex",
+          "Help": "The outer region of the adrenal gland, the cortex, produces steroid hormones including aldosterone.",
+          "topic": "Endocrine system",
+          "difficulty": 2
+        },
+        {
+          "question": "What term describes the mathematical property where the order of operands does not change the final result, such as in standard addition and multiplication?",
+          "options": [
+            "Commutativity",
+            "Associativity",
+            "Distributivity",
+            "Transitivity"
+          ],
+          "correctAnswer": "Commutativity",
+          "Help": "A commutative operation allows terms to be swapped without altering the outcome.",
+          "topic": "Mathematics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific region of the vertebrate nephron is primarily responsible for establishing an osmotic gradient in the kidney medulla via a countercurrent multiplier system?",
+          "options": [
+            "Loop of Henle",
+            "Proximal convoluted tubule",
+            "Distal convoluted tubule",
+            "Bowman's capsule"
+          ],
+          "correctAnswer": "Loop of Henle",
+          "Help": "The Loop of Henle creates the high solute concentration in the inner medulla that allows urine concentration.",
+          "topic": "Renal physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "What optical phenomenon occurs when white light passes through a prism and separates into its component colors due to varying refractive indices?",
+          "options": [
+            "Dispersion",
+            "Diffraction",
+            "Polarization",
+            "Scattering"
+          ],
+          "correctAnswer": "Dispersion",
+          "Help": "Dispersion separates polychromatic light because different wavelengths refract by different angles.",
+          "topic": "Optics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific leukocyte category comprises phagocytic cells that migrate into tissues and differentiate into macrophages to engulf foreign debris?",
+          "options": [
+            "Monocytes",
+            "Basophils",
+            "Eosinophils",
+            "Lymphocytes"
+          ],
+          "correctAnswer": "Monocytes",
+          "Help": "Monocytes circulate in the blood and mature into tissue macrophages upon entering target sites.",
+          "topic": "Immunology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific sub-organelle inside the nucleus is primarily responsible for the transcription and assembly of ribosomal subunits?",
+          "options": [
+            "Centrosome",
+            "Nucleolus",
+            "Ribosome",
+            "Chromatin"
+          ],
+          "correctAnswer": "Nucleolus",
+          "Help": "The nucleolus is a dense subcompartment within the nucleus dedicated to rRNA synthesis and ribosome assembly.",
+          "topic": "Cell Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary mechanism allows certain arid-adapted plants to minimize transpiration by sequestering carbon dioxide into organic acids exclusively during nighttime hours?",
+          "options": [
+            "C4 carbon fixation",
+            "CAM pathway",
+            "Photorespiration",
+            "Glycolysis"
+          ],
+          "correctAnswer": "CAM pathway",
+          "Help": "Crassulacean acid metabolism (CAM) lets plants open stomata at night to capture CO2 while conserving moisture.",
+          "topic": "Plant Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific enzyme is responsible for breaking hydrogen bonds between complementary base strands to unzip the DNA helix during replication?",
+          "options": [
+            "DNA ligase",
+            "RNA primase",
+            "DNA helicase",
+            "Topoisomerase"
+          ],
+          "correctAnswer": "DNA helicase",
+          "Help": "Helicase unwinds the double-stranded DNA template ahead of the replication fork.",
+          "topic": "Molecular Genetics",
+          "difficulty": 2
+        },
+        {
+          "question": "What physical phenomenon describes the bending of light waves as they pass around the sharp edges of an obstruction or through a narrow aperture?",
+          "options": [
+            "Diffraction",
+            "Refraction",
+            "Dispersion",
+            "Polarization"
+          ],
+          "correctAnswer": "Diffraction",
+          "Help": "Diffraction causes waves to spread out when encountering obstacles comparable in size to their wavelength.",
+          "topic": "Wave Optics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific human endocrine gland synthesizes and releases mineralocorticoids such as aldosterone to help regulate electrolyte and fluid balance?",
+          "options": [
+            "Adrenal cortex",
+            "Thyroid gland",
+            "Pituitary gland",
+            "Adrenal medulla"
+          ],
+          "correctAnswer": "Adrenal cortex",
+          "Help": "The outer region of the adrenal gland (cortex) produces steroid hormones including aldosterone.",
+          "topic": "Endocrinology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific region of the vertebrate nephron utilizes a countercurrent multiplier mechanism to establish a deep osmotic gradient within the renal medulla?",
+          "options": [
+            "Bowman's capsule",
+            "Loop of Henle",
+            "Distal tubule",
+            "Collecting duct"
+          ],
+          "correctAnswer": "Loop of Henle",
+          "Help": "The loop of Henle creates the hypertonic medullary gradient crucial for concentrated urine production.",
+          "topic": "Renal Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "What fundamental law of physics asserts that the total linear momentum of a closed, isolated system remains entirely constant over time?",
+          "options": [
+            "Conservation of angular momentum",
+            "Conservation of energy",
+            "Conservation of momentum",
+            "Newton's third law"
+          ],
+          "correctAnswer": "Conservation of momentum",
+          "Help": "In the absence of net external forces, total linear momentum is conserved.",
+          "topic": "Classical Mechanics",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary geological feature forms extensively along divergent tectonic plate boundaries where two oceanic plates pull apart from each other?",
+          "options": [
+            "Deep ocean trench",
+            "Mid-ocean ridge",
+            "Volcanic arc",
+            "Fold mountain"
+          ],
+          "correctAnswer": "Mid-ocean ridge",
+          "Help": "Seafloor spreading at divergent boundaries creates vast underwater mountain chains known as mid-ocean ridges.",
+          "topic": "Geology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific sub-organelle within the eukaryotic nucleus is primarily responsible for synthesizing and assembling ribosomal RNA into subunits?",
+          "options": [
+            "Nucleolus",
+            "Chromatin",
+            "Kinetochore",
+            "Nuclear pore"
+          ],
+          "correctAnswer": "Nucleolus",
+          "Help": "The nucleolus is a dense, non-membrane-bound structure inside the nucleus dedicated to rRNA transcription and ribosome assembly.",
+          "topic": "Cell Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary mechanism allows certain desert-adapted plants to minimize water loss by opening their stomata to fix carbon exclusively during the night?",
+          "options": [
+            "CAM photosynthesis",
+            "C4 carbon fixation",
+            "Photorespiratory bypass",
+            "C3 carbon assimilation"
+          ],
+          "correctAnswer": "CAM photosynthesis",
+          "Help": "Crassulacean acid metabolism (CAM) is an adaptation used by arid plants to capture CO2 at night, greatly reducing daytime transpirational water loss.",
+          "topic": "Plant Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specialized leukocyte variety is primarily responsible for migrating into peripheral tissues and differentiating into active phagocytic macrophages?",
+          "options": [
+            "Monocytes",
+            "Eosinophils",
+            "Basophils",
+            "Lymphocytes"
+          ],
+          "correctAnswer": "Monocytes",
+          "Help": "Monocytes circulate in the blood and enter tissues where they mature into macrophages or dendritic cells to engulf pathogens and cellular debris.",
+          "topic": "Immunology",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific type of chemical bond is formed when valence electrons are shared unequally between atoms of significantly different electronegativities?",
+          "options": [
+            "Polar covalent bond",
+            "Nonpolar covalent bond",
+            "Electrostatic ionic bond",
+            "Metallic lattice bond"
+          ],
+          "correctAnswer": "Polar covalent bond",
+          "Help": "Unequal sharing of bonding electrons due to an electronegativity difference results in partial positive and negative poles across the covalent bond.",
+          "topic": "Chemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific region of the vertebrate nephron is primarily responsible for generating a high osmotic gradient in the renal medulla via a countercurrent multiplier mechanism?",
+          "options": [
+            "Loop of Henle",
+            "Bowman's capsule",
+            "Distal convoluted tubule",
+            "Collecting duct"
+          ],
+          "correctAnswer": "Loop of Henle",
+          "Help": "The hairpin loop of Henle establishes an increasing solute concentration gradient in the medullary interstitium, enabling concentrated urine production.",
+          "topic": "Human Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific enzyme is responsible for breaking hydrogen bonds between complementary bases to unwind the DNA double helix during replication?",
+          "options": [
+            "DNA helicase",
+            "DNA polymerase",
+            "DNA ligase",
+            "RNA primase"
+          ],
+          "correctAnswer": "DNA helicase",
+          "Help": "Helicase utilizes ATP hydrolysis to separate the two strands of DNA at the replication fork.",
+          "topic": "Molecular Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What optical phenomenon causes white light passing through a transparent triangular prism to separate into its constituent spectral colors due to varying refractive indices?",
+          "options": [
+            "Dispersion",
+            "Diffraction",
+            "Polarization",
+            "Interference"
+          ],
+          "correctAnswer": "Dispersion",
+          "Help": "Dispersion occurs because the refractive index of glass depends slightly on the wavelength of light, causing different colors to bend by different amounts.",
+          "topic": "Optics",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the term for the geological process by which weathered rock and soil particles are transported by wind, water, or ice?",
+          "options": [
+            "Erosion",
+            "Deposition",
+            "Cementation",
+            "Compaction"
+          ],
+          "correctAnswer": "Erosion",
+          "Help": "Erosion involves the movement of surface material from one location to another.",
+          "topic": "Earth Science",
+          "difficulty": 2
+        },
+        {
+          "question": "What specialized plant tissue is primarily responsible for transporting water and dissolved mineral nutrients upward from the roots to the stems and leaves?",
+          "options": [
+            "Xylem",
+            "Phloem",
+            "Cortex",
+            "Pith"
+          ],
+          "correctAnswer": "Xylem",
+          "Help": "Xylem conducts water and minerals, whereas phloem transports organic sugars.",
+          "topic": "Plant Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which gas law states that, at a constant temperature, the volume of a given mass of gas is inversely proportional to its absolute pressure?",
+          "options": [
+            "Boyle's law",
+            "Charles's law",
+            "Avogadro's law",
+            "Dalton's law"
+          ],
+          "correctAnswer": "Boyle's law",
+          "Help": "Boyle's law describes the inverse relationship between pressure and volume.",
+          "topic": "Thermodynamics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific type of chemical bond involves the complete transfer of one or more valence electrons from a metal to a nonmetal?",
+          "options": [
+            "Ionic bond",
+            "Polar covalent bond",
+            "Nonpolar covalent bond",
+            "Hydrogen bond"
+          ],
+          "correctAnswer": "Ionic bond",
+          "Help": "Ionic bonding relies on electrostatic attraction between oppositely charged ions resulting from electron transfer.",
+          "topic": "Chemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "What astronomical term describes the point in a planet's orbit where it is farthest from the Sun?",
+          "options": [
+            "Aphelion",
+            "Perihelion",
+            "Apogee",
+            "Perigee"
+          ],
+          "correctAnswer": "Aphelion",
+          "Help": "Aphelion is the farthest orbital point from the Sun, while perihelion is the closest.",
+          "topic": "Astronomy",
+          "difficulty": 2
+        },
+        {
+          "question": "What foundational economic and biological principle states that population growth is eventually limited by resource availability, resulting in a characteristic S-shaped curve?",
+          "options": [
+            "Logistic growth",
+            "Exponential growth",
+            "Linear expansion",
+            "Geometric progression"
+          ],
+          "correctAnswer": "Logistic growth",
+          "Help": "Logistic growth accounts for carrying capacity, slowing growth as resources become scarce.",
+          "topic": "Ecology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific geological process involves the breakdown of rocks due to the physical scraping action of wind-blown sand or glacier-transported boulders?",
+          "options": [
+            "Hydrolysis",
+            "Abrasion",
+            "Oxidation",
+            "Carbonation"
+          ],
+          "correctAnswer": "Abrasion",
+          "Help": "Abrasion is a form of mechanical weathering where moving particles grind away rock surfaces.",
+          "topic": "Geology",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary organic molecule synthesized by plants that serves as the immediate structural monomer for building cellulose microfibrils in cell walls?",
+          "options": [
+            "Beta-D-glucose",
+            "Alpha-D-glucose",
+            "Fructose",
+            "Sucrose"
+          ],
+          "correctAnswer": "Beta-D-glucose",
+          "Help": "Cellulose is a linear polymer consisting exclusively of beta-1,4-linked beta-D-glucose units.",
+          "topic": "Cell Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "In a direct current electrical circuit, what quantity represents the time rate of flow of electric charge past a given cross-section?",
+          "options": [
+            "Voltage",
+            "Resistance",
+            "Current",
+            "Capacitance"
+          ],
+          "correctAnswer": "Current",
+          "Help": "Electric current is defined as the net flow of electric charge per unit time, measured in amperes.",
+          "topic": "Physics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific plant hormone is primarily responsible for mediating phototropism by undergoing lateral redistribution away from the illuminated side of a stem?",
+          "options": [
+            "Auxin",
+            "Ethylene",
+            "Cytokinin",
+            "Gibberellin"
+          ],
+          "correctAnswer": "Auxin",
+          "Help": "Auxins accumulate on the shaded side of the stem, stimulating cell elongation and bending toward the light.",
+          "topic": "Plant Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "What type of chemical reaction is characterized by the combination of two or more simpler substances to form a more complex single product?",
+          "options": [
+            "Synthesis reaction",
+            "Combustion reaction",
+            "Single displacement",
+            "Decomposition reaction"
+          ],
+          "correctAnswer": "Synthesis reaction",
+          "Help": "Synthesis (or combination) reactions involve reactants joining to create a single more complex product.",
+          "topic": "Chemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific region of the electromagnetic spectrum possesses photon energies immediately greater than those of ultraviolet radiation?",
+          "options": [
+            "X-rays",
+            "Microwaves",
+            "Infrared",
+            "Radio waves"
+          ],
+          "correctAnswer": "X-rays",
+          "Help": "X-rays have higher frequency and shorter wavelength than ultraviolet light, placing them higher on the energy spectrum.",
+          "topic": "Physics",
+          "difficulty": 2
+        },
+        {
+          "question": "What specialized type of cell division reduces the chromosome number by half, producing four genetically distinct haploid daughter cells?",
+          "options": [
+            "Mitosis",
+            "Meiosis",
+            "Binary fission",
+            "Budding"
+          ],
+          "correctAnswer": "Meiosis",
+          "Help": "Meiosis is a two-stage reduction division process essential for sexual reproduction.",
+          "topic": "Genetics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which fundamental interaction in physics is responsible for binding quarks together inside protons and neutrons via the exchange of gluons?",
+          "options": [
+            "Strong nuclear force",
+            "Weak nuclear force",
+            "Electromagnetic force",
+            "Gravitational force"
+          ],
+          "correctAnswer": "Strong nuclear force",
+          "Help": "The strong interaction operates at the subatomic level, holding quarks together through color charge and gluon exchange.",
+          "topic": "Physics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific atmospheric layer lies directly above the stratosphere, characterized by temperatures that decrease rapidly with increasing altitude?",
+          "options": [
+            "Mesosphere",
+            "Troposphere",
+            "Thermosphere",
+            "Exosphere"
+          ],
+          "correctAnswer": "Mesosphere",
+          "Help": "The mesosphere sits above the stratopause and experiences cooling temperatures as altitude increases.",
+          "topic": "Earth Science",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific enzyme is responsible for sealing the nicks in the sugar-phosphate backbone by catalyzing phosphodiester bond formation during DNA replication and repair?",
+          "options": [
+            "DNA ligase",
+            "DNA polymerase",
+            "RNA primase",
+            "Restriction endonuclease"
+          ],
+          "correctAnswer": "DNA ligase",
+          "Help": "DNA ligase seals breaks in the phosphodiester backbone, joining Okazaki fragments and completing strand continuity.",
+          "topic": "Molecular Biology",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary geological phenomenon occurs when two continental tectonic plates collide directly with one another along a convergent boundary?",
+          "options": [
+            "Mountain building",
+            "Subduction trenching",
+            "Mid-ocean rifting",
+            "Transform faulting"
+          ],
+          "correctAnswer": "Mountain building",
+          "Help": "Continental-continental convergence creates massive mountain ranges due to buckling and crustal thickening without subduction.",
+          "topic": "Geology",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific human endocrine gland synthesizes and secretes melatonin to help regulate the body's circadian rhythms and sleep-wake cycles?",
+          "options": [
+            "Pineal gland",
+            "Pituitary gland",
+            "Adrenal medulla",
+            "Thyroid gland"
+          ],
+          "correctAnswer": "Pineal gland",
+          "Help": "The pineal gland produces melatonin in response to light signals perceived by the retina, governing circadian patterns.",
+          "topic": "Human Physiology",
+          "difficulty": 2
+        },
+        {
+          "question": "What chemical law states that the total pressure exerted by a mixture of non-reacting gases is equal to the sum of the partial pressures of individual gases?",
+          "options": [
+            "Dalton's law",
+            "Boyle's law",
+            "Charles's law",
+            "Avogadro's law"
+          ],
+          "correctAnswer": "Dalton's law",
+          "Help": "Dalton's law of partial pressures indicates that each gas in a mixture behaves independently and contributes its own pressure share.",
+          "topic": "Chemistry",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specialized plant tissue is primarily responsible for transporting sugars and other organic nutrients downward from photosynthetic source tissues to sink organs?",
+          "options": [
+            "Phloem",
+            "Xylem",
+            "Cambium",
+            "Cortex"
+          ],
+          "correctAnswer": "Phloem",
+          "Help": "Phloem tissue translocates dissolved organic assimilates, particularly sucrose, throughout the vascular plant body.",
+          "topic": "Plant Biology",
+          "difficulty": 2
+        }
+      ]
+    }
+  ],
+  "displayName": "Acalympics: Science"
+}

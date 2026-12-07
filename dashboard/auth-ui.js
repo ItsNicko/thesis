@@ -1,6 +1,8 @@
 import { authApi } from "./auth.js";
 import { uiApi } from "./ui.js";
 
+const dashboardUrl = new URL("./index.html", import.meta.url).href;
+
 export function initAuthUI() {
   const signupBtn = document.getElementById("signupBtn");
   const loginBtn = document.getElementById("loginBtn");
@@ -16,7 +18,7 @@ export function initAuthUI() {
     
     try {
       await authApi.signUp(username, password);
-      window.location.href = "dashboard/index.html";
+      window.location.href = dashboardUrl;
     } catch (error) {
       alert(error.message);
     }
@@ -28,9 +30,10 @@ export function initAuthUI() {
     
     try {
       await authApi.signIn(username, password);
-      window.location.href = "dashboard/index.html";
+      window.location.href = dashboardUrl;
     } catch (error) {
-      alert("Invalid username or password");
+      console.error("Sign-in failed:", error);
+      alert(`Could not sign in: ${error.message || "Please check your details and try again."}`);
     }
   };
 
@@ -38,7 +41,7 @@ export function initAuthUI() {
     googleLoginBtn.onclick = async () => {
       try {
         await authApi.signInWithGoogle();
-        window.location.href = "dashboard/index.html";
+        window.location.href = dashboardUrl;
       } catch (error) {
         console.error("Google Login Error:", error);
         alert("Google Login failed. Please try again.");

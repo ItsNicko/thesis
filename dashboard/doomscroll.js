@@ -249,7 +249,7 @@ Is the student's answer correct? Respond ONLY with a JSON object: {"correct": tr
       const data = this.parseAIResponse(response.choices[0].message.content);
   
       if (data.correct) {
-        feedback.textContent = "✅ Correct! Next video unlocked.";
+        feedback.textContent = "Correct. Next video unlocked.";
         feedback.style.color = "var(--color-correct)";
         
         // Change video and unlock
@@ -258,19 +258,19 @@ Is the student's answer correct? Respond ONLY with a JSON object: {"correct": tr
         
         setTimeout(() => this.unlockScrollTemporarily(), 1000);
       } else {
-        feedback.textContent = "❌ Not quite. Try again to unlock the feed.";
+        feedback.textContent = "Not quite. Try again to unlock the feed.";
         feedback.style.color = "var(--color-wrong)";
       }
     } catch (e) {
       console.error("Validation failed, attempting fallback:", e);
       if (this.state.currentAnswer && userAnswer.toLowerCase() === this.state.currentAnswer.toLowerCase()) {
-        feedback.textContent = "✅ Correct (Fallback)! Next video unlocked.";
+        feedback.textContent = "Correct. Next video unlocked.";
         feedback.style.color = "var(--color-correct)";
         this.state.currentVideoIdx++;
         this.updateVideo();
         setTimeout(() => this.unlockScrollTemporarily(), 1000);
       } else {
-        feedback.textContent = "❌ Not quite. Try again to unlock the feed.";
+        feedback.textContent = "Not quite. Try again to unlock the feed.";
         feedback.style.color = "var(--color-wrong)";
       }
     }
@@ -288,4 +288,3 @@ Is the student's answer correct? Respond ONLY with a JSON object: {"correct": tr
     }, 15000);
   }
 }
-

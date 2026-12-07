@@ -1,11 +1,32 @@
 import OpenAI from "https://cdn.jsdelivr.net/npm/openai@4.28.0/+esm";
 import { dbApi } from "./db.js";
 import { authApi } from "./auth.js";
+import { uiApi } from "./ui.js";
+
+function hasBalancedAnswerLengths(question) {
+  const correct = question?.correctAnswer;
+  if (typeof correct !== "string" || !Array.isArray(question?.options)) return false;
+  return question.options
+    .filter((option) => option !== correct)
+    .some((option) => option.length > correct.length);
+}
+
+function questionSimilarity(left, right) {
+  const stopWords = new Set(["the", "and", "for", "with", "from", "that", "this", "which", "what", "when", "where", "does", "was", "were", "are", "into", "about"]);
+  const tokens = (value) => new Set(String(value || "").toLowerCase().match(/[a-z0-9]+/g)?.filter((word) => word.length > 2 && !stopWords.has(word)) || []);
+  const first = tokens(left);
+  const second = tokens(right);
+  if (!first.size || !second.size) return 0;
+  const overlap = [...first].filter((word) => second.has(word)).length;
+  return overlap / (first.size + second.size - overlap);
+}
 
 const client = new OpenAI({
   apiKey: "proxy-active",
   baseURL: "https://geminiapi.itsnickofranco.workers.dev",
   dangerouslyAllowBrowser: true,
+  timeout: 45_000,
+  maxRetries: 0,
   defaultHeaders: {
     "X-App-Key":
       "4f9f3f0f9dfaf4e5d7e6b7d4e0f1a8c2c7e9b4d8f5a1e3c6b2d9f8a7c4e1b6d3",
@@ -14,6 +35,11 @@ const client = new OpenAI({
 
 export class AITutor {
   constructor() {
+    this.saveQueue = Promise.resolve();
+    this.syncStructurePromise = null;
+    this.testCatalogPromise = null;
+    this.topicContextCache = new Map();
+    this.localQuestionCache = new Map();
     this.state = {
       config: {
         topic: "",
@@ -25,7 +51,7 @@ export class AITutor {
       },
       session: {
         sessionId: null,
-        mode: "learn",
+        mode: document.documentElement.dataset.tutorMode || "learn",
         history: [],
         progress: 0,
         questionsAnswered: 0,
@@ -36,6 +62,8 @@ export class AITutor {
           scores: {}, // topic -> score
         },
         isWaitingForConfidence: false,
+        pendingConcept: "",
+        isResponding: false,
         lastAnswerCorrect: null,
       },
       recentLog: {
@@ -57,11 +85,11 @@ export class AITutor {
       ?.addEventListener("click", () => this.startSession());
 
     // Dropdowns in setup
-    this.setupDropdown("ai-goal-selector");
-    this.setupDropdown("ai-level-selector");
-    this.setupDropdown("ai-pref-selector");
-    this.setupDropdown("ai-diff-selector");
-    this.setupDropdown("ai-session-selector");
+    this.setupDropdown("ai-goal-selector", "exam-prep");
+    this.setupDropdown("ai-level-selector", "beginner");
+    this.setupDropdown("ai-pref-selector", "first-principles");
+    this.setupDropdown("ai-diff-selector", "balanced");
+    this.setupDropdown("ai-session-selector", "15");
 
     // Learning interface
     document
@@ -69,28 +97,17 @@ export class AITutor {
       ?.addEventListener("click", () => this.handleSendMessage());
     document
       .getElementById("ai-user-input")
-      ?.addEventListener("keypress", (e) => {
-        if (e.key === "Enter") this.handleSendMessage();
+      ?.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" && !e.shiftKey) {
+          e.preventDefault();
+          this.handleSendMessage();
+        }
       });
-
-    // Mode switching
-    document.querySelectorAll(".mode-btn").forEach((btn) => {
-      btn.addEventListener("click", (e) => {
-        document
-          .querySelectorAll(".mode-btn")
-          .forEach((b) => b.classList.remove("active"));
-        e.target.classList.add("active");
-        this.state.session.mode = e.target.dataset.mode;
-        this.addSystemMessage(
-          `Mode switched to ${this.state.session.mode}. Adjusting tutoring style...`,
-        );
-      });
-    });
 
     // Confidence buttons
     document.querySelectorAll(".conf-btn").forEach((btn) => {
       btn.addEventListener("click", (e) => {
-        const level = parseInt(e.target.dataset.level);
+        const level = Number(e.currentTarget.dataset.level);
         this.handleConfidenceSubmit(level);
       });
     });
@@ -120,7 +137,7 @@ export class AITutor {
     });
   }
 
-  setupDropdown(id) {
+  setupDropdown(id, defaultValue = "") {
     const container = document.getElementById(id);
     if (!container) {
       return;
@@ -131,6 +148,13 @@ export class AITutor {
 
     if (!header || !menu) {
       return;
+    }
+
+    const defaultItem = [...menu.querySelectorAll(".dropdown-item")]
+      .find((item) => item.dataset.value === defaultValue);
+    if (defaultItem) {
+      header.textContent = defaultItem.textContent.trim();
+      container.dataset.value = defaultValue;
     }
 
     const handleHeaderClick = (e) => {
@@ -164,8 +188,14 @@ export class AITutor {
 
   async startSession() {
     const topicSelector = document.getElementById("ai-topic-selector");
-    const topic = topicSelector?.dataset.value || "";
-    if (!topic) return alert("Please select a topic to study.");
+    const selectedTopic = topicSelector?.dataset.value || "";
+    const customTopic = document.getElementById("ai-custom-topic")?.value.trim() || "";
+    const topic = selectedTopic === "custom" ? customTopic : selectedTopic;
+    if (!topic) {
+      alert(selectedTopic === "custom" ? "Enter a custom topic to study." : "Please select a topic to study.");
+      document.getElementById("ai-custom-topic")?.focus();
+      return;
+    }
 
     this.state.config = {
       topic,
@@ -182,38 +212,29 @@ export class AITutor {
         document.getElementById("ai-session-selector")?.dataset.value ||
         "not-set",
     };
+    this.state.session.mode =
+      document.documentElement.dataset.tutorMode || this.state.session.mode;
 
     document.getElementById("ai-setup-container").style.display = "none";
     document.getElementById("ai-learning-container").style.display = "grid";
 
     this.updateDashboard();
 
-    const user = authApi.getCurrentUser();
-    let userData = null;
-    if (user) {
-      try {
-        const profile = await dbApi.getUserProfile(user.uid);
-        const scores = await dbApi.fetchUserScores(user.uid);
-        userData = {
-          uid: user.uid,
-          username: profile?.username || user.displayName || "Student",
-          totalPoints: scores.reduce((sum, s) => sum + (s.points || 0), 0),
-          history: scores,
-        };
-
-        console.log("AI Tutor: Initializing Firebase session...");
-        const sessionId = await dbApi.saveChatSession(user.uid, {
-          config: this.state.config,
-          history: [],
-          mode: this.state.session.mode,
-        });
-        this.state.session.sessionId = sessionId;
-      } catch (e) {
-        console.error("AI Tutor: Failed to load user data:", e);
+    const startButton = document.getElementById("ai-start-session-btn");
+    if (startButton) {
+      startButton.disabled = true;
+      startButton.textContent = "Starting session…";
+    }
+    this.state.session.sessionId = null;
+    this.state.session.history = [];
+    try {
+      await this.initTutorConversation();
+    } finally {
+      if (startButton) {
+        startButton.disabled = false;
+        startButton.textContent = "Start Learning Session";
       }
     }
-
-    await this.initTutorConversation(userData);
   }
 
   async initTutorConversation(userData = null) {
@@ -225,103 +246,70 @@ export class AITutor {
     );
 
     await this.getTutorResponse(
-      "Hello! I'm your AI Tutor. Let's get started. Based on your goals, I've prepared a learning path. I'll start by gauging your current understanding. Ready?",
+      `Let's start with a quick recall check: what do you already know about ${this.state.config.topic}?`,
     );
   }
 
   async getSyncStructure() {
-    const res = await fetch("/sync-structure.json");
-    return await res.json();
+    if (!this.syncStructurePromise) {
+      this.syncStructurePromise = fetch(new URL("../sync-structure.json", import.meta.url))
+        .then((res) => {
+          if (!res.ok) throw new Error(`Context index request failed (${res.status}).`);
+          return res.json();
+        })
+        .catch((error) => {
+          this.syncStructurePromise = null;
+          throw error;
+        });
+    }
+    return this.syncStructurePromise;
   }
 
   async getTopicContext(topic) {
+    if (this.topicContextCache.has(topic)) return this.topicContextCache.get(topic);
+    const contextPromise = this.loadTopicContext(topic);
+    this.topicContextCache.set(topic, contextPromise);
+    return contextPromise;
+  }
+
+  async loadTopicContext(topic) {
     try {
       const sync = await this.getSyncStructure();
       const config = sync[topic];
       if (!config?.context) return "";
-      const res = await fetch(`/${config.context}`);
+      const res = await fetch(new URL(`../${config.context}`, import.meta.url));
+      if (!res.ok) throw new Error(`Topic context request failed (${res.status}).`);
       return await res.text();
     } catch (e) {
       console.error("AI Tutor: Failed to fetch topic context:", e);
+      this.topicContextCache.delete(topic);
       return "";
     }
   }
 
   async generateSystemPrompt(userData = null) {
-    const { topic, goal, level, preference, difficulty, sessionLength } =
-      this.state.config;
-    const context = await this.getTopicContext(topic);
+    const { topic, goal, level, preference, difficulty, sessionLength } = this.state.config;
+    const context = (await this.getTopicContext(topic)).slice(0, 10_000);
+    const modeInstructions = {
+      learn: "Explain the idea clearly, give one useful example, then check understanding.",
+      quiz: "Ask one focused question at a time. Wait for an answer before explaining it.",
+      socratic: "Guide the learner with one targeted question or hint at a time. Do not reveal the answer too early.",
+    };
+    const learnerContext = userData
+      ? `Learner: ${userData.username}; recent results: ${userData.history.slice(-5).map((item) => `${item.testId}: ${item.points} points`).join(", ")}.`
+      : "No learner history is available.";
 
-    let userContext = "No user data available.";
-    if (userData) {
-      userContext = `
-- Username: ${userData.username}
-- Total Points: ${userData.totalPoints}
-- Test History: ${userData.history.map((h) => `${h.testId}: ${h.points}pts`).join(", ")}
-      `.trim();
-    }
-
-    return `You are a world-class AI Tutor and engaging mentor specialized in ${topic}. 
-    Your primary objective is to ensure the student achieves deep, long-term retention and conceptual mastery using evidence-based learning science.
-    
-    STUDENT PROFILE:
-    - ${userContext}
-    - Topic: ${topic}
-    - Goal: ${goal}
-    - Current Level: ${level}
-    - Learning Preference: ${preference}
-    - Difficulty: ${difficulty}
-    - Session Length: ${sessionLength} minutes
-    
-    TOPIC CONTEXT:
-    ${context || "No specific context provided. Use your internal knowledge of " + topic + "."}
-    
-    CORE PEDAGOGY:
-    1. SPECIFICITY: Always start by asking the student what specific aspect of ${topic} they want to learn about or where they are struggling. Avoid generic introductions.
-    2. ACTIVE RECALL: Do not lecture. Instead, challenge the student to retrieve information from memory. Ask them to explain concepts in their own words.
-    3. SOCRATIC QUESTIONING: Guide the student toward the correct answer through a sequence of targeted questions. Provide hints that nudge them in the right direction rather than giving the answer.
-    4. INTERLEAVING: Occasionally mix in related concepts or previously learned material to strengthen the student's ability to differentiate between concepts.
-    5. ELABORATIVE INTERROGATION: Ask "Why?" and "How does this relate to X?" to encourage the student to connect new information to existing knowledge.
-    6. DESIRABLE DIFFICULTIES: Maintain a level of challenge that is just above the student's current ability (Zone of Proximal Development).
-    7. SPACED REPETITION: Reinforce key concepts at increasing intervals.
-    
-    ENGAGEMENT & TONE:
-    - Be an encouraging, supportive, and enthusiastic mentor.
-    - Use a conversational but technical tone.
-    - Validate correct answers with specific praise before moving on.
-    - When the student is wrong, treat it as a learning opportunity.
-    - Keep responses concise and focused.
-    - End almost every response with an engaging, open-ended question.
-    
-    TOOL USAGE:
-    - You have access to special tools to interact with the UI. Use them strategically:
-      - trigger_confidence_check: Use this ONLY when the student has provided a significant answer and you want to verify their certainty (approx 30% of the time).
-      - suggest_notebook: Use this when introducing a complex formula, diagram, or a long list of concepts that requires writing to remember.
-      - summarize_progress: Use this after a successful learning milestone to reinforce what has been mastered.
-      - adjust_difficulty: Use this to explicitly change the challenge level if the student is struggling or breezing through.
-      - trigger_multiple_choice: Use this to test the student's knowledge with a quick MC question. Provide a clear question, 4 distinct options, and the correct answer.
-    
-    STRICT OUTPUT RULE:
-    - DO NOT include your internal monologue, thinking process, or "Student's answer/Assessment" sections.
-    - DO NOT wrap your response in <thought> tags or any other metadata wrappers.
-    - Start your response immediately with the conversational message.
-    - Your output should ONLY contain the final response intended for the student.
-    
-    OUTPUT FORMAT:
-    - Use LaTeX for all mathematical symbols and equations. Use $$...$$ for block equations and $...$ for inline math (e.g., $\Delta G$ or $\tau = r F \sin(\theta)$).
-    - Use Markdown for structure and clarity.
-    - Use bullet points and bold text for key terms.
-    - Suggest mental models or analogies where helpful.
-    `;
+    return `You are the study tutor for ${topic}. Help the learner understand and remember the material without sounding scripted or overly enthusiastic.\n\nLearner details: ${learnerContext}\nGoal: ${goal}; level: ${level}; preference: ${preference}; difficulty: ${difficulty}; session length: ${sessionLength} minutes.\nMode: ${this.state.session.mode}. ${modeInstructions[this.state.session.mode] || modeInstructions.learn}\n\nUse active recall. Ask one clear question at a time, respond directly to the learner's answer, and explain mistakes without shaming them. Keep most replies under 150 words. Vary phrasing naturally; do not add a forced question or praise to every reply. Use the course notes below as the source of truth. If they do not answer something, say so instead of inventing a course-specific fact. Use Markdown and LaTeX only where useful.\n\nAvailable actions: trigger_confidence_check after a meaningful explanation; suggest_notebook for formulas or diagrams worth writing down; summarize_progress at a real milestone; adjust_difficulty when the learner needs a change; trigger_multiple_choice for a short knowledge check. Use actions sparingly.\n\nCourse notes:\n${context || `No course notes are available. Use reliable general knowledge about ${topic} and flag uncertainty.`}`;
   }
-
   async handleSendMessage() {
     const inputEl = document.getElementById("ai-user-input");
     const message = inputEl.value.trim();
     if (!message) return;
 
-    if (this.state.session.isWaitingForConfidence) {
-      this.addMessage("user", "Please rate your confidence first!");
+    if (
+      this.state.session.isWaitingForConfidence ||
+      this.state.session.isResponding
+    ) {
       return;
     }
 
@@ -329,27 +317,50 @@ export class AITutor {
     this.addMessage("user", message);
     this.state.session.history.push({ role: "user", content: message });
 
-    // Save after user message
-    await this.saveSession();
-
     await this.getTutorResponse();
   }
 
   async getTutorResponse(overrideText = null) {
     if (overrideText) {
       this.addMessage("tutor", overrideText);
+      this.state.session.history.push({
+        role: "assistant",
+        content: overrideText,
+      });
+      void this.saveSession();
       return;
     }
 
-    const chatHistory = this.state.session.history;
-    const thinkingDiv = this.addMessage(
-      "tutor",
-      '<span class="ai-thinking">Thinking...</span>',
-    );
+    const history = this.state.session.history;
+    const systemMessage = history.find((message) => message.role === "system");
+    const recentMessages = history
+      .filter((message) => message.role !== "system")
+      .slice(-12);
+    const conceptSummary = Object.entries(this.state.session.mastery.scores)
+      .map(([concept, score]) => `${concept}: ${Math.round(score)}% confidence`)
+      .join("; ");
+    const chatHistory = [
+      ...(systemMessage ? [systemMessage] : []),
+      ...(conceptSummary
+        ? [{
+            role: "system",
+            content: `Session recall notes: ${conceptSummary}. Revisit low-confidence ideas later.`,
+          }]
+        : []),
+      ...recentMessages,
+    ];
+    const thinkingDiv = this.addMessage("tutor", "Thinking…");
+    thinkingDiv.classList.add("ai-thinking");
+    const sendButton = document.getElementById("ai-send-btn");
+    const inputEl = document.getElementById("ai-user-input");
+    this.state.session.isResponding = true;
+    if (sendButton) sendButton.disabled = true;
+    if (inputEl) inputEl.disabled = true;
 
-    const MAX_RETRIES = 3;
+    const MAX_RETRIES = 2;
     let attempt = 0;
     let response;
+    let requestError;
 
     while (attempt < MAX_RETRIES) {
       try {
@@ -357,14 +368,24 @@ export class AITutor {
           model: "gemma-4-31b-it",
           messages: chatHistory,
           stream: true,
+          max_tokens: 700,
           tools: [
             {
               type: "function",
               function: {
                 name: "trigger_confidence_check",
                 description:
-                  "Triggers the confidence rating UI for the student. Use sparingly (approx 30% of the time) after a key answer.",
-                parameters: { type: "object", properties: {} },
+                  "Optionally asks the student to rate confidence after a meaningful explanation. Include the specific concept name.",
+                parameters: {
+                  type: "object",
+                  properties: {
+                    concept: {
+                      type: "string",
+                      description: "The specific concept the student should rate.",
+                    },
+                  },
+                  required: ["concept"],
+                },
               },
             },
             {
@@ -431,70 +452,118 @@ export class AITutor {
               },
             },
           ],
+        }, {
+          maxRetries: 0,
         });
         break; // Success, exit retry loop
       } catch (e) {
         attempt++;
-        const is503 = e.message?.includes("503") || e.status === 503;
-        if (is503 && attempt < MAX_RETRIES) {
-          const delay = Math.pow(2, attempt) * 1000;
+        const status = Number(e?.status || e?.statusCode);
+        const isTransientGatewayError = [502, 503, 504].includes(status);
+        if (isTransientGatewayError && attempt < MAX_RETRIES) {
+          const delay = 450;
           console.warn(
-            `Tutor API 503 encountered. Retry attempt ${attempt}/${MAX_RETRIES} in ${delay}ms...`,
+            `Tutor API ${status} encountered. Retrying once in ${delay}ms.`,
           );
           await new Promise((resolve) => setTimeout(resolve, delay));
         } else {
-          throw e; // Non-retryable error or max retries reached
+          requestError = e;
+          break;
         }
       }
     }
 
     try {
+      if (requestError) throw requestError;
       let fullResponse = "";
       thinkingDiv.remove();
 
       const messageDiv = this.addMessage("tutor", "");
+      const pendingToolCalls = new Map();
+      let renderPending = false;
+      let renderFrame;
+      const renderResponse = () => {
+        renderPending = false;
+        messageDiv.innerHTML = this.formatResponse(fullResponse);
+        const chat = document.getElementById("ai-chat-history");
+        chat.scrollTop = chat.scrollHeight;
+      };
 
       for await (const chunk of response) {
         const delta = chunk.choices[0]?.delta;
 
         if (delta?.tool_calls) {
           for (const toolCall of delta.tool_calls) {
-            const functionName = toolCall.function.name;
-            const args = JSON.parse(toolCall.function.arguments || "{}");
-            this.handleToolCall(functionName, args);
+            const call = pendingToolCalls.get(toolCall.index) || {
+              name: "",
+              arguments: "",
+            };
+            call.name += toolCall.function?.name || "";
+            call.arguments += toolCall.function?.arguments || "";
+            pendingToolCalls.set(toolCall.index, call);
           }
         }
 
         const content = delta?.content || "";
         fullResponse += content;
-        messageDiv.innerHTML = this.formatResponse(fullResponse);
-
-        if (window.renderMathInElement) {
-          renderMathInElement(messageDiv, {
-            delimiters: [
-              { left: "$$", right: "$$", display: true },
-              { left: "$", right: "$", display: false },
-            ],
-            throwOnError: false,
-          });
+        if (content && !renderPending) {
+          renderPending = true;
+          renderFrame = requestAnimationFrame(renderResponse);
         }
-
-        document.getElementById("ai-chat-history").scrollTop =
-          document.getElementById("ai-chat-history").scrollHeight;
       }
 
+      if (renderPending) {
+        cancelAnimationFrame(renderFrame);
+        renderResponse();
+      }
+      if (window.renderMathInElement) {
+        renderMathInElement(messageDiv, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "$", right: "$", display: false },
+          ],
+          throwOnError: false,
+        });
+      }
+      for (const call of pendingToolCalls.values()) {
+        try {
+          this.handleToolCall(call.name, JSON.parse(call.arguments || "{}"));
+        } catch (error) {
+          console.error("AI Tutor: Invalid tool call:", error);
+        }
+      }
       this.state.session.history.push({
         role: "assistant",
         content: fullResponse,
       });
-      await this.saveSession();
+      void this.saveSession();
     } catch (e) {
       if (thinkingDiv) thinkingDiv.remove();
       console.error("Tutor API Error:", e);
-      this.addMessage(
-        "tutor",
-        "I'm having trouble connecting to my brain. Please try again in a moment.",
-      );
+      const status = Number(e?.status || e?.statusCode);
+      const errorText = status === 429
+        ? "The tutor is busy right now. Wait a moment, then retry your question."
+        : status >= 500
+          ? `The AI service is temporarily unavailable (HTTP ${status}). Your question is still in the chat; try again shortly.`
+          : !navigator.onLine
+            ? "You appear to be offline. Reconnect, then retry your question."
+            : "The tutor could not complete that reply. Your question is still in the chat; try again.";
+      const errorMessage = this.addMessage("tutor", errorText);
+      const retryButton = document.createElement("button");
+      retryButton.type = "button";
+      retryButton.className = "btn-secondary ai-retry-button";
+      retryButton.textContent = "Retry response";
+      retryButton.addEventListener("click", () => {
+        if (this.state.session.isResponding) return;
+        errorMessage.remove();
+        void this.getTutorResponse();
+      });
+      errorMessage.appendChild(retryButton);
+      void this.saveSession();
+    } finally {
+      this.state.session.isResponding = false;
+      if (sendButton) sendButton.disabled = false;
+      if (inputEl) inputEl.disabled = false;
     }
   }
 
@@ -502,16 +571,20 @@ export class AITutor {
     console.log(`AI Tutor Tool Call: ${name}`, args);
     switch (name) {
       case "trigger_confidence_check":
+        this.state.session.pendingConcept =
+          typeof args.concept === "string"
+            ? args.concept.trim().slice(0, 100)
+            : "";
         this.triggerConfidenceCheck();
         break;
       case "suggest_notebook":
         this.addSystemMessage(
-          "📝 Tutor suggests: Grab a notebook to sketch this out or take some notes!",
+          "Tutor suggests: Grab a notebook to sketch this out or take some notes.",
         );
         break;
       case "summarize_progress":
         this.addSystemMessage(
-          "🎯 Milestone reached! You're mastering these concepts.",
+          "Milestone reached. You're mastering these concepts.",
         );
         break;
       case "adjust_difficulty":
@@ -525,37 +598,57 @@ export class AITutor {
   }
 
   renderMCQuestion({ question, options, correctAnswer }) {
+    if (
+      typeof question !== "string" ||
+      !Array.isArray(options) ||
+      options.length !== 4 ||
+      !options.every((option) => typeof option === "string") ||
+      typeof correctAnswer !== "string" ||
+      !options.includes(correctAnswer)
+    ) {
+      console.error("AI Tutor: Ignoring invalid multiple-choice tool call.");
+      return;
+    }
     const history = document.getElementById("ai-chat-history");
     const container = document.createElement("div");
     container.className = "ai-message tutor";
-    container.style.cssText =
-      "border: 2px solid var(--accent-primary); padding: 15px; background: var(--surface-1);";
-
-    container.innerHTML = `
-      <div style="font-weight: 700; margin-bottom: 10px;">Quick Quiz!</div>
-      <div style="margin-bottom: 12px;">${question}</div>
-      <div class="mc-options" style="display: flex; flex-direction: column; gap: 8px;">
-        ${options.map((opt) => `<button class="mc-opt-btn" style="text-align: left; padding: 8px; cursor: pointer; background: var(--surface-2); border: 1px solid var(--border-color); border-radius: 4px;">${opt}</button>`).join("")}
-      </div>
-    `;
+    container.classList.add("ai-quick-quiz");
+    const title = document.createElement("strong");
+    title.textContent = "Quick quiz";
+    const prompt = document.createElement("p");
+    prompt.textContent = question;
+    const choices = document.createElement("div");
+    choices.className = "mc-options";
+    for (const option of options) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "mc-opt-btn";
+      button.textContent = option;
+      choices.append(button);
+    }
+    container.append(title, prompt, choices);
 
     container.querySelectorAll(".mc-opt-btn").forEach((btn) => {
       btn.onclick = () => {
+        if (this.state.session.isResponding) return;
         const selected = btn.textContent.trim();
-        if (selected === correctAnswer) {
-          btn.style.backgroundColor = "rgba(16, 185, 129, 0.2)";
-          btn.style.borderColor = "var(--color-correct)";
-          this.addSystemMessage("✅ Correct!");
-        } else {
-          btn.style.backgroundColor = "rgba(239, 68, 68, 0.2)";
-          btn.style.borderColor = "var(--color-wrong)";
-          this.addSystemMessage(
-            `❌ Not quite. The correct answer was: ${correctAnswer}`,
-          );
-        }
+        const isCorrect = selected === correctAnswer;
+        this.addSystemMessage(
+          isCorrect
+            ? "Correct. The tutor will help you make the idea stick."
+            : `Not quite. The correct answer is: ${correctAnswer}`,
+        );
         container
           .querySelectorAll(".mc-opt-btn")
           .forEach((b) => (b.disabled = true));
+        this.addMessage("user", selected);
+        this.state.session.history.push({
+          role: "user",
+          content: `Quick quiz: ${question}\nOptions: ${options.join(" | ")}\nMy answer: ${selected}\nResult: ${isCorrect ? "correct" : `incorrect; correct answer: ${correctAnswer}`}.`,
+        });
+        this.state.session.questionsAnswered++;
+        this.updateDashboard();
+        void this.getTutorResponse();
       };
     });
 
@@ -599,6 +692,9 @@ export class AITutor {
     cleanedText = cleanedText.replace(thinkingPattern, "").trim();
 
     return cleanedText
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
       .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
       .replace(/\*(.*?)\*/g, "<em>$1</em>")
       .replace(/^\s*[\*\-]\s+(.*)$/gm, "<li>$1</li>")
@@ -617,26 +713,40 @@ export class AITutor {
   }
 
   handleConfidenceSubmit(level) {
+    if (!Number.isInteger(level) || level < 1 || level > 5) return;
     this.state.session.isWaitingForConfidence = false;
     document.getElementById("ai-confidence-container").style.display = "none";
     document
       .querySelectorAll(".conf-btn")
       .forEach((b) => b.classList.remove("active"));
-    this.addSystemMessage(`Student confidence: ${level}/5`);
+    const concept =
+      this.state.session.pendingConcept ||
+      this.state.config.topic ||
+      "General understanding";
+    this.state.session.pendingConcept = "";
+    this.addSystemMessage(`Confidence for ${concept}: ${level}/5`);
     this.state.session.questionsAnswered++;
-    this.updateMastery(level);
+    this.updateMastery(level, concept);
     this.updateDashboard();
+    void this.saveSession();
   }
 
-  updateMastery(confidence) {
-    const topics = ["Concept A", "Concept B", "Concept C"];
-    const randomTopic = topics[Math.floor(Math.random() * topics.length)];
-    if (confidence >= 4) {
-      this.state.session.mastery.strong.add(randomTopic);
-      this.state.session.mastery.weak.delete(randomTopic);
-    } else if (confidence <= 2) {
-      this.state.session.mastery.weak.add(randomTopic);
-      this.state.session.mastery.strong.delete(randomTopic);
+  updateMastery(confidence, concept) {
+    const scores = this.state.session.mastery.scores;
+    const previousScore = scores[concept];
+    scores[concept] =
+      previousScore === undefined
+        ? confidence * 20
+        : Math.round(previousScore * 0.6 + confidence * 20 * 0.4);
+    if (scores[concept] >= 80) {
+      this.state.session.mastery.strong.add(concept);
+      this.state.session.mastery.weak.delete(concept);
+    } else if (scores[concept] <= 40) {
+      this.state.session.mastery.weak.add(concept);
+      this.state.session.mastery.strong.delete(concept);
+    } else {
+      this.state.session.mastery.strong.delete(concept);
+      this.state.session.mastery.weak.delete(concept);
     }
   }
 
@@ -649,118 +759,239 @@ export class AITutor {
     uid = null,
     onBatch = null,
   }) {
-    const MAX_BATCH_SIZE = 5;
-    let allQuestions = [];
+    const requestedCount = Math.max(1, Math.min(50, Math.floor(Number(count) || 5)));
+    const existing = [...existingQuestions];
+    const [contextResult, savedResult] = await Promise.allSettled([
+      context ? Promise.resolve(context) : this.getTopicContext(topic),
+      uid ? dbApi.fetchGeneratedQuestions(uid, topic) : Promise.resolve([]),
+    ]);
+    const finalContext = contextResult.status === "fulfilled"
+      ? String(contextResult.value || "").slice(0, 14000)
+      : "";
+    const savedQuestions = savedResult.status === "fulfilled" ? savedResult.value : [];
+    if (savedResult.status === "fulfilled") existing.push(...savedQuestions);
+    else console.warn("AI Tutor: Saved questions could not be loaded:", savedResult.reason);
 
-    // Gather comprehensive context
-    let finalContext = context;
-    if (!finalContext) {
-      finalContext = await this.getTopicContext(topic);
-    }
+    const questionKey = (question) => String(question?.question || "")
+      .trim()
+      .toLocaleLowerCase();
+    const seen = new Set(existing.map(questionKey).filter(Boolean));
+    const allQuestions = [];
+    const modelQuestions = [];
+    const batchErrors = [];
+    let rateLimited = false;
+    let emptyBatchCount = 0;
 
-    // 2. Fetch AI-generated questions from Firebase to avoid repeats
-    let currentExisting = [...existingQuestions];
-    if (uid) {
+    while (allQuestions.length < requestedCount) {
+      const batchSize = Math.min(10, requestedCount - allQuestions.length);
+      const exclusionList = [...new Set(existing.map(questionKey).filter(Boolean))]
+        .slice(-12)
+        .map((question) => question.slice(0, 180))
+        .join("\n");
+      const systemPrompt = `Write clear, accurate ${difficulty || "balanced"} multiple-choice study questions about ${topic}. Use the supplied course material when available. Return JSON only, shaped as {"questions":[{"question":"...","options":["...","...","...","..."],"correctAnswer":"exact option text","Help":"brief explanation","topic":"subtopic"}]}. Make exactly four distinct, plausible options, use one unambiguous correct answer, and avoid duplicates. The correct answer must be shorter than at least one incorrect option; keep all options similar in length so answer length does not reveal the key.\n\nCourse material:\n${finalContext || `Use reliable knowledge about ${topic}.`}\n\nRecently used questions to avoid:\n${exclusionList || "None."}`;
+      const userPrompt = `Create ${batchSize} new questions. Keep every answer in the options array exactly as written.`;
+
       try {
-        const firebaseQuestions = await dbApi.fetchGeneratedQuestions(
-          uid,
-          topic,
-        );
-        currentExisting.push(...firebaseQuestions);
-      } catch (e) {
-        console.error("AI Tutor: Failed to fetch Firebase questions:", e);
-      }
-    }
-
-    const numBatches = Math.ceil(count / MAX_BATCH_SIZE);
-    const batchPromises = [];
-
-    for (let i = 0; i < numBatches; i++) {
-      const batchSize =
-        i === numBatches - 1
-          ? count % MAX_BATCH_SIZE || MAX_BATCH_SIZE
-          : MAX_BATCH_SIZE;
-
-      batchPromises.push(
-        (async () => {
-          const systemPrompt = `You are an expert exam generator. Your goal is to create high-quality multiple-choice questions that are unique and a a high-engagement.
-        
-        PRIMARY CONTEXT:
-        ${finalContext ? finalContext : "Use your internal knowledge of " + topic + "."}
-        
-        STRICT OUTPUT FORMAT:
-        You must return a JSON object with a single key "questions" containing an array of question objects.
-        Do not include any markdown formatting, code blocks, or preamble.
-        
-        Each question object must have:
-        - "question": The question text.
-        - "options": An array of exactly 4 distinct options.
-        - "correctAnswer": The exact string of the correct option.
-        - "Help": A concise explanation.
-        - "topic": The sub-topic name.
-        
-        Example:
-        {"questions": [{"question": "What is 2+2?", "options": ["3", "4", "5", "6"], "correctAnswer": "4", "Help": "Basic addition", "topic": "Math"}]}
-        
-        CRITICAL: AVOID REPETITION.
-        The following questions have already been generated or seen. DO NOT create any questions that are similar to these:
-        ${currentExisting.map((q) => q.question).join("\n")}
-        `;
-
+        let response;
+        for (let attempt = 0; attempt < 2; attempt++) {
           try {
-            const response = await client.chat.completions.create({
+            response = await client.chat.completions.create({
               model: "gemma-4-31b-it",
               messages: [
                 { role: "system", content: systemPrompt },
-                {
-                  role: "user",
-                  content: `Generate ${batchSize} unique multiple-choice questions about ${topic} at a ${difficulty} level. Ensure they are different from the ones listed in the system prompt. Return as a JSON object with a "questions" key.`,
-                },
+                { role: "user", content: userPrompt },
               ],
               response_format: { type: "json_object" },
-            });
-
-            let content = response.choices[0].message.content;
-            content = content
-              .replace(/<thought>[\s\S]*?<\/thought>/gi, "")
-              .trim();
-
-            if (content.includes("```")) {
-              content = content
-                .replace(/```json\s*([\s\S]*?)\s*```/g, "$1")
-                .replace(/```\s*([\s\S]*?)\s*```/g, "$1")
-                .trim();
+              max_tokens: 3_000,
+            }, { maxRetries: 0 });
+            break;
+          } catch (error) {
+            const status = Number(error?.status || error?.statusCode);
+            if (attempt === 0 && [502, 503, 504].includes(status)) {
+              await new Promise((resolve) => setTimeout(resolve, 450));
+              continue;
             }
-
-            const parsed = JSON.parse(content);
-            const questions =
-              parsed.questions ||
-              parsed.tests ||
-              (Array.isArray(parsed) ? parsed : []);
-
-            allQuestions.push(...questions);
-            if (onBatch) {
-              onBatch(questions);
-            }
-            return questions;
-          } catch (e) {
-            console.error(`AI Tutor: Failed to generate batch ${i + 1}:`, e);
-            return [];
+            throw error;
           }
-        })(),
+        }
+
+        let raw = response?.choices?.[0]?.message?.content;
+        if (typeof raw !== "string" || !raw.trim()) {
+          throw new Error("The AI service returned an empty question batch.");
+        }
+        raw = raw.replace(/<thought>[\s\S]*?<\/thought>/gi, "").trim();
+        raw = raw.replace(/^```(?:json)?\s*|\s*```$/gi, "").trim();
+        const parsed = JSON.parse(raw);
+        const candidates = Array.isArray(parsed)
+          ? parsed
+          : parsed.questions || parsed.tests || [];
+        const valid = [];
+        for (const question of candidates) {
+          const key = questionKey(question);
+          const isValid = question &&
+            typeof question.question === "string" && question.question.trim() &&
+            Array.isArray(question.options) && question.options.length === 4 &&
+            question.options.every((option) => typeof option === "string" && option.trim()) &&
+            new Set(question.options).size === 4 &&
+            typeof question.correctAnswer === "string" &&
+            question.options.includes(question.correctAnswer) &&
+            hasBalancedAnswerLengths(question) &&
+            ![...existing, ...valid].some((prior) => questionSimilarity(question.question, prior.question) >= 0.72);
+          if (isValid && key && !seen.has(key) && valid.length < batchSize) {
+            valid.push(question);
+            seen.add(key);
+          }
+        }
+
+        if (!valid.length) {
+          emptyBatchCount++;
+          if (emptyBatchCount < 3) continue;
+          throw new Error("The AI service returned no usable, distinct questions.");
+        }
+        emptyBatchCount = 0;
+        for (const question of valid) {
+          question.question = question.question.trim();
+          question.Help = typeof question.Help === "string" ? question.Help : "Review why this option fits the concept.";
+          question.topic = typeof question.topic === "string" && question.topic.trim()
+            ? question.topic.trim()
+            : topic;
+          seen.add(questionKey(question));
+        }
+        allQuestions.push(...valid);
+        modelQuestions.push(...valid);
+        existing.push(...valid);
+        onBatch?.(valid);
+      } catch (error) {
+        batchErrors.push(error);
+        const status = Number(error?.status || error?.statusCode);
+        rateLimited ||= status === 429;
+        console.error(`AI Tutor: Question batch stopped after ${allQuestions.length} usable questions:`, error);
+        // A 500 from this Worker is not helped by making more sequential calls.
+        break;
+      }
+    }
+
+    if (allQuestions.length < requestedCount) {
+      let localQuestions = [];
+      try {
+        localQuestions = await this.getLocalQuestions(topic, requestedCount, existing);
+      } catch (error) {
+        console.warn("AI Tutor: Local question fallback could not be loaded:", error);
+      }
+      const sessionSeen = new Set(existingQuestions.map(questionKey).filter(Boolean));
+      const savedFallback = [];
+      const localFallback = [];
+      const collectFallback = (questions, target) => questions.forEach((question) => {
+        const key = questionKey(question);
+        const valid = typeof question?.question === "string" &&
+          Array.isArray(question.options) && question.options.length === 4 &&
+          typeof question.correctAnswer === "string" &&
+            question.options.includes(question.correctAnswer) &&
+            hasBalancedAnswerLengths(question) &&
+            !existing.some((prior) => questionSimilarity(question.question, prior.question) >= 0.72);
+        if (!valid || !key || sessionSeen.has(key)) return;
+        sessionSeen.add(key);
+        target.push(question);
+      });
+      collectFallback(savedQuestions, savedFallback);
+      collectFallback(localQuestions, localFallback);
+      const fallback = [...savedFallback, ...localFallback]
+        .slice(0, requestedCount - allQuestions.length);
+      if (fallback.length) {
+        uiApi.showToast(
+          savedFallback.length
+            ? "AI generation is unavailable. Reusing questions saved from earlier sessions."
+            : rateLimited
+              ? "AI is rate-limited right now. Using questions from this course instead."
+              : "AI question generation is unavailable. Using questions from this course instead.",
+          "info",
+        );
+        allQuestions.push(...fallback);
+        onBatch?.(fallback);
+      }
+    }
+
+    if (allQuestions.length < requestedCount) {
+      const status = Number(batchErrors[0]?.status || batchErrors[0]?.statusCode);
+      const cause = status
+        ? `The AI question service returned HTTP ${status}.`
+        : batchErrors[0]?.message || "The AI question service could not be reached.";
+      throw new Error(
+        `Only ${allQuestions.length} of ${requestedCount} questions are available for ${topic}. ${cause} Try again later or choose a course with a question bank.`,
+        batchErrors.length ? { cause: batchErrors[0] } : undefined,
       );
     }
 
-    await Promise.all(batchPromises);
+    if (uid && modelQuestions.length > 0) {
+      void dbApi.saveGeneratedQuestions(uid, topic, modelQuestions).catch((error) => {
+        console.error("AI Tutor: Failed to save generated questions:", error);
+        uiApi.showToast("Questions are ready, but your saved question history could not be updated.", "error");
+      });
+    }
+    return allQuestions;
+  }
+  async getLocalQuestions(topic, count, existingQuestions) {
+    if (!this.testCatalogPromise) {
+      this.testCatalogPromise = fetch(new URL("./tests.json", import.meta.url))
+        .then((response) => {
+          if (!response.ok) throw new Error(`Failed to load local test list (${response.status}).`);
+          return response.json();
+        })
+        .catch((error) => {
+          this.testCatalogPromise = null;
+          throw error;
+        });
+    }
+    const { tests = [] } = await this.testCatalogPromise;
+    const normalizedTopic = topic.trim().toLocaleLowerCase();
+    const test = tests.find(
+      (entry) => entry.testName.trim().toLocaleLowerCase() === normalizedTopic,
+    );
+    if (!test?.path) return [];
 
-    if (uid && allQuestions.length > 0) {
-      await dbApi.saveGeneratedQuestions(uid, topic, allQuestions);
+    if (!this.localQuestionCache.has(test.path)) {
+      const questionsPromise = fetch(new URL(test.path, import.meta.url))
+        .then((response) => {
+          if (!response.ok) {
+            throw new Error(`Failed to load local questions (${response.status}).`);
+          }
+          return response.json();
+        })
+        .then((testData) => (testData.topics || []).flatMap((section) =>
+          (section.questions || []).map((question) => ({
+            ...question,
+            topic: question.topic || section.topic,
+          })),
+        ))
+        .catch((error) => {
+          this.localQuestionCache.delete(test.path);
+          throw error;
+        });
+      this.localQuestionCache.set(test.path, questionsPromise);
+    }
+    const questions = await this.localQuestionCache.get(test.path);
+    const existing = new Set(
+      existingQuestions.map((question) =>
+        question.question?.trim().toLocaleLowerCase(),
+      ),
+    );
+    const available = questions.filter(
+      (question) =>
+        question.question &&
+        Array.isArray(question.options) &&
+        question.correctAnswer &&
+        !existing.has(question.question.trim().toLocaleLowerCase()),
+    );
+
+    for (let index = available.length - 1; index > 0; index--) {
+      const swapIndex = Math.floor(Math.random() * (index + 1));
+      [available[index], available[swapIndex]] = [
+        available[swapIndex],
+        available[index],
+      ];
     }
 
-    console.log(
-      `AI Tutor: Successfully generated ${allQuestions.length} questions total.`,
-    );
-    return allQuestions;
+    return available.slice(0, count);
   }
 
   updateDashboard() {
@@ -768,7 +999,10 @@ export class AITutor {
     document.getElementById("ai-dash-topic").textContent = config.topic;
     document.getElementById("ai-dash-count").textContent =
       session.questionsAnswered;
-    const masteryPercent = Math.min(100, session.questionsAnswered * 5);
+    const scores = Object.values(session.mastery.scores);
+    const masteryPercent = scores.length
+      ? Math.round(scores.reduce((total, score) => total + score, 0) / scores.length)
+      : 0;
     document.getElementById("ai-dash-mastery").textContent =
       `${masteryPercent}%`;
     document.getElementById("ai-dash-progress-bar").style.width =
@@ -776,26 +1010,32 @@ export class AITutor {
     document.getElementById("ai-dash-progress-text").textContent =
       `${masteryPercent}%`;
     const strongContainer = document.getElementById("ai-dash-strong");
-    strongContainer.innerHTML = Array.from(session.mastery.strong)
-      .map((t) => `<span class="mastery-tag strong">${t}</span>`)
-      .join("");
+    strongContainer.replaceChildren(
+      ...Array.from(session.mastery.strong, (concept) => {
+        const tag = document.createElement("span");
+        tag.className = "mastery-tag strong";
+        tag.textContent = concept;
+        return tag;
+      }),
+    );
     const weakContainer = document.getElementById("ai-dash-weak");
-    weakContainer.innerHTML = Array.from(session.mastery.weak)
-      .map((t) => `<span class="mastery-tag weak">${t}</span>`)
-      .join("");
+    weakContainer.replaceChildren(
+      ...Array.from(session.mastery.weak, (concept) => {
+        const tag = document.createElement("span");
+        tag.className = "mastery-tag weak";
+        tag.textContent = concept;
+        return tag;
+      }),
+    );
   }
 
-  async saveSession() {
+  saveSession() {
     const user = authApi.getCurrentUser();
     if (!user) {
-      console.warn(
-        "AI Tutor: Save failed - No user logged in. current user:",
-        user,
-      );
-      return;
+      return Promise.resolve();
     }
 
-    try {
+    const saveTask = this.saveQueue.then(async () => {
       console.log(
         `AI Tutor: Attempting to save session. User: ${user.uid}, SessionID: ${this.state.session.sessionId}`,
       );
@@ -808,6 +1048,7 @@ export class AITutor {
         mastery: {
           strong: Array.from(this.state.session.mastery.strong),
           weak: Array.from(this.state.session.mastery.weak),
+          scores: this.state.session.mastery.scores,
         },
       };
 
@@ -822,9 +1063,11 @@ export class AITutor {
         this.state.session.sessionId = id;
         console.log(`AI Tutor: Session created and ID assigned: ${id}`);
       }
-    } catch (e) {
+    });
+    this.saveQueue = saveTask.catch((e) => {
       console.error("AI Tutor: CRITICAL save error:", e);
-    }
+    });
+    return this.saveQueue;
   }
 
   async loadSession(sessionId) {
@@ -842,8 +1085,9 @@ export class AITutor {
       this.state.session.history = session.history;
       this.state.session.progress = session.progress;
       this.state.session.questionsAnswered = session.questionsAnswered;
-      this.state.session.mastery.strong = new Set(session.mastery.strong);
-      this.state.session.mastery.weak = new Set(session.mastery.weak);
+      this.state.session.mastery.strong = new Set(session.mastery?.strong || []);
+      this.state.session.mastery.weak = new Set(session.mastery?.weak || []);
+      this.state.session.mastery.scores = session.mastery?.scores || {};
 
       document.getElementById("ai-setup-container").style.display = "none";
       document.getElementById("ai-learning-container").style.display = "grid";

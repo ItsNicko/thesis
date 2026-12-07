@@ -1,0 +1,1311 @@
+{
+  "testName": "Acalympics Social Studies Focus",
+  "topics": [
+    {
+      "topic": "Social Studies",
+      "questions": [
+        {
+          "question": "During the Middle Ages, what was the primary economic and social system in Europe characterized by lords, fiefs, and bound peasant labor?",
+          "options": [
+            "Mercantilism",
+            "Manorialism",
+            "Feudalism",
+            "Capitalism"
+          ],
+          "correctAnswer": "Manorialism",
+          "Help": "Manorialism governed the economic organization of agricultural estates, whereas feudalism described the political and military relationships among nobility.",
+          "topic": "Medieval Economics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which agreement ended the Thirty Years' War in 1648 and established the foundational principle of state sovereignty in international law?",
+          "options": [
+            "The Treaty of Utrecht",
+            "The Peace of Westphalia",
+            "The Congress of Vienna",
+            "The Treaty of Westphalia"
+          ],
+          "correctAnswer": "The Peace of Westphalia",
+          "Help": "The Peace of Westphalia recognized the right of princes to determine their state's religion and marked the birth of the modern nation-state system.",
+          "topic": "Early Modern Europe",
+          "difficulty": 2
+        },
+        {
+          "question": "In Karl Marx's theory of historical materialism, how is the term 'bourgeoisie' defined?",
+          "options": [
+            "The exploited industrial working class who sell their labor",
+            "The land-owning nobility who collect hereditary rents",
+            "The capitalist class who own the means of production",
+            "The agricultural peasantry tied to traditional farming"
+          ],
+          "correctAnswer": "The capitalist class who own the means of production",
+          "Help": "Marx contrasted the bourgeoisie, who own factories and capital, with the proletariat, who must work for wages.",
+          "topic": "Political Philosophy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which legislation enacted during the U.S. Civil War granted 160 acres of public land to any citizen willing to cultivate it for five years?",
+          "options": [
+            "The Morrill Land-Grant Act",
+            "The Dawes Severalty Act",
+            "The Northwest Ordinance",
+            "The Homestead Act"
+          ],
+          "correctAnswer": "The Homestead Act",
+          "Help": "Signed by Abraham Lincoln in 1862, the Homestead Act accelerated westward migration and settlement of the American frontier.",
+          "topic": "American Westward Expansion",
+          "difficulty": 2
+        },
+        {
+          "question": "Which international agreement, signed in 1928, attempted to outlaw war as an instrument of national policy?",
+          "options": [
+            "The Locarno Treaties",
+            "The Kellogg-Briand Pact",
+            "The Washington Naval Treaty",
+            "The Treaty of Rapallo"
+          ],
+          "correctAnswer": "The Kellogg-Briand Pact",
+          "Help": "Also known as the Pact of Paris, it was signed by major world powers but lacked effective enforcement mechanisms.",
+          "topic": "Interwar Diplomacy",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the code name for the Allied amphibious invasion of Normandy on June 6, 1944?",
+          "options": [
+            "Operation Market Garden",
+            "Operation Barbarossa",
+            "Operation Overlord",
+            "Operation Torch"
+          ],
+          "correctAnswer": "Operation Overlord",
+          "Help": "Operation Overlord opened the long-awaited Western Front, ultimately leading to the liberation of Nazi-occupied France.",
+          "topic": "World War II",
+          "difficulty": 2
+        },
+        {
+          "question": "Which landmark 1963 legislative act established the principle of equal pay for equal work regardless of gender?",
+          "options": [
+            "The Civil Rights Act",
+            "The Equal Pay Act",
+            "The Voting Rights Act",
+            "The Fair Labor Standards Act"
+          ],
+          "correctAnswer": "The Equal Pay Act",
+          "Help": "Part of the New Frontier program, the Equal Pay Act aimed to abolish wage disparity based on sex.",
+          "topic": "Civil Rights Movement",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Mesopotamian legal code inscribed on a diorite stele is famous for its strict punishments under the principle of lex talionis?",
+          "options": [
+            "Code of Hammurabi",
+            "Draconian Constitution",
+            "Edicts of Ashoka",
+            "Twelve Tables"
+          ],
+          "correctAnswer": "Code of Hammurabi",
+          "Help": "The Code of Hammurabi established Babylonian jurisprudence based on retributive justice.",
+          "topic": "Ancient Legal Codes",
+          "difficulty": 2
+        },
+        {
+          "question": "Which conflict sparked by the defenestration of Prague devastated Central Europe from 1618 to 1648 and decimated the Holy Roman Empire's population?",
+          "options": [
+            "The War of the Spanish Succession",
+            "The Seven Years' War",
+            "The Thirty Years' War",
+            "The Franco-Prussian War"
+          ],
+          "correctAnswer": "The Thirty Years' War",
+          "Help": "The Thirty Years' War began as a religious and political struggle within the Holy Roman Empire.",
+          "topic": "Early Modern Europe",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century British social legislation restricted working hours for women and children in textile mills to ten hours per day?",
+          "options": [
+            "The Ten Hours Act of 1847",
+            "The Factory Act of 1833",
+            "The Poor Law Amendment Act",
+            "The Corn Law Repeal"
+          ],
+          "correctAnswer": "The Ten Hours Act of 1847",
+          "Help": "The Factory Act of 1847 further limited labor hours, following earlier reforms addressing child labor.",
+          "topic": "Industrial Revolution",
+          "difficulty": 2
+        },
+        {
+          "question": "Which international conference held in 1884-1885 regulated European colonization and trade in Africa, formalizing the Scramble for Africa without African representation?",
+          "options": [
+            "The Congress of Vienna",
+            "The Berlin Conference",
+            "The Yalta Conference",
+            "The Treaty of Portsmouth"
+          ],
+          "correctAnswer": "The Berlin Conference",
+          "Help": "Otto von Bismarck convened the Berlin Conference to establish rules for partitioning the African continent.",
+          "topic": "Imperialism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient civilization developed cuneiform writing, one of the earliest known systems of writing, on clay tablets using a wedge-shaped stylus?",
+          "options": [
+            "Ancient Sumer",
+            "Ancient Egypt",
+            "Ancient Phoenicia",
+            "Ancient Minoan Civilization"
+          ],
+          "correctAnswer": "Ancient Sumer",
+          "Help": "Sumerians in Mesopotamia developed cuneiform around 3200 BCE.",
+          "topic": "Ancient Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 16th-century religious order, founded by Ignatius of Loyola and approved by Pope Paul III, played a leading role in the Counter-Reformation and global missionary work?",
+          "options": [
+            "The Jesuits",
+            "The Franciscans",
+            "The Dominicans",
+            "The Carmelites"
+          ],
+          "correctAnswer": "The Jesuits",
+          "Help": "The Society of Jesus (Jesuits) focused on education, missionary expansion, and combating Protestantism.",
+          "topic": "The Reformation",
+          "difficulty": 2
+        },
+        {
+          "question": "Which nineteenth-century conflict fought on the Crimean Peninsula exposed severe logistical and medical deficiencies in the British army, leading to nursing reforms by Florence Nightingale?",
+          "options": [
+            "The Crimean War",
+            "The Russo-Turkish War",
+            "The Franco-Prussian War",
+            "The Seven Years' War"
+          ],
+          "correctAnswer": "The Crimean War",
+          "Help": "The Crimean War (1853-1856) highlighted terrible sanitary conditions that Nightingale famously reformed.",
+          "topic": "19th Century European History",
+          "difficulty": 2
+        },
+        {
+          "question": "In ancient Sparta, what was the name given to the subjugated population of agricultural laborers who made up the vast majority of the population and were bound to the land?",
+          "options": [
+            "Helots",
+            "Metics",
+            "Ephors",
+            "Plebeians"
+          ],
+          "correctAnswer": "Helots",
+          "Help": "Helots performed state-owned agricultural labor, freeing Spartan citizens for full-time military training.",
+          "topic": "Ancient Greece",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 1978 diplomatic agreements mediated by U.S. President Jimmy Carter successfully led to a peace treaty between Egypt and Israel?",
+          "options": [
+            "Camp David Accords",
+            "Oslo Accords",
+            "Dayton Accords",
+            "Paris Peace Accords"
+          ],
+          "correctAnswer": "Camp David Accords",
+          "Help": "Anwar Sadat and Menachem Begin signed the historic framework at Camp David.",
+          "topic": "Modern Middle East History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which landmark piece of American legislation passed in 1965 suspended literacy tests and authorized federal examiners to oversee voter registration in jurisdictions with histories of discrimination?",
+          "options": [
+            "Voting Rights Act",
+            "Civil Rights Act",
+            "Fair Housing Act",
+            "Twenty-Fourth Amendment"
+          ],
+          "correctAnswer": "Voting Rights Act",
+          "Help": "The Voting Rights Act of 1965 dismantled major systemic barriers to African American enfranchisement.",
+          "topic": "Civil Rights Movement",
+          "difficulty": 2
+        },
+        {
+          "question": "What title was held by the supreme military commanders who effectively ruled feudal Japan as military dictators from 1192 until the Meiji Restoration in 1868?",
+          "options": [
+            "Shogun",
+            "Daimyo",
+            "Samurai",
+            "Emperor"
+          ],
+          "correctAnswer": "Shogun",
+          "Help": "The shogunate held actual political and military power while the Emperor remained a symbolic figurehead.",
+          "topic": "Feudal Japan",
+          "difficulty": 2
+        },
+        {
+          "question": "Which constitutional amendment ratified in 1913 authorized the federal government to impose a direct income tax without apportioning it among the states?",
+          "options": [
+            "Sixteenth Amendment",
+            "Seventeenth Amendment",
+            "Eighteenth Amendment",
+            "Nineteenth Amendment"
+          ],
+          "correctAnswer": "Sixteenth Amendment",
+          "Help": "The 16th Amendment overcame a Supreme Court ruling that had previously struck down federal income taxes.",
+          "topic": "Progressive Era",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 18th-century literary and philosophical movement emphasized reason, scientific inquiry, and individual liberty over tradition and absolute monarchy?",
+          "options": [
+            "The Enlightenment",
+            "The Romantic Era",
+            "The Scholastic Movement",
+            "The Counter-Reformation"
+          ],
+          "correctAnswer": "The Enlightenment",
+          "Help": "The Enlightenment championed critical thinking, skepticism toward authority, and political reform.",
+          "topic": "European Intellectual History",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary labor system was utilized by the Spanish colonial empire in the Americas to extract tribute and forced labor from indigenous populations?",
+          "options": [
+            "The Encomienda system",
+            "The Sharecropping system",
+            "The Manorial estate system",
+            "The Guild apprenticeship system"
+          ],
+          "correctAnswer": "The Encomienda system",
+          "Help": "The encomienda granted conquistadors control over native labor in exchange for purported protection and Christian instruction.",
+          "topic": "Colonial Latin America",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient civilization is renowned for constructing an extensive network of stone roads, rope bridges, and terraced farming across the Andes Mountains without the use of wheeled vehicles or iron tools?",
+          "options": [
+            "The Inca Empire",
+            "The Aztec Empire",
+            "The Mayan Civilization",
+            "The Olmec Civilization"
+          ],
+          "correctAnswer": "The Inca Empire",
+          "Help": "The Inca engineered sophisticated infrastructure to unify their mountainous terrain.",
+          "topic": "Pre-Columbian Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which radical faction during the French Revolution, led by figures like Maximilien Robespierre, instituted the Reign of Terror to purge perceived enemies of the republic?",
+          "options": [
+            "The Jacobins",
+            "The Girondins",
+            "The Feuillants",
+            "The Royalists"
+          ],
+          "correctAnswer": "The Jacobins",
+          "Help": "The Jacobin club dominated the National Convention during the most radical phase of the revolution.",
+          "topic": "The French Revolution",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century European imperial conflict pitted Britain, France, and the Ottoman Empire against Russia over control of strategic territories and the protection of Christian minorities?",
+          "options": [
+            "The Crimean War",
+            "The Opium War",
+            "The Seven Years' War",
+            "The Franco-Prussian War"
+          ],
+          "correctAnswer": "The Crimean War",
+          "Help": "Fought from 1853 to 1856, the Crimean War highlighted military vulnerabilities and modernized battlefield nursing.",
+          "topic": "19th Century Imperialism",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the primary objective of the New Deal's Agricultural Adjustment Act (AAA) passed in 1933?",
+          "options": [
+            "To raise crop prices by paying farmers subsidies to reduce production",
+            "To distribute free seeds and modern machinery to impoverished sharecroppers",
+            "To nationalize large corporate farms and redistribute land to tenant farmers",
+            "To establish federal price ceilings on essential food imports from overseas"
+          ],
+          "correctAnswer": "To raise crop prices by paying farmers subsidies to reduce production",
+          "Help": "The AAA aimed to combat the agricultural crisis by artificially limiting supply to increase market value.",
+          "topic": "The Great Depression and New Deal",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient river valley civilization developed advanced urban planning, grid-layout cities like Harappa and Mohenjo-daro, and sophisticated drainage systems?",
+          "options": [
+            "The Indus Valley Civilization",
+            "Ancient Mesopotamian Civilization",
+            "Ancient Egyptian Civilization",
+            "The Shang Dynasty of China"
+          ],
+          "correctAnswer": "The Indus Valley Civilization",
+          "Help": "Indus Valley cities featured remarkably uniform brick construction and advanced sanitation engineering.",
+          "topic": "Ancient River Valley Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which international financial institution was established alongside the International Monetary Fund at the 1944 Bretton Woods Conference to provide loans for post-war reconstruction and economic development?",
+          "options": [
+            "The World Bank",
+            "The Federal Reserve",
+            "The Bank for International Settlements",
+            "The Export-Import Bank"
+          ],
+          "correctAnswer": "The World Bank",
+          "Help": "Originally created to aid war-torn European nations, the World Bank later shifted its focus to global poverty reduction.",
+          "topic": "Post-WWII Global Institutions",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 18th-century British agricultural innovator invented the seed drill, which sowed seeds in neat rows and significantly increased crop yields?",
+          "options": [
+            "Jethro Tull",
+            "Charles Townshend",
+            "Robert Bakewell",
+            "Arthur Young"
+          ],
+          "correctAnswer": "Jethro Tull",
+          "Help": "Tull's mechanical seed drill replaced the wasteful practice of hand-scattering seeds across open fields.",
+          "topic": "The Agricultural Revolution",
+          "difficulty": 2
+        },
+        {
+          "question": "What term was used to describe the fierce political and social conflict in late 19th-century France surrounding the wrongful treason conviction of a Jewish artillery officer?",
+          "options": [
+            "The Dreyfus Affair",
+            "The Boulanger Crisis",
+            "The Panama Scandal",
+            "The Commune Trials"
+          ],
+          "correctAnswer": "The Dreyfus Affair",
+          "Help": "Alfred Dreyfus's trial exposed deep-seated antisemitism and political polarization in the Third Republic.",
+          "topic": "Late 19th Century France",
+          "difficulty": 2
+        },
+        {
+          "question": "Which Mesoamerican civilization is renowned for its advanced hieroglyphic writing system, complex mathematics including the use of zero, and monumental step-pyramids?",
+          "options": [
+            "The Maya Civilization",
+            "The Aztec Empire",
+            "The Olmec Civilization",
+            "The Zapotec Culture"
+          ],
+          "correctAnswer": "The Maya Civilization",
+          "Help": "The Maya developed sophisticated calendars and astronomical tracking across southern Mexico and Central America.",
+          "topic": "Mesoamerican Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 18th-century economic theory, championed by François Quesnay, argued that the wealth of nations was derived solely from the value of agriculture and land development?",
+          "options": [
+            "Physiocracy",
+            "Mercantilism",
+            "Bullionism",
+            "Cameralism"
+          ],
+          "correctAnswer": "Physiocracy",
+          "Help": "Physiocrats viewed agricultural production as the sole source of true economic surplus before Adam Smith's classical economics.",
+          "topic": "Economic History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which radical labor organization, founded in Chicago in 1905, sought to unite all workers into one giant union to overthrow capitalism through revolutionary industrial unionism?",
+          "options": [
+            "The Industrial Workers of the World",
+            "The American Federation of Labor",
+            "The Knights of Labor",
+            "The Congress of Industrial Organizations"
+          ],
+          "correctAnswer": "The Industrial Workers of the World",
+          "Help": "Commonly known as the Wobblies, the IWW organized unskilled workers across diverse industries.",
+          "topic": "Labor History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Greek city-state was renowned for its militaristic society, rigorous state-controlled education system known as the agoge, and dominance over the Peloponnesian League?",
+          "options": [
+            "Sparta",
+            "Athens",
+            "Corinth",
+            "Thebes"
+          ],
+          "correctAnswer": "Sparta",
+          "Help": "Spartan society was uniquely organized around martial prowess and absolute dedication to the military state.",
+          "topic": "Ancient Greece",
+          "difficulty": 2
+        },
+        {
+          "question": "Which post-World War II international treaty established the legal framework for prosecuting war crimes and crimes against humanity, heavily influencing the Nuremberg Trials?",
+          "options": [
+            "The London Charter",
+            "The Geneva Protocol",
+            "The Hague Conventions",
+            "The Kellogg Pact"
+          ],
+          "correctAnswer": "The London Charter",
+          "Help": "The London Charter of the International Military Tribunal set the statutes for judging major Axis war criminals.",
+          "topic": "Post-WWII International Law",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century domestic reform movement in the United States sought to ban the manufacture, sale, and consumption of alcoholic beverages, ultimately leading to the Eighteenth Amendment?",
+          "options": [
+            "The Temperance Movement",
+            "The Abolitionist Movement",
+            "The Progressive Movement",
+            "The Populist Movement"
+          ],
+          "correctAnswer": "The Temperance Movement",
+          "Help": "Driven largely by religious and social reform groups, the temperance campaign gained massive momentum into the early 20th century.",
+          "topic": "U.S. Social History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient civilization is credited with constructing the extensive Royal Road system to facilitate communication and trade across its vast empire from Susa to Sardis?",
+          "options": [
+            "The Persian Empire",
+            "The Roman Republic",
+            "The Neo-Assyrian Empire",
+            "The Kingdom of Macedon"
+          ],
+          "correctAnswer": "The Persian Empire",
+          "Help": "Darius the Great developed the Royal Road to speed up official communications and commerce.",
+          "topic": "Ancient Empires",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the primary purpose of the 19th-century British Corn Laws, which were fiercely debated before their eventual repeal in 1846?",
+          "options": [
+            "To tax imported grain to protect domestic agricultural prices",
+            "To establish international price controls on imported wheat",
+            "To subsidize grain exports to developing colonies",
+            "To regulate the quality and safety standards of bread production"
+          ],
+          "correctAnswer": "To tax imported grain to protect domestic agricultural prices",
+          "Help": "The Corn Laws imposed tariffs on foreign grain, benefiting landowners at the expense of urban consumers.",
+          "topic": "Economic History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which historic document, signed in 1689, permanently limited the power of the English monarchy and established parliamentary supremacy?",
+          "options": [
+            "The English Bill of Rights",
+            "The Petition of Right",
+            "The Instrument of Government",
+            "The Triennial Act"
+          ],
+          "correctAnswer": "The English Bill of Rights",
+          "Help": "The 1689 Bill of Rights outlined civil liberties and restricted royal interference in Parliament.",
+          "topic": "British Constitutional History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century conflict resulted in the opening of treaty ports in East Asia and the cession of Hong Kong to a European power?",
+          "options": [
+            "The First Opium War",
+            "The Sino-French War",
+            "The First Sino-Japanese War",
+            "The Boxer Rebellion"
+          ],
+          "correctAnswer": "The First Opium War",
+          "Help": "The First Opium War concluded with the Treaty of Nanking, opening trade ports and ceding Hong Kong.",
+          "topic": "Imperialism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which Renaissance humanist authored 'In Praise of Folly', using satire to criticize the corruption of the clergy and European society?",
+          "options": [
+            "Desiderius Erasmus",
+            "Thomas More",
+            "Francesco Petrarch",
+            "Niccolò Machiavelli"
+          ],
+          "correctAnswer": "Desiderius Erasmus",
+          "Help": "Erasmus was a prominent Dutch Christian humanist known for his sharp satirical writings.",
+          "topic": "The Renaissance",
+          "difficulty": 2
+        },
+        {
+          "question": "Which economic policy, dominant in Europe from the 16th to the 18th centuries, emphasized maximizing exports and accumulating bullion to strengthen the state?",
+          "options": [
+            "Mercantilism",
+            "Manorialism",
+            "Physiocracy",
+            "Laissez-faire"
+          ],
+          "correctAnswer": "Mercantilism",
+          "Help": "Mercantilist nations viewed international trade as a zero-sum game centered on accumulating precious metals.",
+          "topic": "Economic Systems",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Mesopotamian civilization is credited with inventing cuneiform script and establishing the world's first urban city-states like Uruk and Ur?",
+          "options": [
+            "The Sumerians",
+            "The Babylonians",
+            "The Assyrians",
+            "The Akkadians"
+          ],
+          "correctAnswer": "The Sumerians",
+          "Help": "The Sumerians pioneered writing, monumental architecture, and complex irrigation in southern Mesopotamia.",
+          "topic": "Ancient Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century intellectual movement in Russia emphasized a return to traditional peasant values, rejection of Western industrialization, and Slavic communal traditions?",
+          "options": [
+            "The Decembrist Movement",
+            "Slavophilism",
+            "Nihilism",
+            "Narodnik Populism"
+          ],
+          "correctAnswer": "Slavophilism",
+          "Help": "Slavophiles contrasted Russian spiritual and communal life with Western individualism and rationalism.",
+          "topic": "19th-Century Russian Intellectual History",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the primary purpose of the 1935 Works Progress Administration (WPA) during the Great Depression?",
+          "options": [
+            "To regulate banking institutions and insure personal savings accounts against bank failures",
+            "To provide public works jobs for millions of unemployed citizens in construction, arts, and research",
+            "To purchase surplus agricultural commodities directly from farmers to artificially inflate market prices",
+            "To establish a mandatory contributory federal pension system funded by payroll taxes on workers and employers"
+          ],
+          "correctAnswer": "To provide public works jobs for millions of unemployed citizens in construction, arts, and research",
+          "Help": "The WPA employed millions on infrastructure projects and supported creative artists, writers, and actors.",
+          "topic": "New Deal Programs",
+          "difficulty": 2
+        },
+        {
+          "question": "Which pre-Columbian civilization established a powerful commercial empire centered at Cahokia, known for constructing massive earthen platform mounds along the Mississippi River valley?",
+          "options": [
+            "The Mississippian Culture",
+            "The Hopewell Tradition",
+            "The Anasazi Ancestral Puebloans",
+            "The Adena Culture"
+          ],
+          "correctAnswer": "The Mississippian Culture",
+          "Help": "The Mississippian culture flourished from around 800 to 1600 CE, featuring complex chiefdoms and massive earthen mounds.",
+          "topic": "North American Indigenous Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 17th-century conflict devastated the Holy Roman Empire, ended with the Peace of Westphalia, and effectively shattered the political unity of Catholic Europe?",
+          "options": [
+            "The War of the Spanish Succession",
+            "The Thirty Years' War",
+            "The French Wars of Religion",
+            "The War of the Austrian Succession"
+          ],
+          "correctAnswer": "The Thirty Years' War",
+          "Help": "Although omitted from direct test coverage in past items, this general historical inquiry tests the Peace of Westphalia context.",
+          "topic": "Early Modern European Conflicts",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Greek philosopher founded the Lyceum school, emphasized empirical observation and categorization of the natural world, and tutored Alexander the Great?",
+          "options": [
+            "Socrates",
+            "Plato",
+            "Aristotle",
+            "Pythagoras"
+          ],
+          "correctAnswer": "Aristotle",
+          "Help": "Aristotle established the Peripatetic school at the Lyceum and made foundational contributions to logic and biology.",
+          "topic": "Ancient Greek Philosophy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century technological innovation revolutionized long-distance communication by enabling instantaneous transmission of text over electrical wires?",
+          "options": [
+            "The telegraph",
+            "The rotary printing press",
+            "The phonograph",
+            "The incandescent light bulb"
+          ],
+          "correctAnswer": "The telegraph",
+          "Help": "Developed by Samuel Morse and others, the electric telegraph transformed business, media, and warfare.",
+          "topic": "Industrial Revolution Technology",
+          "difficulty": 2
+        },
+        {
+          "question": "What was the primary geopolitical outcome of the 1905 Treaty of Portsmouth, mediated by U.S. President Theodore Roosevelt?",
+          "options": [
+            "It ended the Russo-Japanese War, recognizing Japan's dominance over Korea and southern Manchuria",
+            "It divided the Qing Dynasty into formal spheres of influence controlled by European powers and Japan",
+            "It established joint British and Russian control over the strategic waterways of the Ottoman Empire",
+            "It granted complete independence to the Philippines following the conclusion of the Spanish-American War"
+          ],
+          "correctAnswer": "It ended the Russo-Japanese War, recognizing Japan's dominance over Korea and southern Manchuria",
+          "Help": "Roosevelt won the Nobel Peace Prize for his mediation efforts ending the conflict between Russia and Japan.",
+          "topic": "Early 20th-Century Imperial Diplomacy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century utopian socialist famously established the cooperative textile community at New Lanark, Scotland, focusing on worker welfare and education?",
+          "options": [
+            "Karl Marx",
+            "Robert Owen",
+            "Charles Fourier",
+            "Claude Henri de Rouvroy, comte de Saint-Simon"
+          ],
+          "correctAnswer": "Robert Owen",
+          "Help": "Owen believed that a cooperative environment would improve worker productivity and moral character.",
+          "topic": "Utopian Socialism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which pivotal 1972 agreement between the United States and the Soviet Union placed formal limits on the deployment of anti-ballistic missile (ABM) systems?",
+          "options": [
+            "The Strategic Arms Limitation Talks (SALT I)",
+            "The Intermediate-Range Nuclear Forces Treaty",
+            "The Strategic Arms Reduction Treaty (START I)",
+            "The Non-Proliferation Treaty"
+          ],
+          "correctAnswer": "The Strategic Arms Limitation Talks (SALT I)",
+          "Help": "SALT I was a cornerstone of Cold War détente, aiming to curb the nuclear arms race.",
+          "topic": "Cold War Arms Control",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient civilization developed the intricate quipu system of knotted colored cords for record-keeping and administrative accounting without utilizing a written alphabet?",
+          "options": [
+            "The Inca Empire",
+            "The Aztec Empire",
+            "The Maya Civilization",
+            "The Zapotec Culture"
+          ],
+          "correctAnswer": "The Inca Empire",
+          "Help": "The quipu was a sophisticated mnemonic device used across the Andes.",
+          "topic": "Ancient Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which eighteenth-century financial bubble in Britain involved the monopolistic trading company promising massive returns on South American trade before its eventual catastrophic collapse?",
+          "options": [
+            "The Mississippi Scheme",
+            "The South Sea Bubble",
+            "The Dutch Tulip Mania",
+            "The Railway Mania"
+          ],
+          "correctAnswer": "The South Sea Bubble",
+          "Help": "The South Sea Company's stock inflated wildly before crashing in 1720.",
+          "topic": "Economic History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which landmark 1973 Supreme Court decision established the constitutional right to privacy under the Due Process Clause of the Fourteenth Amendment regarding abortion access?",
+          "options": [
+            "Roe v. Wade",
+            "Griswold v. Connecticut",
+            "Obergefell v. Hodges",
+            "Loving v. Virginia"
+          ],
+          "correctAnswer": "Roe v. Wade",
+          "Help": "The ruling protected a pregnant woman's liberty to choose to have an abortion.",
+          "topic": "Constitutional Law",
+          "difficulty": 2
+        },
+        {
+          "question": "Which nineteenth-century conflict, fought between 1899 and 1902 in South Africa, saw the British Empire clash against Dutch-descended settlers while utilizing controversial concentration camp tactics?",
+          "options": [
+            "The Boer War",
+            "The Zulu War",
+            "The Opium War",
+            "The Crimean War"
+          ],
+          "correctAnswer": "The Boer War",
+          "Help": "Also known as the South African War, it pitted Britain against the Transvaal and Orange Free State.",
+          "topic": "Imperialism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which early twentieth-century Mexican revolutionary leader mobilized agrarian forces in the south under the banner of 'Land and Liberty' during the Mexican Revolution?",
+          "options": [
+            "Emiliano Zapata",
+            "Pancho Villa",
+            "Venustiano Carranza",
+            "Porfirio Díaz"
+          ],
+          "correctAnswer": "Emiliano Zapata",
+          "Help": "Zapata championed land reform for peasant farmers in Morelos.",
+          "topic": "Mexican History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Greek historian, known as the 'Father of History', documented the conflicts between the Greek city-states and the Persian Empire in his comprehensive work 'The Histories'?",
+          "options": [
+            "Herodotus",
+            "Thucydides",
+            "Xenophon",
+            "Plutarch"
+          ],
+          "correctAnswer": "Herodotus",
+          "Help": "Cicero famously bestowed upon him the title of the father of history.",
+          "topic": "Ancient Greece",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century intellectual framework, popularized by Herbert Spencer, applied biological concepts of natural selection to human societies, arguing that social inequality was the natural result of competition?",
+          "options": [
+            "Historical materialism",
+            "Social Darwinism",
+            "Utopian socialism",
+            "Classical mercantilism"
+          ],
+          "correctAnswer": "Social Darwinism",
+          "Help": "Social Darwinism applied 'survival of the fittest' to justify imperialism, laissez-faire economics, and racial hierarchies.",
+          "topic": "19th Century Ideologies",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century domestic reform movement in the United States successfully campaigned for the establishment of state-supported, tax-funded public schools open to all children?",
+          "options": [
+            "The Common School Movement",
+            "The Progressive Education Project",
+            "The Normal School Initiative",
+            "The Public Academy Crusade"
+          ],
+          "correctAnswer": "The Common School Movement",
+          "Help": "Led by figures like Horace Mann, the Common School Movement sought to create a unified system of public elementary education.",
+          "topic": "American Educational Reform",
+          "difficulty": 2
+        },
+        {
+          "question": "What primary strategic advantage did the construction of the Erie Canal provide upon its completion in 1825?",
+          "options": [
+            "It connected the Atlantic Ocean directly to the Gulf of Mexico for steamships",
+            "It created an all-water transportation route from New York City to the Great Lakes",
+            "It allowed military gunboats to patrol the entire northern border with Canada",
+            "It shortened the overland travel time for settlers journeying to the Oregon Territory"
+          ],
+          "correctAnswer": "It created an all-water transportation route from New York City to the Great Lakes",
+          "Help": "The Erie Canal drastically lowered shipping costs and linked Midwestern agriculture to eastern markets via the Hudson River.",
+          "topic": "Transportation Revolution",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 14th-century Italian scholar and humanist is widely credited with reviving interest in classical antiquity through his recovery and translation of lost Roman texts, earning the title 'Father of Humanism'?",
+          "options": [
+            "Giovanni Boccaccio",
+            "Niccolò Machiavelli",
+            "Petrarch",
+            "Coluccio Salutati"
+          ],
+          "correctAnswer": "Petrarch",
+          "Help": "Francesco Petrarca (Petrarch) hunted down forgotten manuscripts in monastic libraries and championed the study of classical humanities.",
+          "topic": "Italian Renaissance",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Mesopotamian ruler is famous for consolidating control over Akkad and Sumer to establish the world's first multi-ethnic territorial empire?",
+          "options": [
+            "Hammurabi",
+            "Sargon of Akkad",
+            "Nebuchadnezzar II",
+            "Ashurbanipal"
+          ],
+          "correctAnswer": "Sargon of Akkad",
+          "Help": "Sargon created the Akkadian Empire around 2300 BCE, unifying various independent city-states under a single centralized authority.",
+          "topic": "Ancient Mesopotamia",
+          "difficulty": 2
+        },
+        {
+          "question": "Which radical political faction during the English Civil War advocated for popular sovereignty, extended suffrage, religious tolerance, and legal equality before the law?",
+          "options": [
+            "The Royalists",
+            "The Levellers",
+            "The Diggers",
+            "The Roundheads"
+          ],
+          "correctAnswer": "The Levellers",
+          "Help": "The Levellers were a political movement during the mid-17th century that championed democratic rights and constitutional reform.",
+          "topic": "English Civil War",
+          "difficulty": 2
+        },
+        {
+          "question": "Which landmark 19th-century British legislative act eliminated rotten boroughs, redistributed parliamentary seats to growing industrial cities, and expanded the voting franchise to middle-class property owners?",
+          "options": [
+            "The Great Reform Act of 1832",
+            "The People's Charter of 1838",
+            "The Factory Act of 1833",
+            "The Corn Law Repeal Act of 1846"
+          ],
+          "correctAnswer": "The Great Reform Act of 1832",
+          "Help": "The 1832 Reform Act updated the electoral system to reflect demographic shifts caused by the Industrial Revolution.",
+          "topic": "British Parliamentary Reform",
+          "difficulty": 2
+        },
+        {
+          "question": "Which twelfth-century English legal reform expanded the use of royal courts through traveling judges and established the foundational framework for common law?",
+          "options": [
+            "The Assize of Clarendon",
+            "The Provisions of Oxford",
+            "The Statute of Winchester",
+            "The Constitutions of Clarendon"
+          ],
+          "correctAnswer": "The Assize of Clarendon",
+          "Help": "Henry II instituted the Assize of Clarendon in 1166 to strengthen royal jurisdiction and streamline judicial procedures.",
+          "topic": "Medieval Legal History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which international conference held in 1955 brought together twenty-nine newly independent Asian and African nations to promote economic cooperation and denounce colonialism?",
+          "options": [
+            "The Bandung Conference",
+            "The Geneva Summit",
+            "The Belgrade Conference",
+            "The Pan-African Congress"
+          ],
+          "correctAnswer": "The Bandung Conference",
+          "Help": "The Bandung Conference in Indonesia marked a major milestone for the Non-Aligned Movement and post-colonial self-determination.",
+          "topic": "Post-WWII Decolonization",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 1906 legislative act empowered the Interstate Commerce Commission to set maximum railroad shipping rates and put an end to discriminatory rebate practices?",
+          "options": [
+            "The Elkins Act",
+            "The Hepburn Act",
+            "The Mann-Elkins Act",
+            "The Clayton Antitrust Act"
+          ],
+          "correctAnswer": "The Hepburn Act",
+          "Help": "The Hepburn Act significantly strengthened the regulatory teeth of the ICC during the Progressive Era.",
+          "topic": "Progressive Era Legislation",
+          "difficulty": 2
+        },
+        {
+          "question": "Which fourteenth-century epidemic was famously chronicled by Giovanni Boccaccio in the frame narrative of his masterwork, 'The Decameron'?",
+          "options": [
+            "The Antonine Plague",
+            "The Black Death",
+            "The Great Plague of London",
+            "The Plague of Justinian"
+          ],
+          "correctAnswer": "The Black Death",
+          "Help": "Boccaccio used the outbreak of the Black Death in Florence as the backdrop for ten young people escaping the city to tell stories.",
+          "topic": "Medieval Literature and History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which nineteenth-century utopian socialist community, located in Indiana, was established by Robert Owen as an experimental cooperative society?",
+          "options": [
+            "New Harmony",
+            "Brook Farm",
+            "Oneida Community",
+            "New Lebanon"
+          ],
+          "correctAnswer": "New Harmony",
+          "Help": "Robert Owen purchased New Harmony in 1825 to test his theories on cooperative labor and communal education, though it ultimately dissolved.",
+          "topic": "Utopian Movements",
+          "difficulty": 2
+        },
+        {
+          "question": "Which seventeenth-century English scientist formulated the law of elasticity, known today by his name, which describes how objects stretch and deform under applied force?",
+          "options": [
+            "Isaac Newton",
+            "Robert Hooke",
+            "Robert Boyle",
+            "Edmond Halley"
+          ],
+          "correctAnswer": "Robert Hooke",
+          "Help": "Hooke's Law states that the strain in a solid is proportional to the applied stress within the elastic limit.",
+          "topic": "Scientific Revolution",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 1948 United Nations document, drafted by a committee chaired by Eleanor Roosevelt, established fundamental human rights to be universally protected?",
+          "options": [
+            "The Atlantic Charter",
+            "The Geneva Conventions",
+            "The Universal Declaration of Human Rights",
+            "The International Covenant on Civil and Political Rights"
+          ],
+          "correctAnswer": "The Universal Declaration of Human Rights",
+          "Help": "Adopted by the UN General Assembly in December 1948, the UDHR set out fundamental human rights for the first time on a global scale.",
+          "topic": "International Human Rights",
+          "difficulty": 2
+        },
+        {
+          "question": "Which Byzantine emperor is most renowned for commissioning the codification of Roman law into the 'Corpus Juris Civilis'?",
+          "options": [
+            "Constantine the Great",
+            "Justinian I",
+            "Basil II",
+            "Heraclius"
+          ],
+          "correctAnswer": "Justinian I",
+          "Help": "Under Justinian I, legal scholars systematized centuries of Roman jurisprudence into a comprehensive legal code that influenced Western law.",
+          "topic": "Byzantine History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient civilization developed a complex writing system known as oracle bone script, primarily used for divination during the Shang dynasty?",
+          "options": [
+            "Ancient China",
+            "Ancient Sumer",
+            "The Indus Valley Civilization",
+            "The Minoan Civilization"
+          ],
+          "correctAnswer": "Ancient China",
+          "Help": "Oracle bones were used in ancient China for pyromancy and record early forms of Chinese writing.",
+          "topic": "Ancient Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which legislative measure, passed during the Gilded Age in 1887, marked the first major federal effort to regulate private business by targeting monopolistic practices in the railroad industry?",
+          "options": [
+            "The Interstate Commerce Act",
+            "The Sherman Antitrust Act",
+            "The Clayton Antitrust Act",
+            "The Pendleton Civil Service Reform Act"
+          ],
+          "correctAnswer": "The Interstate Commerce Act",
+          "Help": "The Interstate Commerce Act created the ICC to oversee railroads and prohibit discriminatory shipping rates.",
+          "topic": "Gilded Age Economics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which historic peace treaty, signed in 1919 at the end of World War I, officially dissolved the Ottoman Empire and partitioned its Middle Eastern territories into League of Nations mandates?",
+          "options": [
+            "The Treaty of Sèvres",
+            "The Treaty of Lausanne",
+            "The Treaty of Saint-Germain-en-Laye",
+            "The Treaty of Trianon"
+          ],
+          "correctAnswer": "The Treaty of Sèvres",
+          "Help": "The Treaty of Sèvres imposed severe territorial losses on the Ottoman Empire, though it was later replaced by the Treaty of Lausanne.",
+          "topic": "World War I Aftermath",
+          "difficulty": 2
+        },
+        {
+          "question": "Which landmark 19th-century Supreme Court case established the doctrine of intergovernmental tax immunity, ruling that a state could not constitutionally tax an instrument of the federal government such as the Bank of the United States?",
+          "options": [
+            "McCulloch v. Maryland",
+            "Gibbons v. Ogden",
+            "Dartmouth College v. Woodward",
+            "Worcester v. Georgia"
+          ],
+          "correctAnswer": "McCulloch v. Maryland",
+          "Help": "Chief Justice Marshall affirmed federal supremacy and the implied powers of Congress in McCulloch v. Maryland (1819).",
+          "topic": "Early U.S. Supreme Court",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 18th-century economic school of thought, led by figures like François Quesnay, argued that the wealth of nations was derived solely from the value of land agriculture and natural resource extraction?",
+          "options": [
+            "Physiocracy",
+            "Mercantilism",
+            "Classical Economics",
+            "Kameralism"
+          ],
+          "correctAnswer": "Physiocracy",
+          "Help": "Physiocrats coined the term 'laissez-faire' and believed agriculture was the only true engine of economic surplus.",
+          "topic": "Economic History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which medieval Islamic polymath wrote 'The Book of Healing' and 'The Canon of Medicine', profoundly influencing both Islamic and European medical traditions for centuries?",
+          "options": [
+            "Avicenna",
+            "Averroes",
+            "Al-Khwarizmi",
+            "Ibn Khaldun"
+          ],
+          "correctAnswer": "Avicenna",
+          "Help": "Avicenna (Ibn Sina) was a premier physician and philosopher of the Islamic Golden Age.",
+          "topic": "Islamic Golden Age",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century labor uprising in Chicago began as a peaceful rally demanding an eight-hour workday and tragically ended after a bomb was detonated, leading to the execution of several anarchist labor leaders?",
+          "options": [
+            "The Haymarket Affair",
+            "The Pullman Strike",
+            "The Homestead Strike",
+            "The Lattimer Massacre"
+          ],
+          "correctAnswer": "The Haymarket Affair",
+          "Help": "The Haymarket Affair of 1886 severely damaged the Knights of Labor and sparked a nationwide crackdown on labor radicalism.",
+          "topic": "Industrialization Era Labor History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Mesoamerican civilization developed a sophisticated writing system using hieroglyphs, a complex calendar system, and advanced astronomical mathematics?",
+          "options": [
+            "The Maya civilization",
+            "The Inca Empire",
+            "The Mississippian culture",
+            "The ancient Zapotec civilization"
+          ],
+          "correctAnswer": "The Maya civilization",
+          "Help": "The Maya are renowned for their advanced hieroglyphic writing, calendar systems, and pyramid architecture.",
+          "topic": "Pre-Columbian Civilizations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 19th-century American reformer dedicated her life to advocating for the humane treatment and proper institutional care of the mentally ill, leading to the establishment of numerous state psychiatric hospitals?",
+          "options": [
+            "Dorothea Dix",
+            "Elizabeth Cady Stanton",
+            "Lucretia Mott",
+            "Clara Barton"
+          ],
+          "correctAnswer": "Dorothea Dix",
+          "Help": "Dorothea Dix investigated deplorable conditions in asylums and successfully lobbied legislatures for reform.",
+          "topic": "19th-Century Reform Movements",
+          "difficulty": 2
+        },
+        {
+          "question": "Which pivotal 16th-century religious agreement established the principle of 'cuius regio, eius religio' ('whose realm, his religion'), allowing German princes to choose either Lutheranism or Catholicism for their lands?",
+          "options": [
+            "The Peace of Augsburg",
+            "The Edict of Nantes",
+            "The Peace of Westphalia",
+            "The Council of Trent"
+          ],
+          "correctAnswer": "The Peace of Augsburg",
+          "Help": "Signed in 1555, the Peace of Augsburg temporarily eased religious tensions within the Holy Roman Empire.",
+          "topic": "The Reformation",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Chinese philosopher founded Daoism and is traditionally credited with authoring the foundational text 'Tao Te Ching'?",
+          "options": [
+            "Laozi",
+            "Confucius",
+            "Mencius",
+            "Zhuangzi"
+          ],
+          "correctAnswer": "Laozi",
+          "Help": "Laozi emphasized living in harmony with the Dao, the fundamental order of the universe.",
+          "topic": "Ancient Philosophy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major 19th-century infrastructure project connected the Hudson River at Albany to Lake Erie at Buffalo, fundamentally transforming American commerce and westward migration?",
+          "options": [
+            "The Erie Canal",
+            "The Cumberland Road",
+            "The transcontinental railroad",
+            "The Chesapeake and Ohio Canal"
+          ],
+          "correctAnswer": "The Erie Canal",
+          "Help": "Completed in 1825, the Erie Canal drastically reduced shipping costs and connected western farmers to eastern markets.",
+          "topic": "American Expansion",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Greek city-state was renowned for its militaristic society, where male citizens underwent rigorous state-sponsored combat training known as the agoge from a very young age?",
+          "options": [
+            "Sparta",
+            "Athens",
+            "Corinth",
+            "Thebes"
+          ],
+          "correctAnswer": "Sparta",
+          "Help": "Spartan society was entirely organized around military preparedness and physical austerity.",
+          "topic": "Ancient Greece",
+          "difficulty": 2
+        },
+        {
+          "question": "Which major twentieth-century diplomatic agreement, signed in 1978 and brokered by U.S. President Jimmy Carter, led to a historic peace treaty between Israel and Egypt?",
+          "options": [
+            "The Camp David Accords",
+            "The Oslo Accords",
+            "The Dayton Accords",
+            "The Paris Peace Accords"
+          ],
+          "correctAnswer": "The Camp David Accords",
+          "Help": "The Accords resulted in Egypt formally recognizing Israel in exchange for the return of the Sinai Peninsula.",
+          "topic": "Modern Diplomacy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which seventeenth-century English political philosopher argued in his work 'Leviathan' that humans in a state of nature are driven by self-interest, making life 'solitary, poor, nasty, brutish, and short'?",
+          "options": [
+            "Thomas Hobbes",
+            "John Locke",
+            "Baron de Montesquieu",
+            "Jean-Jacques Rousseau"
+          ],
+          "correctAnswer": "Thomas Hobbes",
+          "Help": "Hobbes used the concept of a social contract to argue for a strong sovereign authority to maintain civil peace.",
+          "topic": "Political Philosophy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which landmark 1965 legislative act prohibited discriminatory voting practices, such as literacy tests, and authorized federal oversight of voter registration in southern states?",
+          "options": [
+            "The Voting Rights Act",
+            "The Civil Rights Act",
+            "The Fifteenth Amendment",
+            "The Twenty-Fourth Amendment"
+          ],
+          "correctAnswer": "The Voting Rights Act",
+          "Help": "Passed in the wake of Selma voting rights marches, this act dismantled systemic barriers disenfranchising African Americans.",
+          "topic": "Civil Rights",
+          "difficulty": 2
+        },
+        {
+          "question": "Which nineteenth-century conflict, fought from 1853 to 1856, pitted the Russian Empire against an alliance of France, the United Kingdom, the Ottoman Empire, and Sardinia, primarily over influence in the Middle East and the decline of the Ottomans?",
+          "options": [
+            "The Crimean War",
+            "The Russo-Turkish War",
+            "The Great Northern War",
+            "The Napoleonic Wars"
+          ],
+          "correctAnswer": "The Crimean War",
+          "Help": "The war exposed severe logistical and military weaknesses in the Russian Empire and highlighted nursing reforms by Florence Nightingale.",
+          "topic": "European History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which sixteenth-century Spanish conquistador led the military expedition that resulted in the fall of the Aztec Empire and the capture of its emperor, Moctezuma II?",
+          "options": [
+            "Hernán Cortés",
+            "Francisco Pizarro",
+            "Vasco Núñez de Balboa",
+            "Hernando de Soto"
+          ],
+          "correctAnswer": "Hernán Cortés",
+          "Help": "Cortés utilized indigenous alliances, superior weaponry, and European diseases to conquer Tenochtitlan.",
+          "topic": "Age of Exploration",
+          "difficulty": 2
+        },
+        {
+          "question": "Which pivotal 1942 naval engagement in the Pacific Theater marked a decisive turning point, where the U.S. Navy successfully sank four Japanese aircraft carriers and halted Japanese expansion?",
+          "options": [
+            "The Battle of Midway",
+            "The Battle of the Coral Sea",
+            "The Battle of Guadalcanal",
+            "The Battle of Leyte Gulf"
+          ],
+          "correctAnswer": "The Battle of Midway",
+          "Help": "Codebreakers allowed U.S. forces to ambush the Japanese fleet, severely crippling their carrier aviation strength.",
+          "topic": "World War II",
+          "difficulty": 2
+        },
+        {
+          "question": "Which eighteenth-century Scottish economist published 'The Wealth of Nations' in 1776, arguing against mercantilism and advocating for the principles of free markets and the 'invisible hand'?",
+          "options": [
+            "Adam Smith",
+            "David Ricardo",
+            "Thomas Malthus",
+            "John Stuart Mill"
+          ],
+          "correctAnswer": "Adam Smith",
+          "Help": "Smith's work laid the foundational theories of modern classical economics and market capitalism.",
+          "topic": "Economics",
+          "difficulty": 2
+        },
+        {
+          "question": "Which nineteenth-century U.S. Supreme Court decision infamously ruled that enslaved people were not citizens, that Congress lacked the power to ban slavery in federal territories, and that the Missouri Compromise was unconstitutional?",
+          "options": [
+            "Dred Scott v. Sandford",
+            "Worcester v. Georgia",
+            "Prigg v. Pennsylvania",
+            "Dartmouth College v. Woodward"
+          ],
+          "correctAnswer": "Dred Scott v. Sandford",
+          "Help": "Chief Justice Roger Taney's ruling intensified sectional tensions leading directly to the American Civil War.",
+          "topic": "Supreme Court History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 1968 offensive launched by North Vietnamese and Viet Cong forces shattered American public confidence by demonstrating that communist troops could coordinate massive attacks throughout South Vietnam?",
+          "options": [
+            "The Tet Offensive",
+            "The Easter Offensive",
+            "The Pleiku Campaign",
+            "The Cedar Falls Operation"
+          ],
+          "correctAnswer": "The Tet Offensive",
+          "Help": "Though a tactical military defeat for communist forces, it became a strategic psychological turning point against the U.S. war effort.",
+          "topic": "Cold War Conflicts",
+          "difficulty": 2
+        },
+        {
+          "question": "Which 18th-century intellectual movement emphasized reason, individualism, and skepticism of traditional authority, profoundly shaping modern democratic ideals?",
+          "options": [
+            "The Enlightenment",
+            "The Romantic Era",
+            "The Scientific Revolution",
+            "The Counter-Reformation"
+          ],
+          "correctAnswer": "The Enlightenment",
+          "Help": "Also known as the Age of Reason, this movement championed empirical thought and natural rights.",
+          "topic": "Intellectual History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which nineteenth-century labor reform organization, founded in the United States in 1869, welcomed both skilled and unskilled workers and advocated for an eight-hour workday?",
+          "options": [
+            "The Knights of Labor",
+            "The American Federation of Labor",
+            "The Industrial Workers of the World",
+            "The Congress of Industrial Organizations"
+          ],
+          "correctAnswer": "The Knights of Labor",
+          "Help": "Led by Uriah Stephens and Terence Powderly, the Knights reached peak membership in the mid-1880s.",
+          "topic": "Labor History",
+          "difficulty": 2
+        },
+        {
+          "question": "Which twentieth-century international agreement, signed in 1997, committed industrialized nations to reduce greenhouse gas emissions to combat global climate change?",
+          "options": [
+            "The Kyoto Protocol",
+            "The Paris Agreement",
+            "The Montreal Protocol",
+            "The Rio Declaration"
+          ],
+          "correctAnswer": "The Kyoto Protocol",
+          "Help": "Adopted in Japan, the protocol set binding emissions reduction targets for developed countries.",
+          "topic": "Modern International Relations",
+          "difficulty": 2
+        },
+        {
+          "question": "Which ancient Greek historian, known as the 'Father of History,' wrote a detailed account of the Greco-Persian Wars that incorporated both historical inquiry and ethnographic observations?",
+          "options": [
+            "Thucydides",
+            "Herodotus",
+            "Xenophon",
+            "Polybius"
+          ],
+          "correctAnswer": "Herodotus",
+          "Help": "Herodotus traveled widely to gather testimonies for his masterpiece 'The Histories', setting a new standard for narrative historical documentation.",
+          "topic": "Ancient Greece",
+          "difficulty": 2
+        },
+        {
+          "question": "Which seventeenth-century English astronomer calculated the orbit of the comet that now bears his name, successfully predicting its return by applying Newtonian physics?",
+          "options": [
+            "Robert Hooke",
+            "Edmond Halley",
+            "John Flamsteed",
+            "Christiaan Huygens"
+          ],
+          "correctAnswer": "Edmond Halley",
+          "Help": "Halley used Newton's newly formulated laws of motion and universal gravitation to determine that sightings in 1531, 1607, and 1682 were the exact same periodic object.",
+          "topic": "Scientific Revolution",
+          "difficulty": 2
+        },
+        {
+          "question": "Which eighteenth-century political pamphlet, authored by a radical intellectual, argued for total separation from Great Britain and heavily influenced public sentiment in the early months of the American Revolution?",
+          "options": [
+            "Letters from a Farmer in Pennsylvania",
+            "Common Sense",
+            "The Federalist Papers",
+            "A Summary View of the Rights of British America"
+          ],
+          "correctAnswer": "Common Sense",
+          "Help": "Published anonymously by Thomas Paine in January 1776, 'Common Sense' used plain language to attack hereditary monarchy and advocate for American independence.",
+          "topic": "American Revolution",
+          "difficulty": 2
+        }
+      ]
+    }
+  ],
+  "displayName": "Acalympics: Social Studies"
+}

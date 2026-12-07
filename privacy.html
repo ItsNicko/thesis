@@ -2,17 +2,19 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy Policy | thesis</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <script src="theme.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@1,800&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body class="legal-page">
     <nav class="landing-nav">
       <div class="nav-container">
         <div class="nav-logo">
@@ -22,73 +24,122 @@
         </div>
       </div>
     </nav>
-    <main
-      class="main-content"
-      style="
-        margin-top: 100px;
-        max-width: 800px;
-        margin-left: auto;
-        margin-right: auto;
-        align-items: center;
-        text-align: center;
-      "
-    >
+    <main class="legal-content">
+      <p class="landing-eyebrow">Your information</p>
       <h1>Privacy Policy</h1>
-      <p style="color: var(--text-secondary); margin-bottom: 40px">
-        Last updated: June 2026
+      <p class="legal-updated">Last updated: October 23, 2026</p>
+      <p class="legal-intro">
+        This notice describes how the current thesis study app handles
+        information. Features and data practices may change as the product
+        develops; this page should be updated before any material change.
       </p>
-       <div
-         style="text-align: left; color: var(--text-secondary); line-height: 1.8"
-       >
-         <h3>1. Data Collection</h3>
-         <p>
-           We collect minimal data required to provide our services: usernames,
-           email addresses (if provided), and your test performance metrics.
-         </p>
-         <h3>2. Data Usage & Sharing</h3>
-         <p>
-           Your data is used exclusively to track your progress, manage your
-           account, and generate the performance analytics seen in your
-           dashboard. We do not sell your personal data to third parties. Data
-           is shared only with essential service providers (e.g., cloud hosting)
-           necessary for the platform to function.
-         </p>
-         <h3>3. Cookies & Tracking</h3>
-         <p>
-           We use essential cookies to maintain your session and authentication
-           state. We do not use third-party advertising cookies.
-         </p>
-         <h3>4. Data Storage & Retention</h3>
-         <p>
-           We use secure cloud storage to ensure your study progress is saved
-           across sessions. We retain your data as long as your account is active
-           or as needed to provide you with services.
-         </p>
-         <h3>5. Children's Privacy (COPPA)</h3>
-         <p>
-           Our services are not intended for users under the age of 13. We do not
-           knowingly collect personal information from children under 13. If we
-           become aware that a child under 13 has provided us with personal
-           information, we will delete such information immediately.
-         </p>
-         <h3>6. Your Rights</h3>
-         <p>
-           You have the right to:
-         </p>
-         <ul>
-           <li><strong>Access & Export:</strong> Request a copy of the data we hold
-           about you.</li>
-           <li><strong>Deletion:</strong> Request the permanent deletion of your
-           account and all associated data.</li>
-           <li><strong>Correction:</strong> Update inaccurate personal information.</li>
-         </ul>
-         <p>
-           To exercise these rights, please contact our support team.
-         </p>
-       </div>
-      <div style="margin-top: 40px">
-        <a href="index.html" class="btn-primary">Return Home</a>
+      <div class="legal-copy">
+        <h2>Information the app handles</h2>
+        <ul>
+          <li>
+            <strong>Account details:</strong> Firebase Authentication processes
+            account identifiers and the sign-in information you provide.
+          </li>
+          <li>
+            <strong>Study activity:</strong> If you use signed-in features, the
+            app may store profile data, practice scores, topic performance,
+            study-set progress, saved items, AI chat sessions, and generated
+            questions in Firebase Firestore. If you use leaderboard features,
+            your displayed username and score may be visible to other users.
+            The Casino leaderboard also shows your fictional per-course credit
+            balance and how many times that wallet has been restored after
+            reaching zero.
+          </li>
+          <li>
+            <strong>Profile images:</strong> If you upload an avatar, the image
+            is stored using Firebase Storage.
+          </li>
+          <li>
+            <strong>Feedback:</strong> Issue reports can include your message,
+            optional email, page, browser user-agent, and a timestamp.
+          </li>
+
+        </ul>
+
+        <h2>Optional learning research</h2>
+        <p>
+          Adults who explicitly confirm that they are 18 or older may opt in
+          from the account page. If you opt in, future practice and game events
+          may include the event type, selected test or game, difficulty,
+          whether an answer was correct, score, question count, and session
+          duration, plus a random run identifier to group events from the same
+          session. Research events do not include answer text, AI prompts,
+          email, or display name. Events are stored with your Firebase account
+          identifier, so this information is pseudonymous, not anonymous.
+          Participation is optional and does not affect app access.
+        </p>
+        <p>
+          You can opt out at any time from the account page. Opting out stops
+          future research event collection and requests deletion of previously
+          collected research events from the app database. This control does
+          not remove your regular practice history, game records, backups, or
+          copies already exported for analysis. Any academic study or
+          publication must separately obtain applicable ethics review and
+          approvals before collecting or using participant data.
+        </p>
+
+        <h2>AI study features</h2>
+        <p>
+          When you use AI features, the prompt and relevant study context are
+          sent to thesis’s AI service, which currently uses a hosted proxy. Do
+          not include sensitive personal information in AI prompts. The AI
+          service and its model providers may process request data to return an
+          answer; their handling and retention are subject to their own
+          practices. AI responses may be inaccurate.
+        </p>
+
+        <h2>Why information is used</h2>
+        <p>
+          Information is used to operate sign-in, save study progress, show
+          results, provide AI-assisted study features, maintain the service, and
+          respond to reports. We do not sell personal information.
+        </p>
+
+        <h2>Storage and deletion</h2>
+        <p>
+          Firebase services store account and study data. The current
+          in-product account deletion flow removes your Firebase Authentication
+          account and marks your profile as deleted. It does not automatically
+          remove study records, social records, or uploaded files. Do not treat
+          that action as confirmation that all associated data has been erased.
+        </p>
+
+        <h2>Browser storage</h2>
+        <p>
+          The app may use browser storage for preferences such as the selected
+          theme and rely on Firebase’s authentication mechanisms to maintain a
+          signed-in session. You can clear site data in your browser, though
+          doing so may sign you out or reset preferences.
+        </p>
+
+        <h2>Service providers and choices</h2>
+        <p>
+          Firebase/Google and the AI service providers process information to
+          support app functionality. Their own privacy policies also apply to
+          their services. You can choose not to sign in or use AI features, and
+          you can avoid submitting optional feedback.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          thesis is not intended for children under 13, and we do not knowingly
+          collect personal information from children under 13.
+        </p>
+
+        <h2>Privacy requests</h2>
+        <p>
+          The current app does not publish a dedicated privacy-request contact
+          address or provide a complete self-service data export and deletion
+          process. The service operator should provide a direct contact method
+          for privacy requests.
+        </p>
       </div>
+      <a href="index.html" class="btn-primary legal-home-link">Return home</a>
     </main>
   </body>
 </html>

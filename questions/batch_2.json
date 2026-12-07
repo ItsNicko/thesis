@@ -1,0 +1,365 @@
+﻿{
+  "questions": [
+    {
+      "question": "A colonial community is gripped by accusations of witchcraft that a playwright later used to mirror the anti-Communist hysteria of the 1950s. In which setting does this drama unfold?",
+      "options": ["Salem, Massachusetts in the 1690s", "Plymouth colony in the 1620s", "Puritan England in the 1600s", "Boston in the 1950s"],
+      "correctAnswer": "Salem, Massachusetts in the 1690s",
+      "Help": "Arthur Miller's play uses the Salem witch trials as an allegory for McCarthyism.",
+      "difficulty": 2
+    },
+    {
+      "question": "A poet groups lines into clusters separated by blank space, each cluster often sharing a rhyme pattern. What is the chief effect of this grouping?",
+      "options": ["It divides the poem into structured units that organize ideas", "It signals where the poem's climax must occur", "It forces every line to rhyme", "It marks a shift to a new speaker"],
+      "correctAnswer": "It divides the poem into structured units that organize ideas",
+      "Help": "Stanzas organize poetic ideas and create rhythm and structure in verse.",
+      "difficulty": 2
+    },
+    {
+      "question": "A whaling voyage becomes an obsessive hunt for a white whale in a novel narrated by a sailor who opens with 'Call me Ishmael.' Who wrote it?",
+      "options": ["Nathaniel Hawthorne", "Herman Melville", "Mark Twain", "Ralph Waldo Emerson"],
+      "correctAnswer": "Herman Melville",
+      "Help": "'Moby-Dick' is an epic novel exploring themes of obsession, fate, and humanity's place in nature.",
+      "difficulty": 2
+    },
+    {
+      "question": "A drama moves from a setup that introduces characters, through rising tension, to a turning point, then eases into falling action and a final resolution. Which sequence names these stages in order?",
+      "options": ["Exposition, rising action, climax, falling action, resolution", "Setup, conflict, resolution, denouement, coda", "Introduction, development, climax, conclusion, finale", "Prologue, act one, act two, act three, epilogue"],
+      "correctAnswer": "Exposition, rising action, climax, falling action, resolution",
+      "Help": "This classical structure organizes dramatic action from beginning to end.",
+      "difficulty": 2
+    },
+    {
+      "question": "In which dystopian novel does the Party's leader Big Brother watch citizens through telescreens, and the protagonist is punished for loving Julia?",
+      "options": ["'Animal Farm'", "'1984'", "'Burmese Days'", "'Homage to Catalonia'"],
+      "correctAnswer": "'1984'",
+      "Help": "'1984' presents a dystopian future with invasive government surveillance and thought control.",
+      "difficulty": 2
+    },
+    {
+      "question": "A character says, 'A bicycle can't stand on its own because it's two-tired.' Which device is at work?",
+      "options": ["Metaphor", "Pun", "Synecdoche", "Alliteration"],
+      "correctAnswer": "Pun",
+      "Help": "Shakespeare frequently used puns for both humor and thematic depth.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which Regency-era novelist, whose free indirect style skewers snobbery, wrote a romance in which Elizabeth Bennet spars with Mr. Darcy?",
+      "options": ["Charlotte Brontë", "Jane Austen", "George Eliot", "Elizabeth Gaskell"],
+      "correctAnswer": "Jane Austen",
+      "Help": "'Pride and Prejudice' is a romantic novel examining social class and prejudice in Regency England.",
+      "difficulty": 2
+    },
+    {
+      "question": "A 19th-century movement rejects both Gothic fantasy and romantic idealism to render middle-class life, with its dull routines and social constraints, faithfully. Which movement is described?",
+      "options": ["Realism", "Romanticism", "Gothicism", "Modernism"],
+      "correctAnswer": "Realism",
+      "Help": "Realist authors like George Eliot aimed to portray life as it actually was.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which Shakespearean sonnet opens 'Shall I compare thee to a summer's day?'",
+      "options": ["Sonnet 18", "Sonnet 1", "Sonnet 116", "Sonnet 29"],
+      "correctAnswer": "Sonnet 18",
+      "Help": "Sonnet 18 begins 'Shall I compare thee to a summer's day?'",
+      "difficulty": 2
+    },
+    {
+      "question": "After the climax, an author lingers to untangle subplots and reveal the fates of minor characters before the book closes. What is this closing section called?",
+      "options": ["Denouement", "Climax", "Exposition", "Plot twist"],
+      "correctAnswer": "Denouement",
+      "Help": "The denouement provides final clarification and closure following the story's peak tension.",
+      "difficulty": 2
+    },
+    {
+      "question": "The novels of which author share a fictional Mississippi county, Yoknapatawpha, whose tangled families recur across decades?",
+      "options": ["Flannery O'Connor", "William Faulkner", "Carson McCullers", "Harper Lee"],
+      "correctAnswer": "William Faulkner",
+      "Help": "Faulkner's Mississippi-inspired fictional county is the setting for many of his works.",
+      "difficulty": 2
+    },
+    {
+      "question": "A narrative jumps associatively from a character's present sensation to a childhood memory to a half-formed worry, mimicking the mind's unedited flow. What is this technique?",
+      "options": ["Stream of consciousness", "Chronological narration", "Omniscient summary", "Frame narrative"],
+      "correctAnswer": "Stream of consciousness",
+      "Help": "James Joyce's 'Ulysses' employs stream of consciousness extensively.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which work by Toni Morrison won the Pulitzer Prize for Fiction?",
+      "options": ["'Beloved'", "'Song of Solomon'", "'The Bluest Eye'", "'Sula'"],
+      "correctAnswer": "'Beloved'",
+      "Help": "'Beloved' won the Pulitzer Prize in 1988 and explores the traumatic legacy of slavery.",
+      "difficulty": 1,
+      "flagged": true,
+      "flag_reason": "duplicate"
+    },
+    {
+      "question": "A poem describes 'the tartness of green apples' and 'the crunch of gravel underfoot,' mixing taste and sound. What is the writer using?",
+      "options": ["Imagery", "Irony", "Alliteration", "Metaphor"],
+      "correctAnswer": "Imagery",
+      "Help": "Imagery appeals to the senses to create powerful emotional and aesthetic responses.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which author, also a Canadian poet and activist, wrote a dystopia in which women are stripped of rights and forced into roles such as 'Handmaid'?",
+      "options": ["Doris Lessing", "Margaret Atwood", "Gloria Steinem", "Germaine Greer"],
+      "correctAnswer": "Margaret Atwood",
+      "Help": "'The Handmaid's Tale' is a dystopian novel exploring themes of patriarchy and control.",
+      "difficulty": 2
+    },
+    {
+      "question": "A genre pairs decaying mansions, family secrets, and dread with hints of the supernatural to unsettle readers. Which mode is this?",
+      "options": ["Gothic", "Realism", "Romantic comedy", "Naturalism"],
+      "correctAnswer": "Gothic",
+      "Help": "Gothic works like 'Frankenstein' feature dark atmospheres and psychological horror.",
+      "difficulty": 2
+    },
+    {
+      "question": "The author of 'Song of Solomon' and 'Beloved' also wrote 'The Bluest Eye' and won the Nobel Prize in Literature. Who is she?",
+      "options": ["Alice Walker", "Toni Morrison", "Paule Marshall", "Gloria Naylor"],
+      "correctAnswer": "Toni Morrison",
+      "Help": "Toni Morrison is a Nobel Prize-winning author known for exploring African American experience.",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a metaphorical journey in literature often called?",
+      "options": ["A quest narrative", "A pilgrimage", "A bildungsroman", "All of the above"],
+      "correctAnswer": "A quest narrative",
+      "Help": "Quest narratives trace a character's physical and spiritual journey toward a goal or understanding.",
+      "difficulty": 1,
+      "flagged": true,
+      "flag_reason": "ambiguous: quest, pilgrimage, and bildungsroman all fit, so more than one choice is defensible"
+    },
+    {
+      "question": "In which novel does a lawyer, Atticus Finch, defend a Black man falsely accused in a small Alabama town, with the story narrated by his daughter Scout?",
+      "options": ["'Go Set a Watchman'", "'To Kill a Mockingbird'", "'The Outsider'", "'In Cold Blood'"],
+      "correctAnswer": "'To Kill a Mockingbird'",
+      "Help": "Atticus Finch is a moral hero defending an innocent man accused of a crime.",
+      "difficulty": 2
+    },
+    {
+      "question": "A green light across the water stands for an unreachable dream in a novel. What is the green light an example of?",
+      "options": ["A symbol", "A simile", "A pun", "A flashback"],
+      "correctAnswer": "A symbol",
+      "Help": "Symbols like the green light in 'The Great Gatsby' carry deep thematic significance.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which Norwegian playwright wrote a drama in which Nora forges a loan and finally leaves her husband, shocking 1879 audiences?",
+      "options": ["George Bernard Shaw", "Henrik Ibsen", "John Millington Synge", "William Butler Yeats"],
+      "correctAnswer": "Henrik Ibsen",
+      "Help": "'A Doll's House' challenged gender roles and societal expectations in groundbreaking ways.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which 1920s-30s movement, centered in a New York neighborhood, produced Langston Hughes and Zora Neale Hurston and celebrated Black art and identity?",
+      "options": ["The Harlem Renaissance", "The Lost Generation", "The Beat Movement", "The Southern Renaissance"],
+      "correctAnswer": "The Harlem Renaissance",
+      "Help": "The Harlem Renaissance featured authors like Langston Hughes and Zora Neale Hurston.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which trio of American writers, Flannery O'Connor, Carson McCullers, and Eudora Welty, is most associated with a genre mixing grotesque characters and decaying Southern settings?",
+      "options": ["Southern Gothic", "Transcendentalism", "The Harlem Renaissance", "Naturalism"],
+      "correctAnswer": "Southern Gothic",
+      "Help": "These authors explored darkness, grotesque characters, and Southern settings.",
+      "difficulty": 2
+    },
+    {
+      "question": "A character repeatedly returns to a ruined house despite the danger. To understand why, a reader should identify the character's...",
+      "options": ["Motivation", "Foil", "Diction", "Setting"],
+      "correctAnswer": "Motivation",
+      "Help": "Understanding motivation helps readers comprehend why characters act as they do.",
+      "difficulty": 2
+    },
+    {
+      "question": "In which 1850 novel is Hester Prynne forced to wear an embroidered 'A' as public punishment for adultery in Puritan Boston?",
+      "options": ["'The House of the Seven Gables'", "'The Scarlet Letter'", "'The Blithedale Romance'", "'The Marble Faun'"],
+      "correctAnswer": "'The Scarlet Letter'",
+      "Help": "Hester Prynne wears the scarlet 'A' as punishment for adultery in Puritan New England.",
+      "difficulty": 2
+    },
+    {
+      "question": "Through a tense exchange between two characters, a reader learns of a hidden grudge and the plot pivots. What has the dialogue mainly accomplished?",
+      "options": ["Revealed character and advanced the plot", "Provided a historical footnote", "Described the setting in detail", "Explained the author's biography"],
+      "correctAnswer": "Revealed character and advanced the plot",
+      "Help": "Dialogue allows readers to understand characters through their speech and interactions.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which 1937 novel, with lyrical prose, follows Janie Crawford's search for love and voice in Black Florida?",
+      "options": ["Langston Hughes", "Zora Neale Hurston", "Nella Larsen", "Countee Cullen"],
+      "correctAnswer": "Zora Neale Hurston",
+      "Help": "This novel features lyrical prose and explores African American identity and love.",
+      "difficulty": 2
+    },
+    {
+      "question": "A novel keeps reminding readers it is a book, with characters arguing with the narrator about how the story should go. What is this self-referential mode called?",
+      "options": ["Metafiction", "Magical realism", "Naturalism", "Epistolary fiction"],
+      "correctAnswer": "Metafiction",
+      "Help": "Metafiction blurs the boundaries between fiction and reality, like 'If on a winter's night a traveler.'",
+      "difficulty": 2
+    },
+    {
+      "question": "Which author is known for 'Beloved'?",
+      "options": ["Alice Walker", "Toni Morrison", "Paule Marshall", "Maya Angelou"],
+      "correctAnswer": "Toni Morrison",
+      "Help": "'Beloved' is a masterpiece of American literature exploring slavery's psychological impact.",
+      "difficulty": 1,
+      "flagged": true,
+      "flag_reason": "duplicate"
+    },
+    {
+      "question": "A story about a soldier's homecoming keeps returning to the idea that no one can truly go home again. That recurring central idea is the story's...",
+      "options": ["Theme", "Plot", "Setting", "Climax"],
+      "correctAnswer": "Theme",
+      "Help": "Themes like redemption and identity unify and give meaning to literary works.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which 1947 play by Tennessee Williams follows Blanche DuBois, whose fragile illusions collapse after she moves in with her sister Stella in New Orleans?",
+      "options": ["'Cat on a Hot Tin Roof'", "'A Streetcar Named Desire'", "'The Glass Menagerie'", "'The Milk Train Doesn't Stop Here Anymore'"],
+      "correctAnswer": "'A Streetcar Named Desire'",
+      "Help": "Blanche's tragic downfall explores themes of desire, delusion, and mental breakdown.",
+      "difficulty": 2
+    },
+    {
+      "question": "A poem of fourteen lines, often with a strict rhyme scheme and a volta, or turn, is called a...",
+      "options": ["Sonnet", "Quatrain", "Couplet", "Tercet"],
+      "correctAnswer": "Sonnet",
+      "Help": "Sonnets, such as Petrarchan and Shakespearean, are major forms in Western poetry.",
+      "difficulty": 2
+    },
+    {
+      "question": "The epic recounting Odysseus's ten-year journey home to Ithaca after the Trojan War is attributed to which poet?",
+      "options": ["Virgil", "Ovid", "Homer", "Dante"],
+      "correctAnswer": "Homer",
+      "Help": "'The Odyssey' is an ancient Greek epic depicting Odysseus's journey home from Troy.",
+      "difficulty": 2
+    },
+    {
+      "question": "In a story set in an ordinary Latin American village, a woman's tears flood the town and a man rises into the air while folding laundry, all treated as everyday facts. What mode is this?",
+      "options": ["Magical realism", "Pure fantasy", "Science fiction", "Historical fiction"],
+      "correctAnswer": "Magical realism",
+      "Help": "Authors like Gabriel García Márquez use magical realism to explore human experience.",
+      "difficulty": 2
+    },
+    {
+      "question": "Critics have proposed 'Moby-Dick,' 'The Great Gatsby,' and 'Huckleberry Finn' for a single unofficial title. What is the accurate statement about this title?",
+      "options": ["No single work is universally agreed upon", "'The Great Gatsby' is the undisputed choice", "'Moby-Dick' is the official choice", "The title refers to a specific award"],
+      "correctAnswer": "No single work is universally agreed upon",
+      "Help": "Multiple works have been proposed as 'The Great American Novel,' including 'Moby-Dick' and 'The Great Gatsby.'",
+      "difficulty": 2
+    },
+    {
+      "question": "A horror novel unfolds through a bundle of letters, a ship's log, and diary entries from several characters. What narrative form is this?",
+      "options": ["Epistolary novel", "Stream of consciousness", "Third-person omniscient narration", "Allegory"],
+      "correctAnswer": "Epistolary novel",
+      "Help": "'Dracula' and 'Frankenstein' employ epistolary techniques.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which Colombian author, a leading figure of magical realism, wrote 'One Hundred Years of Solitude' about the multigenerational Buendía family?",
+      "options": ["Isabel Allende", "Gabriel García Márquez", "Laura Esquivel", "Carmen Menchaca"],
+      "correctAnswer": "Gabriel García Márquez",
+      "Help": "'One Hundred Years of Solitude' is a landmark work of magical realism.",
+      "difficulty": 2
+    },
+    {
+      "question": "A narrator insists events happened one way, but other characters and clues suggest otherwise, leaving readers unsure whom to believe. What is the main effect of this device?",
+      "options": ["It challenges readers' assumptions about truth", "It provides a reliable historical record", "It simplifies the plot for readers", "It guarantees a happy ending"],
+      "correctAnswer": "It challenges readers' assumptions about truth",
+      "Help": "Unreliable narrators in works like 'The Turn of the Screw' create ambiguity and psychological depth.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which 1852 novel by Harriet Beecher Stowe, depicting the cruelty of slavery, is credited with hardening Northern opposition to it before the Civil War?",
+      "options": ["'The Cloister and the Hearth'", "'Uncle Tom's Cabin'", "'Harriet'", "'The Wide, Wide World'"],
+      "correctAnswer": "'Uncle Tom's Cabin'",
+      "Help": "'Uncle Tom's Cabin' depicted the horrors of slavery and fueled anti-slavery sentiment.",
+      "difficulty": 2
+    },
+    {
+      "question": "What does the literary term 'denouement' refer to?",
+      "options": ["The climax of the story", "The final resolution and revelation after the climax", "The opening of the story", "A plot twist"],
+      "correctAnswer": "The final resolution and revelation after the climax",
+      "Help": "The dénouement ties up loose ends and provides closure to the narrative.",
+      "difficulty": 1,
+      "flagged": true,
+      "flag_reason": "duplicate"
+    },
+    {
+      "question": "Which writer spent two years in a cabin at Walden Pond and recorded the experiment in a book that became a founding text of American transcendentalism?",
+      "options": ["Ralph Waldo Emerson", "Henry David Thoreau", "Margaret Fuller", "Amos Bronson Alcott"],
+      "correctAnswer": "Henry David Thoreau",
+      "Help": "'Walden' documents Thoreau's two-year experiment living in nature, exploring transcendentalism.",
+      "difficulty": 2
+    },
+    {
+      "question": "In a mystery, a detective fixates on a suspicious stranger who is later revealed to be innocent, while the real culprit went unnoticed. What is the stranger an example of?",
+      "options": ["A red herring", "A plot twist", "A flashback", "A foil"],
+      "correctAnswer": "A red herring",
+      "Help": "Red herrings are false clues that redirect attention from the actual solution.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which 1892 short story by Charlotte Perkins Gilman depicts a woman, confined for a 'rest cure,' who descends into madness while staring at the room's wallpaper?",
+      "options": ["Kate Chopin", "Charlotte Perkins Gilman", "Edith Wharton", "Willa Cather"],
+      "correctAnswer": "Charlotte Perkins Gilman",
+      "Help": "'The Yellow Wallpaper' explores mental illness, women's oppression, and descent into madness.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which period, named for a Tudor queen, is famed for a flowering of English drama and the rise of Shakespeare's Globe Theatre?",
+      "options": ["The Elizabethan era", "The Victorian era", "The Romantic era", "The Restoration"],
+      "correctAnswer": "The Elizabethan era",
+      "Help": "The Elizabethan age saw tremendous innovation in drama and poetry.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which author wrote 'Frankenstein'?",
+      "options": ["Lord Byron", "Mary Shelley", "Percy Bysshe Shelley", "John Polidori"],
+      "correctAnswer": "Mary Shelley",
+      "Help": "'Frankenstein' is an early science fiction novel exploring themes of creation and responsibility.",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the term for the point on Earth's surface directly above the epicenter of an earthquake?",
+      "options": ["Epicenter", "Hypocenter", "Epicentral distance", "Epicentral zone"],
+      "correctAnswer": "Epicentral distance",
+      "Help": "The point directly above the epicenter on the surface is sometimes referred to in terms of epicentral distance, but more accurately it's the projection of the epicenter.",
+      "difficulty": 1,
+      "flagged": true,
+      "flag_reason": "self-contradictory (the epicenter is already on the surface) and the stored answer 'Epicentral distance' is a distance, not a point"
+    },
+    {
+      "question": "A cell needs ATP to power its work; which organelle produces most of it through cellular respiration?",
+      "options": ["Ribosome", "Mitochondrion", "Golgi apparatus", "Endoplasmic reticulum"],
+      "correctAnswer": "Mitochondrion",
+      "Help": "Mitochondria are the powerhouse of the cell, producing ATP through cellular respiration.",
+      "difficulty": 2
+    },
+    {
+      "question": "Which process lets a plant turn carbon dioxide and water into glucose, releasing oxygen, using energy captured from sunlight?",
+      "options": ["Cellular respiration", "Photosynthesis", "Fermentation", "Chemosynthesis"],
+      "correctAnswer": "Photosynthesis",
+      "Help": "Photosynthesis uses light energy to convert CO2 and H2O into glucose and oxygen.",
+      "difficulty": 2
+    },
+    {
+      "question": "A 2 kg cart is pushed so it accelerates at 5 m/s2. If friction adds 3 N opposing the motion, what applied force is required?",
+      "options": ["7 N", "10 N", "13 N", "20 N"],
+      "correctAnswer": "13 N",
+      "Help": "Net force = ma = 2 x 5 = 10 N; the applied force must also overcome 3 N of friction, so 10 + 3 = 13 N.",
+      "difficulty": 3
+    },
+    {
+      "question": "A solution has equal concentrations of hydrogen and hydroxide ions. Which statement about its pH is correct?",
+      "options": ["Its pH is 7, neither acidic nor basic", "Its pH is 0, a strong acid", "Its pH is 14, a strong base", "Its pH is below 7, weakly acidic"],
+      "correctAnswer": "Its pH is 7, neither acidic nor basic",
+      "Help": "A pH of 7 is neutral. Below 7 is acidic, and above 7 is basic.",
+      "difficulty": 2
+    }
+  ],
+  "summary": "Batch 2 done: 0 fixed, 45 made harder, 5 flagged."
+}

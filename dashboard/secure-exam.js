@@ -13,7 +13,6 @@ export class SecureExamManager {
       tabSwitches: 0,
       blurEvents: 0,
       inactiveTime: 0,
-      copyAttempts: 0,
       reloadEvents: 0,
     };
 
@@ -30,6 +29,8 @@ export class SecureExamManager {
       userAnswers: {},
       currentIndex: 0,
       timeLeft: 0,
+      timeLimitMinutes: 0,
+      durationMs: 0,
       timerInterval: null,
       isSubmitted: false,
     };
@@ -39,52 +40,55 @@ export class SecureExamManager {
       visibilitychange: this.handleVisibilityChange.bind(this),
       blur: this.handleBlur.bind(this),
       focus: this.handleFocus.bind(this),
-      contextmenu: this.handleContextMenu.bind(this),
-      selectstart: this.handleSelection.bind(this),
-      copy: this.handleSelection.bind(this),
-      dragstart: this.handleSelection.bind(this),
       keydown: this.handleKeyDown.bind(this),
       resize: this.handleResize.bind(this),
+      beforeunload: this.handleBeforeUnload.bind(this),
     };
   }
 
-  async initializeExam(topic, difficulty, count, context = "") {
+  async initializeExam(topic, difficulty, count, context = "", timeLimitMinutes = 0) {
     this.examState.topic = topic;
     this.examState.difficulty = difficulty;
+    this.examState.timeLimitMinutes = timeLimitMinutes;
+    this.examState.durationMs = 0;
+    this.examState.questions = [];
+    this.examState.userAnswers = {};
+    this.examState.currentIndex = 0;
+    this.examState.isSubmitted = false;
+    this.suspicionScore = {
+      fullscreenExits: 0,
+      tabSwitches: 0,
+      blurEvents: 0,
+      inactiveTime: 0,
+      reloadEvents: 0,
+    };
+    this.totalInactiveTime = 0;
 
-    const tutor = new AITutor();
+    const tutor = window.aiTutor || new AITutor();
 
-    return new Promise(async (resolve, reject) => {
-      try {
-        await tutor.generateQuestions({
-          topic,
-          difficulty,
-          count,
-          context,
-          uid: authApi.getCurrentUser()?.uid,
-          onBatch: (batch) => {
-            if (batch.length === 0) return;
+    await tutor.generateQuestions({
+      topic,
+      difficulty,
+      count,
+      context,
+      uid: authApi.getCurrentUser()?.uid,
+      onBatch: (batch) => {
+        if (batch.length === 0) return;
 
-            if (this.examState.questions.length === 0) {
-              this.examState.questions.push(...batch);
-              this.examState.userAnswers = {};
-              this.examState.currentIndex = 0;
-              this.examState.timeLeft = count * 60;
-              this.examState.isSubmitted = false;
-              resolve(true);
-            } else {
-              this.examState.questions.push(...batch);
-            }
-          },
-        });
-
-        if (this.examState.questions.length === 0) {
-          reject(new Error("No questions could be generated for this topic."));
+        this.examState.questions.push(...batch);
+        const status = document.querySelector("[data-exam-generation-status]");
+        if (status) {
+          status.textContent = `${this.examState.questions.length} of ${count} questions ready.`;
         }
-      } catch (e) {
-        reject(e);
-      }
+      },
     });
+
+    if (this.examState.questions.length === 0) {
+      throw new Error("No questions could be generated for this topic.");
+    }
+
+    this.examState.timeLeft = timeLimitMinutes > 0 ? timeLimitMinutes * 60 : 0;
+    return true;
   }
 
   async startPreExam(onAgreement) {
@@ -101,7 +105,7 @@ export class SecureExamManager {
     return new Promise((resolve) => {
       const overlay = this.createLockOverlay(
         "Exam Requirements",
-        "This exam requires fullscreen mode and a commitment to integrity. Leaving fullscreen, switching tabs, or using external resources may be recorded.",
+        "Fullscreen helps keep the exam focused. Leaving fullscreen or switching tabs may be recorded. Copying or selecting text is allowed and does not affect your score.",
         "I agree and wish to begin",
       );
 
@@ -118,17 +122,10 @@ export class SecureExamManager {
     this.isActive = true;
     document.body.classList.add("exam-focus-mode");
 
-    Object.entries(this.handlers).forEach(([event, handler]) => {
+    Object.entries(this.handlers).filter(([event]) => event !== "beforeunload").forEach(([event, handler]) => {
       document.addEventListener(event, handler);
     });
-
-    window.addEventListener("beforeunload", (e) => {
-      if (this.isActive) {
-        this.suspicionScore.reloadEvents++;
-        e.preventDefault();
-        e.returnValue = "";
-      }
-    });
+    window.addEventListener("beforeunload", this.handlers.beforeunload);
 
     this.startTime = Date.now();
     this.startTimer();
@@ -138,14 +135,17 @@ export class SecureExamManager {
     this.isActive = false;
     document.body.classList.remove("exam-focus-mode");
 
-    Object.entries(this.handlers).forEach(([event, handler]) => {
+    Object.entries(this.handlers).filter(([event]) => event !== "beforeunload").forEach(([event, handler]) => {
       document.removeEventListener(event, handler);
     });
+    window.removeEventListener("beforeunload", this.handlers.beforeunload);
 
     this.stopTimer();
   }
 
   startTimer() {
+    this.updateTimerUI();
+    if (this.examState.timeLeft <= 0) return;
     this.examState.timerInterval = setInterval(() => {
       this.examState.timeLeft--;
       this.updateTimerUI();
@@ -162,6 +162,12 @@ export class SecureExamManager {
   updateTimerUI() {
     const timerEl = document.getElementById("exam-timer");
     if (!timerEl) return;
+
+    if (this.examState.timeLimitMinutes <= 0) {
+      timerEl.textContent = "No limit";
+      timerEl.style.color = "var(--text-primary)";
+      return;
+    }
 
     const mins = Math.floor(this.examState.timeLeft / 60);
     const secs = this.examState.timeLeft % 60;
@@ -237,22 +243,10 @@ export class SecureExamManager {
     }
   }
 
-  handleContextMenu(e) {
-    if (!this.isActive) return;
-    e.preventDefault();
-  }
-
-  handleSelection(e) {
-    if (!this.isActive) return;
-    this.suspicionScore.copyAttempts++;
-    e.preventDefault();
-  }
-
   handleKeyDown(e) {
-    if (!this.isActive) return;
-    const forbidden = ["c", "v", "a", "f", "p", "s"];
+    if (!this.isActive || ["c", "a"].includes(e.key.toLowerCase())) return;
+    const forbidden = ["v", "f", "p", "s"];
     if (e.ctrlKey && forbidden.includes(e.key.toLowerCase())) {
-      this.suspicionScore.copyAttempts++;
       e.preventDefault();
     }
   }
@@ -266,13 +260,22 @@ export class SecureExamManager {
     }
   }
 
+  handleBeforeUnload(e) {
+    if (!this.isActive) return;
+    this.suspicionScore.reloadEvents++;
+    e.preventDefault();
+    e.returnValue = "";
+  }
+
   autoSubmit(reason) {
     alert(`Exam auto-submitted: ${reason}`);
     this.submitExam();
   }
 
   submitExam() {
+    if (this.examState.isSubmitted) return;
     this.examState.isSubmitted = true;
+    this.examState.durationMs = this.startTime ? Date.now() - this.startTime : 0;
     this.stopTimer();
     this.disableRestrictions();
     window.dispatchEvent(new CustomEvent("exam-submitted"));
@@ -284,8 +287,6 @@ export class SecureExamManager {
     penalty += this.suspicionScore.tabSwitches * 10;
     penalty += this.suspicionScore.blurEvents * 5;
     penalty += Math.floor(this.totalInactiveTime / 1000) * 2;
-    penalty += this.suspicionScore.copyAttempts * 10;
-
     return Math.max(0, 100 - penalty);
   }
 
@@ -297,7 +298,6 @@ export class SecureExamManager {
         "Tab Switches": this.suspicionScore.tabSwitches,
         "Blur Events": this.suspicionScore.blurEvents,
         "Inactive Time": `${Math.round(this.totalInactiveTime / 1000)} seconds`,
-        "Copy Attempts": this.suspicionScore.copyAttempts,
         Reloads: this.suspicionScore.reloadEvents,
       },
     };

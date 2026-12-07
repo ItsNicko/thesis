@@ -1,0 +1,610 @@
+[
+  {
+    "question": "If a, b, and c are integers such that a < 0, b < 0, and c > 0, which expression must be positive?",
+    "options": [
+      "a + b + c",
+      "a * b * c",
+      "a - b + c",
+      "a / b * c"
+    ],
+    "correctAnswer": "a * b * c",
+    "Help": "Product of two negatives is positive; positive times positive is positive. Sum/difference of mixed signs is indeterminate.",
+    "difficulty": 2
+  },
+  {
+    "question": "What is the value of 2\u207b\u00b3?",
+    "options": [
+      "-6",
+      "-8",
+      "1/8",
+      "8"
+    ],
+    "correctAnswer": "1/8",
+    "Help": "2\u207b\u00b3 = 1/2\u00b3 = 1/8.",
+    "difficulty": 1,
+    "flagged": true,
+    "flag_reason": "Question text has Unicode rendering issue (superscript minus in 2^-3)"
+  },
+  {
+    "question": "Find the distance between the parallel lines 3x + 4y = 12 and 3x + 4y = -5.",
+    "options": [
+      "17/5",
+      "17/7",
+      "7/5",
+      "5/17"
+    ],
+    "correctAnswer": "17/5",
+    "Help": "Distance = |c1 - c2| / sqrt(a^2 + b^2) = |12 - (-5)| / sqrt(9 + 16) = 17/5.",
+    "difficulty": 3
+  },
+  {
+    "question": "John Jay served as the first Chief Justice of the U.S. Supreme Court. How many justices were on the Court during his tenure?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "6",
+    "Help": "The Judiciary Act of 1789 set the Court at six justices (one Chief, five Associates). Jay served 1789-1795.",
+    "difficulty": 3
+  },
+  {
+    "question": "The fall of the Berlin Wall on November 9, 1989, most directly led to which of the following?",
+    "options": [
+      "German reunification in 1990",
+      "Dissolution of the Soviet Union in 1991",
+      "End of the Warsaw Pact in 1991",
+      "Maastricht Treaty in 1992"
+    ],
+    "correctAnswer": "German reunification in 1990",
+    "Help": "The Wall's fall opened the border; East and West Germany formally reunified on October 3, 1990.",
+    "difficulty": 3
+  },
+  {
+    "question": "Which ancient wonder is the only one still substantially intact today?",
+    "options": [
+      "Great Pyramid of Giza",
+      "Hanging Gardens of Babylon",
+      "Colossus of Rhodes",
+      "Temple of Zeus at Olympia"
+    ],
+    "correctAnswer": "Great Pyramid of Giza",
+    "Help": "The Great Pyramid has survived largely intact; the other six wonders were destroyed by earthquakes, fire, or neglect.",
+    "difficulty": 3
+  },
+  {
+    "question": "The assassination of Archduke Franz Ferdinand triggered WWI because it activated which system?",
+    "options": [
+      "System of military alliances",
+      "League of Nations collective security",
+      "Treaty of Versailles provisions",
+      "Congress of Vienna balance of power"
+    ],
+    "correctAnswer": "System of military alliances",
+    "Help": "Austria-Hungary declared war on Serbia; Russia mobilized to support Serbia; Germany declared war on Russia and France; Britain entered for Belgium.",
+    "difficulty": 3
+  },
+  {
+    "question": "Which president ended segregation in federal housing through executive order?",
+    "options": [
+      "Dwight D. Eisenhower",
+      "John F. Kennedy",
+      "Lyndon B. Johnson",
+      "Harry S. Truman"
+    ],
+    "correctAnswer": "Harry S. Truman",
+    "Help": "Truman issued Executive Order 11063 in 1962, banning discrimination in housing.",
+    "difficulty": 2,
+    "flagged": true,
+    "flag_reason": "Help text contains factual error: Truman did not issue EO 11063 in 1962 (left office 1953); EO 11063 was Kennedy 1962"
+  },
+  {
+    "question": "The Roosevelt Corollary to the Monroe Doctrine asserted which new principle?",
+    "options": [
+      "U.S. right to intervene in Latin American nations to stabilize them",
+      "European powers could not colonize the Americas",
+      "U.S. would not interfere in European affairs",
+      "Latin American nations must adopt democratic governments"
+    ],
+    "correctAnswer": "U.S. right to intervene in Latin American nations to stabilize them",
+    "Help": "Theodore Roosevelt added this corollary in 1904, justifying U.S. intervention as an \"international police power.\"",
+    "difficulty": 3
+  },
+  {
+    "question": "Machu Picchu, built by the Inca in the 15th century, was most likely used as which of the following?",
+    "options": [
+      "Royal estate and religious retreat",
+      "Military fortress",
+      "Trade center",
+      "Astronomical observatory"
+    ],
+    "correctAnswer": "Royal estate and religious retreat",
+    "Help": "Scholars believe it was a royal estate for Emperor Pachacuti, with temples and agricultural terraces.",
+    "difficulty": 3
+  },
+  {
+    "question": "On December 8, 1941, the day after Pearl Harbor, the U.S. declared war on which nation?",
+    "options": [
+      "Japan",
+      "Germany",
+      "Italy",
+      "All of the above"
+    ],
+    "correctAnswer": "Japan",
+    "Help": "The U.S. declared war on Japan on Dec 8, 1941. Germany and Italy declared war on the U.S. on Dec 11.",
+    "difficulty": 3
+  },
+  {
+    "question": "Which factor was most critical in allowing Great Britain to industrialize first?",
+    "options": [
+      "Abundant coal and iron deposits",
+      "Large standing army",
+      "Tropical climate",
+      "Absolute monarchy"
+    ],
+    "correctAnswer": "Abundant coal and iron deposits",
+    "Help": "Britain's accessible coal powered steam engines; iron ore enabled machinery and rail construction.",
+    "difficulty": 3
+  },
+  {
+    "question": "What is the primary purpose of the United Nations?",
+    "options": [
+      "To control world governments",
+      "To promote international peace and cooperation",
+      "To manage global trade",
+      "To enforce international laws"
+    ],
+    "correctAnswer": "To promote international peace and cooperation",
+    "Help": "The UN was founded in 1945 to maintain international peace and security.",
+    "difficulty": 2,
+    "flagged": true,
+    "flag_reason": "Duplicate of Q300 (UN purpose)"
+  },
+  {
+    "question": "The Ming Dynasty (1368-1644) rebuilt the Great Wall primarily to defend against which group?",
+    "options": [
+      "Mongol tribes",
+      "Japanese invaders",
+      "Russian expansion",
+      "British traders"
+    ],
+    "correctAnswer": "Mongol tribes",
+    "Help": "After the Yuan (Mongol) Dynasty fell, the Ming fortified the northern border against Mongol incursions.",
+    "difficulty": 3
+  },
+  {
+    "question": "The Trail of Tears (1838-1839) refers specifically to the forced removal of which tribe from Georgia?",
+    "options": [
+      "Cherokee",
+      "Choctaw",
+      "Creek",
+      "Seminole"
+    ],
+    "correctAnswer": "Cherokee",
+    "Help": "The Cherokee were forcibly relocated to Indian Territory (Oklahoma); ~4,000 died en route.",
+    "difficulty": 3
+  },
+  {
+    "question": "Which Pillar of Islam requires giving a fixed percentage of one's wealth to the poor annually?",
+    "options": [
+      "Shahada",
+      "Salah",
+      "Zakat",
+      "Sawm"
+    ],
+    "correctAnswer": "Zakat",
+    "Help": "Zakat is the obligatory alms (2.5% of savings). Shahada is faith declaration, Salah is prayer, Sawm is fasting.",
+    "difficulty": 3
+  },
+  {
+    "question": "Besides goods, the Silk Road facilitated the spread of which devastating pandemic to Europe in the 14th century?",
+    "options": [
+      "Black Death (bubonic plague)",
+      "Smallpox",
+      "Influenza",
+      "Cholera"
+    ],
+    "correctAnswer": "Black Death (bubonic plague)",
+    "Help": "The plague traveled from Central Asia along trade routes, reaching Europe by 1347.",
+    "difficulty": 3
+  },
+  {
+    "question": "Magna Carta (1215) established the principle that the king is subject to the law. Which clause guaranteed \"no free man shall be seized... except by lawful judgment\"?",
+    "options": [
+      "Clause 39",
+      "Clause 61",
+      "Clause 12",
+      "Clause 14"
+    ],
+    "correctAnswer": "Clause 39",
+    "Help": "Clause 39 is the due process guarantee; Clause 61 created a council of 25 barons to enforce the charter.",
+    "difficulty": 4
+  },
+  {
+    "question": "Which precedent did George Washington establish by voluntarily stepping down after two terms?",
+    "options": [
+      "Two-term limit for presidents",
+      "Cabinet system",
+      "Judicial review",
+      "State of the Union address"
+    ],
+    "correctAnswer": "Two-term limit for presidents",
+    "Help": "Washington's voluntary retirement set an informal two-term tradition later codified in the 22nd Amendment (1951).",
+    "difficulty": 3
+  },
+  {
+    "question": "Which New Deal program provided direct employment through public works projects like dams and roads?",
+    "options": [
+      "Civilian Conservation Corps (CCC)",
+      "Social Security Act",
+      "National Recovery Administration (NRA)",
+      "Federal Deposit Insurance Corporation (FDIC)"
+    ],
+    "correctAnswer": "Civilian Conservation Corps (CCC)",
+    "Help": "The CCC employed young men in conservation projects. Social Security provided pensions; NRA set industry codes; FDIC insured bank deposits.",
+    "difficulty": 3
+  },
+  {
+    "question": "Thomas Jefferson initially hesitated to purchase Louisiana because he believed the Constitution did not grant the federal government power to:",
+    "options": [
+      "Acquire new territory",
+      "Negotiate treaties",
+      "Spend public funds",
+      "Regulate commerce"
+    ],
+    "correctAnswer": "Acquire new territory",
+    "Help": "Jefferson, a strict constructionist, doubted presidential authority to acquire land but proceeded anyway.",
+    "difficulty": 3
+  },
+  {
+    "question": "The Soviet Union responded to the Marshall Plan by creating which economic organization for Eastern Bloc countries?",
+    "options": [
+      "COMECON (Council for Mutual Economic Assistance)",
+      "Warsaw Pact",
+      "Cominform",
+      "European Economic Community"
+    ],
+    "correctAnswer": "COMECON (Council for Mutual Economic Assistance)",
+    "Help": "COMECON (1949) coordinated socialist economies. Warsaw Pact (1955) was military; Cominform (1947) was political.",
+    "difficulty": 4
+  },
+  {
+    "question": "The 13th Amendment abolished slavery \"except as punishment for crime.\" This exception enabled which post-Civil War system?",
+    "options": [
+      "Convict leasing",
+      "Sharecropping",
+      "Black Codes",
+      "Jim Crow laws"
+    ],
+    "correctAnswer": "Convict leasing",
+    "Help": "States leased prisoners to private companies for labor, effectively continuing forced labor for African Americans.",
+    "difficulty": 4
+  },
+  {
+    "question": "Control of which port city was the primary strategic objective of the Louisiana Purchase?",
+    "options": [
+      "New Orleans",
+      "St. Louis",
+      "Memphis",
+      "Baton Rouge"
+    ],
+    "correctAnswer": "New Orleans",
+    "Help": "New Orleans controlled the mouth of the Mississippi River, vital for western farmers' access to markets.",
+    "difficulty": 3
+  },
+  {
+    "question": "Secretary of State John Hay's Open Door Notes (1899-1900) were addressed to which powers?",
+    "options": [
+      "European powers and Japan with spheres of influence in China",
+      "Latin American nations",
+      "Philippine revolutionary leaders",
+      "British and French colonial offices"
+    ],
+    "correctAnswer": "European powers and Japan with spheres of influence in China",
+    "Help": "Hay sought equal trading rights in all spheres of influence to prevent China's partition.",
+    "difficulty": 3
+  },
+  {
+    "question": "The Hundred Years' War (1337-1453) contributed most directly to the development of which national identities?",
+    "options": [
+      "English and French",
+      "Spanish and Portuguese",
+      "German and Italian",
+      "Dutch and Belgian"
+    ],
+    "correctAnswer": "English and French",
+    "Help": "The war fostered nationalism in both kingdoms, ending feudal levies in favor of professional armies.",
+    "difficulty": 3
+  },
+  {
+    "question": "Justice John Marshall Harlan's famous dissent in Plessy v. Ferguson (1896) declared that the Constitution is:",
+    "options": [
+      "Color-blind",
+      "Color-conscious",
+      "Federalist",
+      "Living document"
+    ],
+    "correctAnswer": "Color-blind",
+    "Help": "Harlan wrote: \"Our Constitution is color-blind... The law regards man as man.\" This view prevailed in Brown v. Board (1954).",
+    "difficulty": 4
+  },
+  {
+    "question": "Which amendment, ratified during Reconstruction, prohibited denying the vote based on \"race, color, or previous condition of servitude\"?",
+    "options": [
+      "13th Amendment",
+      "14th Amendment",
+      "15th Amendment",
+      "16th Amendment"
+    ],
+    "correctAnswer": "15th Amendment",
+    "Help": "The 15th Amendment (1870) protected voting rights; the 13th abolished slavery; the 14th granted citizenship.",
+    "difficulty": 3
+  },
+  {
+    "question": "Approximately how many Cherokee died during the forced removal known as the Trail of Tears (1838-1839)?",
+    "options": [
+      "1,000",
+      "4,000",
+      "10,000",
+      "20,000"
+    ],
+    "correctAnswer": "4,000",
+    "Help": "Of ~16,000 Cherokee forced west, an estimated 4,000 died from disease, exposure, and starvation.",
+    "difficulty": 3
+  },
+  {
+    "question": "The Equal Protection Clause of the 14th Amendment has been the basis for which landmark decision?",
+    "options": [
+      "Brown v. Board of Education (1954)",
+      "Marbury v. Madison (1803)",
+      "McCulloch v. Maryland (1819)",
+      "Dred Scott v. Sandford (1857)"
+    ],
+    "correctAnswer": "Brown v. Board of Education (1954)",
+    "Help": "Brown used the Equal Protection Clause to strike down \"separate but equal\" in public education.",
+    "difficulty": 3
+  },
+  {
+    "question": "The Indian Rebellion of 1857 (Sepoy Mutiny) led directly to which change in governance?",
+    "options": [
+      "End of East India Company rule; direct British Crown control",
+      "Granting of independence to India",
+      "Partition of India and Pakistan",
+      "Establishment of the Indian National Congress"
+    ],
+    "correctAnswer": "End of East India Company rule; direct British Crown control",
+    "Help": "The Government of India Act 1858 transferred authority from the Company to the Crown (British Raj).",
+    "difficulty": 3
+  },
+  {
+    "question": "Title VII of the Civil Rights Act of 1964 prohibits employment discrimination based on which protected classes?",
+    "options": [
+      "Race, color, religion, sex, national origin",
+      "Race, age, disability, veteran status",
+      "Race, color, religion, sexual orientation",
+      "Race, gender, pregnancy, genetic information"
+    ],
+    "correctAnswer": "Race, color, religion, sex, national origin",
+    "Help": "Title VII created the EEOC. Age (ADEA 1967), disability (ADA 1990), and genetic info (GINA 2008) came later.",
+    "difficulty": 3
+  },
+  {
+    "question": "The February Revolution (1917) and October Revolution (1917) differed in that the February Revolution:",
+    "options": [
+      "Overthrew the Tsar; the October Revolution brought the Bolsheviks to power",
+      "Was led by Bolsheviks; the October Revolution was spontaneous",
+      "Established the Soviet Union; the October Revolution created the Provisional Government",
+      "Occurred in Petrograd; the October Revolution occurred in Moscow"
+    ],
+    "correctAnswer": "Overthrew the Tsar; the October Revolution brought the Bolsheviks to power",
+    "Help": "February: Tsar Nicholas II abdicated, Provisional Government formed. October: Bolsheviks seized power.",
+    "difficulty": 4
+  },
+  {
+    "question": "The secession declarations of Southern states in 1860-61 most consistently cited which issue as their primary grievance?",
+    "options": [
+      "Slavery and its expansion",
+      "Tariffs and trade policy",
+      "States' rights abstractly",
+      "Federal judicial overreach"
+    ],
+    "correctAnswer": "Slavery and its expansion",
+    "Help": "Mississippi's declaration: \"Our position is thoroughly identified with the institution of slavery.\"",
+    "difficulty": 3
+  },
+  {
+    "question": "At the Munich Conference (1938), Czechoslovakia was:",
+    "options": [
+      "Not invited to participate",
+      "Represented by Britain and France",
+      "Represented by the Soviet Union",
+      "The host nation"
+    ],
+    "correctAnswer": "Not invited to participate",
+    "Help": "Britain and France agreed to Hitler's demand for the Sudetenland without consulting Czechoslovakia.",
+    "difficulty": 3
+  },
+  {
+    "question": "To gain title to 160 acres under the Homestead Act (1862), a settler had to:",
+    "options": [
+      "Live on and improve the land for 5 years",
+      "Pay .25 per acre after 6 months",
+      "Serve in the military for 2 years",
+      "Plant a minimum of 40 acres of wheat"
+    ],
+    "correctAnswer": "Live on and improve the land for 5 years",
+    "Help": "After 5 years of residence and cultivation, the settler could file for a deed. Alternatively, .25/acre after 6 months.",
+    "difficulty": 3
+  },
+  {
+    "question": "Marbury v. Madison (1803) established judicial review by declaring which provision of the Judiciary Act of 1789 unconstitutional?",
+    "options": [
+      "Section 13 (expanding Supreme Court original jurisdiction)",
+      "Section 1 (creating district courts)",
+      "Section 34 (state law as rule of decision)",
+      "Section 25 (appeals from state courts)"
+    ],
+    "correctAnswer": "Section 13 (expanding Supreme Court original jurisdiction)",
+    "Help": "The Court ruled Congress could not expand its original jurisdiction beyond Article III.",
+    "difficulty": 4
+  },
+  {
+    "question": "The Third Estate declared itself the National Assembly in June 1789 after being locked out of their meeting hall. This event is known as:",
+    "options": [
+      "The Tennis Court Oath",
+      "The Storming of the Bastille",
+      "The Great Fear",
+      "The September Massacres"
+    ],
+    "correctAnswer": "The Tennis Court Oath",
+    "Help": "Delegates swore \"not to separate until a constitution is established.\" The Bastille fell July 14.",
+    "difficulty": 3
+  },
+  {
+    "question": "Columbus's 1492 voyage is historically significant primarily because it:",
+    "options": [
+      "Initiated sustained contact between the Eastern and Western Hemispheres",
+      "Proved the Earth was round",
+      "Discovered the North American mainland",
+      "Established the first permanent European settlement"
+    ],
+    "correctAnswer": "Initiated sustained contact between the Eastern and Western Hemispheres",
+    "Help": "Educated Europeans knew the Earth was round. Columbus reached the Caribbean, not mainland. Norse had visited earlier.",
+    "difficulty": 3
+  },
+  {
+    "question": "Article 231 of the Treaty of Versailles, the \"War Guilt Clause,\" required Germany to:",
+    "options": [
+      "Accept responsibility for causing the war and pay reparations",
+      "Reduce its army to 100,000 men",
+      "Cede Alsace-Lorraine to France",
+      "Demilitarize the Rhineland"
+    ],
+    "correctAnswer": "Accept responsibility for causing the war and pay reparations",
+    "Help": "Article 231 assigned moral/legal liability; reparations were set at 132 billion gold marks (1921).",
+    "difficulty": 3
+  },
+  {
+    "question": "The Declaration of Independence's phrase \"life, liberty, and the pursuit of happiness\" derives most directly from which philosopher?",
+    "options": [
+      "John Locke",
+      "Thomas Hobbes",
+      "Jean-Jacques Rousseau",
+      "Montesquieu"
+    ],
+    "correctAnswer": "John Locke",
+    "Help": "Locke wrote of \"life, liberty, and property.\" Jefferson adapted \"property\" to \"pursuit of happiness.\"",
+    "difficulty": 3
+  },
+  {
+    "question": "The Spanish Inquisition (1478-1834) primarily targeted which group suspected of secretly practicing their former faith?",
+    "options": [
+      "Conversos (Jewish converts to Christianity)",
+      "Protestants",
+      "Muslims",
+      "Indigenous Americans"
+    ],
+    "correctAnswer": "Conversos (Jewish converts to Christianity)",
+    "Help": "Converted Jews (conversos) and Muslims (moriscos) were investigated for crypto-Judaism or crypto-Islam.",
+    "difficulty": 3
+  },
+  {
+    "question": "Athenian democracy (5th century BCE) was limited because it excluded which groups from citizenship?",
+    "options": [
+      "Women, enslaved people, and metics (foreign residents)",
+      "Men without property",
+      "Men under age 30",
+      "Non-Athenian Greeks"
+    ],
+    "correctAnswer": "Women, enslaved people, and metics (foreign residents)",
+    "Help": "Only adult male citizens (born to citizen parents) could participate -- roughly 10-20% of the population.",
+    "difficulty": 3
+  },
+  {
+    "question": "The Emancipation Proclamation (1863) applied only to enslaved people in which areas?",
+    "options": [
+      "Confederate states in rebellion",
+      "All U.S. states and territories",
+      "Border states loyal to the Union",
+      "Washington, D.C. only"
+    ],
+    "correctAnswer": "Confederate states in rebellion",
+    "Help": "It was a war measure; it did not apply to border states (MO, KY, MD, DE) or Union-occupied Confederate areas.",
+    "difficulty": 3
+  },
+  {
+    "question": "Roman aqueducts relied primarily on which principle to transport water over long distances?",
+    "options": [
+      "Gravity flow through precisely graded channels",
+      "Siphon pressure from elevated reservoirs",
+      "Archimedes' screw pumps",
+      "Animal-powered water wheels"
+    ],
+    "correctAnswer": "Gravity flow through precisely graded channels",
+    "Help": "Engineers maintained a slight downward gradient (as little as 1:4800) so water flowed by gravity alone.",
+    "difficulty": 3
+  },
+  {
+    "question": "What was the primary purpose of the Marshal Plan after WWII?",
+    "options": [
+      "To punish defeated nations",
+      "To rebuild Europe economically",
+      "To establish military bases",
+      "To prevent Soviet expansion only"
+    ],
+    "correctAnswer": "To rebuild Europe economically",
+    "Help": "The Marshall Plan provided U.S. economic aid to restore Western European economies.",
+    "difficulty": 2,
+    "flagged": true,
+    "flag_reason": "Duplicate of Q272 (Marshall Plan); also misspelling \"Marshal\""
+  },
+  {
+    "question": "Copernicus's heliocentric model (1543) retained which feature of Ptolemaic astronomy?",
+    "options": [
+      "Circular orbits and epicycles",
+      "Elliptical orbits",
+      "Earth at center",
+      "Crystalline spheres"
+    ],
+    "correctAnswer": "Circular orbits and epicycles",
+    "Help": "Copernicus placed the Sun at the center but kept perfect circles; Kepler later introduced ellipses (1609).",
+    "difficulty": 4
+  },
+  {
+    "question": "Gutenberg's printing press (c. 1440) most directly facilitated which 16th-century movement by enabling rapid dissemination of texts?",
+    "options": [
+      "Protestant Reformation",
+      "Renaissance humanism",
+      "Scientific Revolution",
+      "Age of Exploration"
+    ],
+    "correctAnswer": "Protestant Reformation",
+    "Help": "Luther's 95 Theses (1517) spread rapidly in print; by 1520, his works were bestsellers across German lands.",
+    "difficulty": 3
+  },
+  {
+    "question": "The U.S. policy of \"containment\" during the Cold War was first articulated by diplomat George Kennan in which 1947 document?",
+    "options": [
+      "The Long Telegram / \"X Article\"",
+      "The Truman Doctrine",
+      "The Marshall Plan",
+      "NSC-68"
+    ],
+    "correctAnswer": "The Long Telegram / \"X Article\"",
+    "Help": "Kennan's 1946 Long Telegram and 1947 Foreign Affairs article (signed \"X\") outlined containment strategy.",
+    "difficulty": 4
+  },
+  {
+    "question": "The UN Security Council's veto power is held by which five permanent members?",
+    "options": [
+      "U.S., U.K., France, Russia (formerly USSR), China",
+      "U.S., U.K., France, Germany, Japan",
+      "U.S., U.K., France, India, Brazil",
+      "U.S., U.K., France, Canada, Australia"
+    ],
+    "correctAnswer": "U.S., U.K., France, Russia (formerly USSR), China",
+    "Help": "The P5 reflect the 1945 Allied victors. Each can block substantive resolutions.",
+    "difficulty": 3
+  }
+]

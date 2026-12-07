@@ -1,4 +1,3 @@
-
 {
   "testName": "Introduction to FBLA Competitive Exam",
   "topics": [
@@ -834,7 +833,7 @@
             "Five penalty points.",
             "Immediate disqualification."
           ],
-          "correctAnswer": "Five penalty points",
+          "correctAnswer": "Two penalty points.",
           "Help": "Recall the specific penalty for late arrivals."
         },
         {

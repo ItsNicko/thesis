@@ -1,0 +1,1311 @@
+{
+  "testName": "Acalympics English Language Arts Focus",
+  "topics": [
+    {
+      "topic": "English Language Arts",
+      "questions": [
+        {
+          "question": "Which term describes a deliberate exaggeration used for emphasis or comic effect, such as 'I'm so hungry I could eat a horse'?",
+          "options": [
+            "Hyperbole",
+            "Understatement",
+            "Euphemism",
+            "Metonymy"
+          ],
+          "correctAnswer": "Hyperbole",
+          "Help": "Hyperbole involves extreme exaggeration that is not meant to be taken literally.",
+          "topic": "Figures of Speech",
+          "difficulty": 2
+        },
+        {
+          "question": "Which poetic form consists of unrhymed lines written in iambic pentameter?",
+          "options": [
+            "Blank verse",
+            "Free verse",
+            "Villanelle",
+            "Ballad meter"
+          ],
+          "correctAnswer": "Blank verse",
+          "Help": "Blank verse features a regular meter (iambic pentameter) but lacks end rhymes.",
+          "topic": "Poetic Forms",
+          "difficulty": 2
+        },
+        {
+          "question": "What literary device substitutes the name of an attribute for the thing meant, such as using 'the crown' to refer to a monarch?",
+          "options": [
+            "Metonymy",
+            "Onomatopoeia",
+            "Synecdoche",
+            "Oxymoron"
+          ],
+          "correctAnswer": "Metonymy",
+          "Help": "Metonymy replaces a word with something closely associated with it.",
+          "topic": "Figures of Speech",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term refers to the atmosphere or emotional aura created by a literary piece through setting, tone, and description?",
+          "options": [
+            "Mood",
+            "Pacing",
+            "Syntax",
+            "Diction"
+          ],
+          "correctAnswer": "Mood",
+          "Help": "Mood is the feeling evoked in the reader by the text's atmosphere.",
+          "topic": "Literary Elements",
+          "difficulty": 2
+        },
+        {
+          "question": "Which concept in tragedy describes the overwhelming pride or arrogance that leads a hero to break moral laws?",
+          "options": [
+            "Hubris",
+            "Catharsis",
+            "Hamartia",
+            "Anagnorisis"
+          ],
+          "correctAnswer": "Hubris",
+          "Help": "Hubris is excessive pride, often serving as a tragic hero's fatal flaw.",
+          "topic": "Classical Drama",
+          "difficulty": 2
+        },
+        {
+          "question": "When a character makes a remark that carries a double meaning, with one meaning often inappropriate or hidden, what is this specific verbal technique called?",
+          "options": [
+            "A malicious insult",
+            "A double entendre",
+            "An obvious riddle",
+            "A direct statement"
+          ],
+          "correctAnswer": "A double entendre",
+          "Help": "A double entendre uses a phrase that can be understood in two ways, typically with one interpretation having a risqué or suggestive meaning.",
+          "topic": "Literary Devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term describes a secondary plot strand that runs parallel to or intersects with the main action of a literary work?",
+          "options": [
+            "A narrative subplot",
+            "A hidden flashback",
+            "An overarching motif",
+            "A major framework"
+          ],
+          "correctAnswer": "A narrative subplot",
+          "Help": "A subplot adds complexity to the narrative by developing secondary characters and situations related to the main plot.",
+          "topic": "Plot Structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term denotes the writer's or speaker's distinct attitude toward the subject matter or audience in a text?",
+          "options": [
+            "The overall mood",
+            "The authorial tone",
+            "The central theme",
+            "The physical setting"
+          ],
+          "correctAnswer": "The authorial tone",
+          "Help": "Tone reflects the writer's feelings and perspective conveyed through word choice, phrasing, and style.",
+          "topic": "Stylistic Elements",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific type of poetry mourns the loss of someone or something, often expressing grief and reflection?",
+          "options": [
+            "A traditional ballad",
+            "An expressive ode",
+            "A formal elegy",
+            "A lighthearted limerick"
+          ],
+          "correctAnswer": "A formal elegy",
+          "Help": "An elegy is a reflective poem of lament, typically focused on death or loss.",
+          "topic": "Poetic Forms",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific poetic form is designed to praise a person, event, or abstract concept, historically characterized by a dignified and elaborate structure?",
+          "options": [
+            "A brief epigram",
+            "A solemn ode",
+            "A satiric verse",
+            "A pastoral hymn"
+          ],
+          "correctAnswer": "A solemn ode",
+          "Help": "An ode is a lyrical verse paying tribute to its subject with elevated language and a formal structure.",
+          "topic": "Poetic Forms",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term describes a figure of speech in which inanimate objects or abstract ideas are endowed with human traits or characteristics?",
+          "options": [
+            "Personification",
+            "Anthropomorphism",
+            "Zoomorphism",
+            "Pathetic fallacy"
+          ],
+          "correctAnswer": "Personification",
+          "Help": "Personification gives human qualities to non-human entities.",
+          "topic": "Literary Devices",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary function of a dramatic foil within a literary text?",
+          "options": [
+            "To provide comic relief during tense moments",
+            "To highlight contrasting traits in another character",
+            "To narrate background events from an omniscient view",
+            "To deliver the central moral message of the narrative"
+          ],
+          "correctAnswer": "To highlight contrasting traits in another character",
+          "Help": "A foil contrasts with the protagonist to emphasize specific qualities.",
+          "topic": "Character Development",
+          "difficulty": 2
+        },
+        {
+          "question": "Which structural element of a plot typically introduces the background information, setting, and main characters?",
+          "options": [
+            "Exposition",
+            "Rising action",
+            "Inciting incident",
+            "Initial conflict"
+          ],
+          "correctAnswer": "Exposition",
+          "Help": "The exposition sets the scene and introduces key background details.",
+          "topic": "Narrative Structure",
+          "difficulty": 2
+        },
+        {
+          "question": "In poetry, what is a quatrain defined as?",
+          "options": [
+            "A stanza consisting of four lines",
+            "A poem with exactly fourteen lines",
+            "A rhyming couplet at the end of a verse",
+            "A line containing four metrical feet"
+          ],
+          "correctAnswer": "A stanza consisting of four lines",
+          "Help": "A quatrain is a four-line stanza or complete poem.",
+          "topic": "Poetic Forms",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary artistic purpose of utilizing assonance within poetic verse?",
+          "options": [
+            "To repeat identical initial consonant sounds",
+            "To create internal vowel sound repetition",
+            "To juxtapose contradictory terms for emphasis",
+            "To exaggerate scale for dramatic effect"
+          ],
+          "correctAnswer": "To create internal vowel sound repetition",
+          "Help": "Assonance repeats vowel sounds within neighboring words.",
+          "topic": "Sound Devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary term denotes a reference to a well-known person, place, event, literary work, or work of art?",
+          "options": [
+            "Allusion",
+            "Illusion",
+            "Allegory",
+            "Anachronism"
+          ],
+          "correctAnswer": "Allusion",
+          "Help": "An allusion makes an indirect reference to external cultural material.",
+          "topic": "Literary Devices",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the defining characteristic of a flat character in fiction?",
+          "options": [
+            "They experience rapid moral decline and eventual downfall.",
+            "They remain unchanged and lack psychological complexity.",
+            "They serve solely as the narrator of historical events.",
+            "They exist exclusively in the background without dialogue."
+          ],
+          "correctAnswer": "They remain unchanged and lack psychological complexity.",
+          "Help": "Flat characters are relatively simple and do not undergo deep development.",
+          "topic": "Character Types",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific narrative structure involves embedding multiple distinct tales within an overarching frame story, famously utilized in collections from Persian and Arabic traditions?",
+          "options": [
+            "A frame narrative structure",
+            "A linear timeline progression",
+            "An epistolary correspondence form",
+            "A stream-of-consciousness sequence"
+          ],
+          "correctAnswer": "A frame narrative structure",
+          "Help": "A frame narrative establishes a primary setting and context that encloses one or more secondary stories told by characters within the text.",
+          "topic": "Narrative Structures",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary term refers to the author's underlying attitude, emotional stance, or perspective toward the subject matter and the intended audience?",
+          "options": [
+            "The overall prevailing mood",
+            "The specific literary tone",
+            "The structural pacing",
+            "The overarching plot framework"
+          ],
+          "correctAnswer": "The specific literary tone",
+          "Help": "Tone reflects the writer's voice and attitude, whereas mood describes the atmospheric feeling experienced by the reader.",
+          "topic": "Authorial Elements",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific term denotes a four-line poetic stanza or a standalone poem consisting of four lines, often featuring distinct rhyme schemes?",
+          "options": [
+            "A rhymed quatrain stanza",
+            "A complex sonnet sequence",
+            "An extended tercet grouping",
+            "A traditional couplet pairing"
+          ],
+          "correctAnswer": "A rhymed quatrain stanza",
+          "Help": "A quatrain is a foundational building block in verse organization, commonly utilizing ABAB or AABB rhyme schemes.",
+          "topic": "Poetic Forms",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary concept in classical tragedy describes the excessive pride, arrogance, or hubristic overstepping that leads a hero to violate moral laws?",
+          "options": [
+            "Overwhelming tragic hubris",
+            "An inevitable cathartic release",
+            "A fatal hamartia mistake",
+            "An unavoidable denouement"
+          ],
+          "correctAnswer": "Overwhelming tragic hubris",
+          "Help": "Hubris is excessive self-confidence that blinds characters to their limitations, frequently driving their downfall.",
+          "topic": "Tragic Elements",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term refers to the prevailing atmosphere, emotional aura, or psychological climate created within a literary piece through descriptive language and setting?",
+          "options": [
+            "The overall literary mood",
+            "The objective narrative tone",
+            "The thematic authorial stance",
+            "The structural pacing rhythm"
+          ],
+          "correctAnswer": "The overall literary mood",
+          "Help": "Mood shapes how the reader feels while experiencing the text, influenced heavily by sensory details and setting.",
+          "topic": "Atmosphere",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term describes the repetition of identical or similar vowel sounds within nearby words, as seen in the phrase 'fleet feet sweep by sleeping geese'?",
+          "options": [
+            "Consonance",
+            "Assonance",
+            "Onomatopoeia",
+            "Euphony"
+          ],
+          "correctAnswer": "Assonance",
+          "Help": "Assonance specifically repeats vowel sounds, unlike consonance which repeats consonant sounds.",
+          "topic": "Poetic devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term designates a character who undergoes little or no inner change and lacks emotional depth or complex psychological traits?",
+          "options": [
+            "A dynamic character",
+            "A round character",
+            "A flat character",
+            "An active protagonist"
+          ],
+          "correctAnswer": "A flat character",
+          "Help": "Flat characters are two-dimensional and built around a single idea or quality.",
+          "topic": "Character types",
+          "difficulty": 2
+        },
+        {
+          "question": "What structural role does the inciting incident play in the progression of a narrative plot?",
+          "options": [
+            "It disrupts the status quo and sets the main conflict into motion",
+            "It provides a complete summary of the resolution before the story begins",
+            "It acts as the final emotional release following the story's peak",
+            "It introduces minor characters who never appear again"
+          ],
+          "correctAnswer": "It disrupts the status quo and sets the main conflict into motion",
+          "Help": "The inciting incident is the crucial event that alters the protagonist's ordinary life.",
+          "topic": "plot structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term describes a deliberate understatement used for emphasis or irony, such as saying 'it's not the worst weather' during a severe hurricane?",
+          "options": [
+            "Litotes",
+            "Hyperbole",
+            "Paradox",
+            "Oxymoron"
+          ],
+          "correctAnswer": "Litotes",
+          "Help": "Litotes affirms something by negating its opposite, often creating an ironic effect.",
+          "topic": "rhetorical devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term refers to the repetition of a word or phrase at the beginning of successive clauses or sentences for rhetorical impact?",
+          "options": [
+            "Anaphora",
+            "Alliteration",
+            "Assonance",
+            "Epistrophe"
+          ],
+          "correctAnswer": "Anaphora",
+          "Help": "Anaphora builds rhythmic momentum and emotional resonance through initial repetition.",
+          "topic": "rhetorical devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific poetic form consists of a three-line stanza structure with an interlocking rhyme scheme, famously utilized by Dante?",
+          "options": [
+            "Terza rima",
+            "Villanelle",
+            "Ottava rima",
+            "Heroic couplet"
+          ],
+          "correctAnswer": "Terza rima",
+          "Help": "Terza rima chains rhymes together in sets of three lines (aba, bcb, cdc).",
+          "topic": "poetic forms",
+          "difficulty": 2
+        },
+        {
+          "question": "What structural term identifies a brief explanatory remark or aside delivered by an actor to the audience, understood to be unheard by other characters on stage?",
+          "options": [
+            "A dramatic aside",
+            "A lengthy soliloquy",
+            "A formal prologue",
+            "An active monologue"
+          ],
+          "correctAnswer": "A dramatic aside",
+          "Help": "An aside allows a character to communicate secretly with the audience without disrupting the scene's primary dialogue.",
+          "topic": "Dramatic Techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "Which poetic meter consists of lines with four metrical feet, each typically comprising an unstressed syllable followed by a stressed syllable?",
+          "options": [
+            "Iambic tetrameter",
+            "Trochaic hexameter",
+            "Anapestic trimeter",
+            "Dactylic pentameter"
+          ],
+          "correctAnswer": "Iambic tetrameter",
+          "Help": "Tetrameter indicates four feet per line, and iambic specifies the unstressed-stressed rhythm.",
+          "topic": "Poetic Meter",
+          "difficulty": 2
+        },
+        {
+          "question": "Which critical theory approach evaluates a literary work primarily through the lens of economic power structures, class struggle, and material conditions?",
+          "options": [
+            "Marxist literary criticism",
+            "Feminist structural analysis",
+            "New historicist inquiry",
+            "Psychoanalytic evaluation"
+          ],
+          "correctAnswer": "Marxist literary criticism",
+          "Help": "Marxist criticism examines texts through the dynamics of social class and economic power.",
+          "topic": "Literary Criticism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific dramatic term refers to the moment in a tragedy where the protagonist undergoes a sudden reversal of fortune or circumstance?",
+          "options": [
+            "Peripeteia",
+            "Catharsis",
+            "Hamartia",
+            "Anagnorisis"
+          ],
+          "correctAnswer": "Peripeteia",
+          "Help": "Peripeteia is the sudden turning point or reversal of fortune in a narrative arc.",
+          "topic": "Classical Tragedy",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary technique involves a sudden moment of clear insight or understanding experienced by a character regarding an ordinary object or situation?",
+          "options": [
+            "An epiphany",
+            "A denouement",
+            "A peripeteia",
+            "An anagnorisis"
+          ],
+          "correctAnswer": "An epiphany",
+          "Help": "An epiphany represents a sudden realization that alters a character's perspective profoundly.",
+          "topic": "Narrative Elements",
+          "difficulty": 2
+        },
+        {
+          "question": "What architectural or situational element in a narrative acts as a physical boundary or psychological barrier that prevents characters from achieving their immediate desires?",
+          "options": [
+            "A dramatic obstacle",
+            "A narrative catalyst",
+            "An exposition device",
+            "A resolution anchor"
+          ],
+          "correctAnswer": "A dramatic obstacle",
+          "Help": "Obstacles generate tension and drive the plot forward.",
+          "topic": "Plot structure",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary function of an inciting incident within the traditional narrative arc?",
+          "options": [
+            "To resolve all remaining subplots before the story concludes",
+            "To disrupt the status quo and introduce the central conflict",
+            "To provide detailed biographical sketches of minor characters",
+            "To summarize the moral lesson learned by the protagonist"
+          ],
+          "correctAnswer": "To disrupt the status quo and introduce the central conflict",
+          "Help": "The inciting incident kicks off the main action of the story.",
+          "topic": "Narrative structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which poetic structure consists of unrhymed iambic pentameter, frequently utilized by William Shakespeare in his dramatic verse?",
+          "options": [
+            "Blank verse",
+            "Free verse",
+            "Heroic couplets",
+            "Terza rima"
+          ],
+          "correctAnswer": "Blank verse",
+          "Help": "Blank verse has a steady rhythm without end rhymes.",
+          "topic": "Poetic forms",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific term denotes a speech in which a character expresses their innermost thoughts aloud while alone on stage, distinct from addressing the audience directly?",
+          "options": [
+            "A dramatic monologue directed at listeners",
+            "A soliloquy revealing private thoughts",
+            "An aside whispered to fellow actors",
+            "A choral ode summarizing the action"
+          ],
+          "correctAnswer": "A soliloquy revealing private thoughts",
+          "Help": "A soliloquy is a theatrical device where a character speaks alone to make their internal state transparent to the audience.",
+          "topic": "Dramatic terms",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary narrative purpose of including a dramatic foil within a work of fiction?",
+          "options": [
+            "To provide comic relief during intense dramatic sequences",
+            "To highlight contrasting traits in another key character",
+            "To narrate the backstory from an objective perspective",
+            "To resolve secondary conflicts before the main climax"
+          ],
+          "correctAnswer": "To highlight contrasting traits in another key character",
+          "Help": "A foil contrasts sharply with another character, usually the protagonist, to emphasize specific personality traits.",
+          "topic": "Character development",
+          "difficulty": 2
+        },
+        {
+          "question": "What term describes the intentional repetition of vowel sounds within close proximity, such as the 'o' sounds in 'go slow over the road'?",
+          "options": [
+            "Assonance",
+            "Alliteration",
+            "Onomatopoeia",
+            "Consonance"
+          ],
+          "correctAnswer": "Assonance",
+          "Help": "Assonance is the close repetition of internal vowel sounds in neighboring words to create internal rhyme or rhythm.",
+          "topic": "Poetic devices",
+          "difficulty": 2
+        },
+        {
+          "question": "What structural element in narrative fiction immediately follows the climax, showing the initial consequences and winding down the plot tension?",
+          "options": [
+            "The falling action",
+            "The inciting incident",
+            "The rising tension",
+            "The initial exposition"
+          ],
+          "correctAnswer": "The falling action",
+          "Help": "Falling action occurs right after the climax, leading the narrative toward its final resolution.",
+          "topic": "Plot structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary device involves attributing human emotions, traits, or sensations to natural phenomena or inanimate objects, such as 'the cruel wind'?",
+          "options": [
+            "Pathetic fallacy",
+            "Direct metaphor",
+            "Objective correlative",
+            "Extended simile"
+          ],
+          "correctAnswer": "Pathetic fallacy",
+          "Help": "Pathetic fallacy specifically attributes human feelings to nature or inanimate things to reflect character moods.",
+          "topic": "Figurative language",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary function of an inciting incident in a well-constructed plot narrative?",
+          "options": [
+            "To disrupt the status quo and introduce the central conflict",
+            "To provide closure and resolve all lingering subplots",
+            "To list the chronological history of the protagonist's family",
+            "To summarize the moral lesson learned at the story's end"
+          ],
+          "correctAnswer": "To disrupt the status quo and introduce the central conflict",
+          "Help": "The inciting incident shatters the normal routine of the protagonist and launches the main storyline.",
+          "topic": "Plot progression",
+          "difficulty": 2
+        },
+        {
+          "question": "Which poetic meter features lines containing five metrical feet, typically alternating unstressed and stressed syllables in a da-DUM rhythm?",
+          "options": [
+            "Iambic pentameter",
+            "Trochaic tetrameter",
+            "Anapestic trimeter",
+            "Dactylic hexameter"
+          ],
+          "correctAnswer": "Iambic pentameter",
+          "Help": "Iambic pentameter consists of five iambs per line and is widely used in traditional English verse and drama.",
+          "topic": "Poetic meter",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific term describes a narrator who possesses limited awareness, misinterprets events, or provides a distorted view of the story due to bias or youth?",
+          "options": [
+            "An unreliable narrator",
+            "An omniscient observer",
+            "An objective chronicler",
+            "A frame storyteller"
+          ],
+          "correctAnswer": "An unreliable narrator",
+          "Help": "An unreliable narrator's credibility is compromised, forcing readers to question the objective truth of the account.",
+          "topic": "Narrative perspective",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary device involves the repetition of identical or similar consonant sounds within the middle or ends of neighboring words?",
+          "options": [
+            "A rhythmic consonance",
+            "A standard alliteration",
+            "A complete assonance",
+            "A strict rhyme scheme"
+          ],
+          "correctAnswer": "A rhythmic consonance",
+          "Help": "Consonance repeats internal or ending consonant sounds.",
+          "topic": "Sound devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific term describes a narrator who possesses omniscient awareness, observing and reporting events from a detached, all-knowing external viewpoint without participating directly in the story?",
+          "options": [
+            "A third-person omniscient narrator",
+            "A first-person limited participant observer",
+            "An objective dramatic reporter",
+            "An unreliable eyewitness narrator"
+          ],
+          "correctAnswer": "A third-person omniscient narrator",
+          "Help": "This narrative perspective allows the teller to see into the minds of multiple characters and understand all events across the story.",
+          "topic": "Narrative Point of View",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary rhetorical function of hyperbole within descriptive or argumentative writing?",
+          "options": [
+            "To create extreme exaggeration for emphasis, humor, or dramatic effect rather than literal truth.",
+            "To minimize a significant situation deliberately through gentle understatement.",
+            "To connect two fundamentally unlike concepts using explicit comparative markers like like or as.",
+            "To attribute human mental capacities directly to inanimate objects in the surrounding environment."
+          ],
+          "correctAnswer": "To create extreme exaggeration for emphasis, humor, or dramatic effect rather than literal truth.",
+          "Help": "Hyperbole amplifies statements far beyond plausibility to underscore a point.",
+          "topic": "Figures of Speech",
+          "difficulty": 2
+        },
+        {
+          "question": "Which structural element of poetry refers to the pattern of regular beats formed by stressed and unstressed syllables within a line of verse?",
+          "options": [
+            "The overarching poetic meter",
+            "The internal stanza division",
+            "The specific rhyme scheme",
+            "The underlying narrative theme"
+          ],
+          "correctAnswer": "The overarching poetic meter",
+          "Help": "Meter establishes the rhythmic backbone of structured poetic compositions.",
+          "topic": "Poetic Structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific term describes a character who undergoes significant internal growth, emotional maturity, or psychological transformation throughout the course of a narrative?",
+          "options": [
+            "A dynamic character",
+            "A static flat persona",
+            "A standard dramatic foil",
+            "An unreliable witness"
+          ],
+          "correctAnswer": "A dynamic character",
+          "Help": "Dynamic characters learn and change as a direct result of the story's conflicts.",
+          "topic": "Character Development",
+          "difficulty": 2
+        },
+        {
+          "question": "Which critical literary approach evaluates a work primarily by examining power dynamics, societal structures, and the representation of women, seeking to correct historical gender imbalances?",
+          "options": [
+            "Feminist literary criticism",
+            "Formalist textual analysis",
+            "Biographical historical study",
+            "Archetypal mythic criticism"
+          ],
+          "correctAnswer": "Feminist literary criticism",
+          "Help": "Feminist criticism focuses on gender roles, patriarchal systems, and female agency in literature.",
+          "topic": "Literary Criticism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific narrative structure involves embedding multiple distinct tales within an overarching frame story?",
+          "options": [
+            "A frame narrative structure",
+            "A stream of consciousness flow",
+            "An epistolary correspondence",
+            "A chronological memoir"
+          ],
+          "correctAnswer": "A frame narrative structure",
+          "Help": "Frame narratives use a primary story to enclose one or more secondary tales told by characters.",
+          "topic": "Narrative Structures",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific narrative point of view gives the reader unrestricted access to the thoughts, feelings, and motivations of every character in the story?",
+          "options": [
+            "A third-person objective perspective",
+            "A third-person omniscient narrator",
+            "A limited first-person perspective",
+            "An unreliable eyewitness narrator"
+          ],
+          "correctAnswer": "A third-person omniscient narrator",
+          "Help": "An omniscient narrator acts as an all-knowing observer who can reveal the inner workings of multiple characters.",
+          "topic": "Narrative Point of View",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary term defines the exact dictionary definition of a word, stripped of any emotional colorings, cultural implications, or secondary meanings?",
+          "options": [
+            "The precise denotation",
+            "The implied connotation",
+            "The figurative meaning",
+            "The contextual subtext"
+          ],
+          "correctAnswer": "The precise denotation",
+          "Help": "Denotation refers strictly to literal dictionary definitions, whereas connotation involves emotional baggage.",
+          "topic": "Lexical Meanings",
+          "difficulty": 2
+        },
+        {
+          "question": "Which poetic form consists of an unrhymed stanza structure written predominantly in iambic pentameter?",
+          "options": [
+            "Traditional blank verse",
+            "Strictly rhymed couplets",
+            "Free verse poetry",
+            "Italian sonnet form"
+          ],
+          "correctAnswer": "Traditional blank verse",
+          "Help": "Blank verse utilizes unrhymed lines of iambic pentameter, heavily favored by Elizabethan dramatists.",
+          "topic": "Poetic Forms",
+          "difficulty": 2
+        },
+        {
+          "question": "What dramatic term refers to a brief remark or comment delivered directly by an actor to the audience, understood to be unheard by other characters present on stage?",
+          "options": [
+            "A dramatic aside",
+            "A lengthy soliloquy",
+            "A public monologue",
+            "A choral interlude"
+          ],
+          "correctAnswer": "A dramatic aside",
+          "Help": "An aside allows a character to share private thoughts directly with the audience without interrupting dialogue.",
+          "topic": "Dramatic Techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary term describes the repetition of consonant sounds at the beginning of neighboring words, such as 'crisp, clean curtain's crest'?",
+          "options": [
+            "Consonance",
+            "Alliteration",
+            "Sibilance",
+            "Assonance"
+          ],
+          "correctAnswer": "Sibilance",
+          "Help": "Sibilance is a specific type of alliteration that specifically repeats 's' or similar hush sounds.",
+          "topic": "Phonetic devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term designates a dynamic character who opposes the protagonist and creates the primary obstacle in the narrative conflict?",
+          "options": [
+            "A secondary foil",
+            "An antagonist",
+            "A flat confidant",
+            "A static obstacle"
+          ],
+          "correctAnswer": "An antagonist",
+          "Help": "The antagonist drives the central opposition against the main character.",
+          "topic": "Character roles",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific poetic form consists of a fourteen-line structure with a distinct rhyme scheme, traditionally divided into an octave and a sestet?",
+          "options": [
+            "A Spenserian sonnet",
+            "A Petrarchan sonnet",
+            "A Shakespearean sonnet",
+            "A Miltonic ballad"
+          ],
+          "correctAnswer": "A Petrarchan sonnet",
+          "Help": "The Italian or Petrarchan sonnet splits its 14 lines into an eight-line octave and a six-line sestet.",
+          "topic": "Poetic forms",
+          "difficulty": 2
+        },
+        {
+          "question": "Which structural element of narrative fiction occurs immediately after the exposition to introduce the central struggle and set events in motion?",
+          "options": [
+            "The falling action",
+            "The inciting incident",
+            "The final climax",
+            "The structural denouement"
+          ],
+          "correctAnswer": "The inciting incident",
+          "Help": "The inciting incident disrupts the status quo to launch the main plot.",
+          "topic": "Plot structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term refers to the deliberate use of excessive exaggeration to create humor, irony, or heightened emphasis without intending literal belief?",
+          "options": [
+            "Understatement",
+            "Metaphor",
+            "Hyperbole",
+            "Litotes"
+          ],
+          "correctAnswer": "Hyperbole",
+          "Help": "Hyperbole uses grand overstatement for rhetorical effect.",
+          "topic": "Figurative language",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific critical theory examines a literary work through the lens of language systems, signifiers, and the instability of meaning?",
+          "options": [
+            "Deconstruction",
+            "Marxist criticism",
+            "Biographical criticism",
+            "New Historicism"
+          ],
+          "correctAnswer": "Deconstruction",
+          "Help": "Deconstruction questions absolute meanings and analyzes textual contradictions.",
+          "topic": "Literary criticism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which critical framework analyzes a literary text by focusing primarily on the psychological drives, defense mechanisms, and subconscious desires of the author or characters?",
+          "options": [
+            "Psychoanalytic literary criticism",
+            "New historicist literary criticism",
+            "Reader-response literary criticism",
+            "Postcolonial literary criticism"
+          ],
+          "correctAnswer": "Psychoanalytic literary criticism",
+          "Help": "This approach draws heavily on Freudian concepts to interpret hidden motives and mental states.",
+          "topic": "Literary Criticism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific poetic form is characterized by a fixed structure of nineteen lines divided into five tercets and a final quatrain, featuring two repeating rhymes and two refrain lines?",
+          "options": [
+            "A villanelle",
+            "A sestina",
+            "A ballad stanza",
+            "A pantoum"
+          ],
+          "correctAnswer": "A villanelle",
+          "Help": "Dylan Thomas's 'Do not go gentle into that good night' is a famous example of this intricate nineteen-line form.",
+          "topic": "Poetic Forms",
+          "difficulty": 2
+        },
+        {
+          "question": "Which stylistic term describes a deliberate omission of conjunctions between coordinate phrases, clauses, or words to produce a brisk, concise effect?",
+          "options": [
+            "Asyndeton",
+            "Polysyndeton",
+            "Tautology",
+            "Zeugma"
+          ],
+          "correctAnswer": "Asyndeton",
+          "Help": "Leaving out conjunctions like 'and' or 'or' creates a hurried, rapid sequence of ideas.",
+          "topic": "Rhetorical Devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which critical theory approach examines how texts reinforce or subvert patriarchal structures, power imbalances, and gender stereotypes in society?",
+          "options": [
+            "Feminist literary criticism",
+            "Formalist literary criticism",
+            "Biographical literary criticism",
+            "Archetypal literary criticism"
+          ],
+          "correctAnswer": "Feminist literary criticism",
+          "Help": "This lens evaluates literature based on the representation and treatment of women and gender roles.",
+          "topic": "Literary Criticism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term describes the narrative technique where an author abruptly inserts a past event into the chronological flow to provide crucial backstory?",
+          "options": [
+            "A chronological recap",
+            "A narrative flashback",
+            "An anticipatory glimpse",
+            "A prospective memory"
+          ],
+          "correctAnswer": "A narrative flashback",
+          "Help": "Flashbacks break chronological order to reveal past experiences.",
+          "topic": "Narrative structure",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary narrative function of an external conflict pitting a character against a raging blizzard?",
+          "options": [
+            "To test physical limits",
+            "To generate external tension",
+            "To showcase meteorological data",
+            "To slow down the plot completely"
+          ],
+          "correctAnswer": "To generate external tension",
+          "Help": "Man-versus-nature conflicts heighten suspense and drive action.",
+          "topic": "Conflict types",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific term denotes a minor character who serves as a direct contrast to highlight the main protagonist's distinct traits?",
+          "options": [
+            "A narrative foil",
+            "A dynamic catalyst",
+            "An antagonistic force",
+            "A static background figure"
+          ],
+          "correctAnswer": "A narrative foil",
+          "Help": "Foils emphasize specific qualities of another character through opposition.",
+          "topic": "Characterization",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary purpose of utilizing sensory descriptive words that appeal directly to the reader's sense of hearing?",
+          "options": [
+            "To establish auditory imagery",
+            "To accelerate the story's pace",
+            "To construct complex dialogue",
+            "To enhance historical accuracy"
+          ],
+          "correctAnswer": "To establish auditory imagery",
+          "Help": "Auditory imagery engages the sense of sound to enrich descriptions.",
+          "topic": "Literary devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which term describes a figure of speech where a non-human object or abstract idea is endowed with human feelings or characteristics?",
+          "options": [
+            "Extended metaphor",
+            "Literal personification",
+            "Direct comparison",
+            "Pathetic fallacy variant"
+          ],
+          "correctAnswer": "Literal personification",
+          "Help": "Personification gives human traits to non-human entities.",
+          "topic": "Figurative language",
+          "difficulty": 2
+        },
+        {
+          "question": "Which poetic device involves the deliberate repetition of identical vowel sounds across nearby words within the same line?",
+          "options": [
+            "Rhyming assonance",
+            "Consonant matching",
+            "Alliterative meter",
+            "Initial repetition"
+          ],
+          "correctAnswer": "Rhyming assonance",
+          "Help": "Assonance repeats vowel sounds inside neighboring words.",
+          "topic": "Poetic devices",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary function of rising action within the traditional dramatic arc of a story?",
+          "options": [
+            "To build tension and escalate conflict",
+            "To provide final closure and resolution",
+            "To introduce the primary setting",
+            "To wind down all major subplots"
+          ],
+          "correctAnswer": "To build tension and escalate conflict",
+          "Help": "Rising action increases stakes and develops the central conflict.",
+          "topic": "Plot structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which critical theory approach examines how historical conditions, socioeconomic classes, and economic power structures shape the creation and meaning of a literary text?",
+          "options": [
+            "Marxist literary criticism",
+            "Formalist literary criticism",
+            "New Historicist criticism",
+            "Psychoanalytic criticism"
+          ],
+          "correctAnswer": "Marxist literary criticism",
+          "Help": "Marxist criticism focuses on the distribution of wealth, class struggles, and economic power dynamics within texts.",
+          "topic": "Literary Criticism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which narrative perspective restricts the narrator to reporting only observable external actions and dialogue without accessing the internal thoughts of any character?",
+          "options": [
+            "Third-person objective narrator",
+            "First-person participant narrator",
+            "Third-person omniscient narrator",
+            "Second-person instructional narrator"
+          ],
+          "correctAnswer": "Third-person objective narrator",
+          "Help": "A third-person objective point of view acts like a neutral camera, showing actions and speech without entering minds.",
+          "topic": "Narrative Point of View",
+          "difficulty": 2
+        },
+        {
+          "question": "Which poetic form is unrhymed and consists of three lines with a strict syllable count pattern of five, seven, and five?",
+          "options": [
+            "A traditional haiku",
+            "A brief tanka",
+            "A short senryu",
+            "A classical monostich"
+          ],
+          "correctAnswer": "A traditional haiku",
+          "Help": "Haiku is a traditional Japanese poetic form centered on nature, using a 5-7-5 syllable structure.",
+          "topic": "Poetic Forms",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary term describes an understatement in which an affirmative is expressed by negating its opposite, such as saying something is 'not bad'?",
+          "options": [
+            "Litotes",
+            "Irony",
+            "Oxymoron",
+            "Paradox"
+          ],
+          "correctAnswer": "Litotes",
+          "Help": "Litotes uses ironic understatement by employing a negative phrase to emphasize a positive point.",
+          "topic": "Rhetorical Devices",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific term is used to describe a secondary storyline that runs parallel to or intertwines with the main plot of a narrative work?",
+          "options": [
+            "A framing narrative device",
+            "A secondary subplot",
+            "A primary thematic motif",
+            "An incidental background element"
+          ],
+          "correctAnswer": "A secondary subplot",
+          "Help": "A subplot provides depth by introducing supplementary conflicts or character arcs alongside the central narrative.",
+          "topic": "Plot structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary device involves the deliberate repetition of a word or phrase at the beginning of successive clauses, sentences, or verses for rhetorical effect?",
+          "options": [
+            "Anaphora",
+            "Epistrophe",
+            "Polysyndeton",
+            "Chiasmus"
+          ],
+          "correctAnswer": "Anaphora",
+          "Help": "Anaphora builds rhythmic momentum and emotional resonance by repeating opening phrasings across multiple lines.",
+          "topic": "Poetic and rhetorical devices",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary narrative effect of employing an epistolary frame that consists entirely of discovered transcripts and official audio logs?",
+          "options": [
+            "It introduces a pervasive sense of documentary authenticity and immediate immediacy",
+            "It allows the author to break the fourth wall and address the reading audience directly",
+            "It forces the narrative to adhere strictly to chronological unity without temporal distortion",
+            "It guarantees that the central perspective remains completely free of any ideological bias"
+          ],
+          "correctAnswer": "It introduces a pervasive sense of documentary authenticity and immediate immediacy",
+          "Help": "Epistolary structures use simulated real-world documents to ground fantastical or intense stories in realism.",
+          "topic": "Narrative techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "Which critical theory framework evaluates literature through the lens of geographical spaces, borders, displacement, and the cultural impacts of imperialism?",
+          "options": [
+            "Postcolonial literary criticism",
+            "New Historicist literary criticism",
+            "Eco-critical literary analysis",
+            "Formalist literary theory"
+          ],
+          "correctAnswer": "Postcolonial literary criticism",
+          "Help": "Postcolonial criticism examines how texts reflect, resist, or perpetuate the dynamics of colonization and cultural dominance.",
+          "topic": "Critical theory",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific term describes a stylistic device where the sense of a poetic line flows over to the next line without any terminal punctuation or grammatical pause?",
+          "options": [
+            "Enjambment",
+            "Caesura",
+            "Elision",
+            "Syncopation"
+          ],
+          "correctAnswer": "Enjambment",
+          "Help": "Enjambment creates a sense of forward momentum by breaking syntactic units across line endings.",
+          "topic": "Poetic syntax",
+          "difficulty": 2
+        },
+        {
+          "question": "Which dramatic convention involves a character speaking their private thoughts aloud while other actors remain on stage but are understood not to hear them?",
+          "options": [
+            "An Elizabethan soliloquy delivered as a monologue",
+            "A traditional aside spoken directly to the audience",
+            "A formal chorus recitation addressing the crowd",
+            "A direct rhetorical address to the fictional bystanders"
+          ],
+          "correctAnswer": "A traditional aside spoken directly to the audience",
+          "Help": "An aside allows a character to share immediate secrets with the audience while remaining physically present among peers.",
+          "topic": "Dramatic conventions",
+          "difficulty": 2
+        },
+        {
+          "question": "What is the primary rhetorical purpose of employing paralipsis within a persuasive speech or literary text?",
+          "options": [
+            "To draw attention to something by pretending to pass over or omit it",
+            "To correct a previous assertion by introducing an opposing counterargument",
+            "To exaggerate a minor flaw until it becomes a catastrophic moral failing",
+            "To compare two completely unrelated concepts using extended metaphor"
+          ],
+          "correctAnswer": "To draw attention to something by pretending to pass over or omit it",
+          "Help": "Paralipsis highlights a sensitive topic precisely by claiming that one will not mention it.",
+          "topic": "Rhetorical devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific term describes the atmosphere or emotional aura created by a literary work's setting, descriptive details, and tone?",
+          "options": [
+            "The overarching mood",
+            "The explicit theme",
+            "The structural pacing",
+            "The narrator's persona"
+          ],
+          "correctAnswer": "The overarching mood",
+          "Help": "Mood shapes how the reader feels while experiencing the text, distinct from the author's attitude known as tone.",
+          "topic": "Literary elements",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific rhetorical term describes a figure of speech in which a part is made to represent the whole, or vice versa, such as referring to workers as 'hired hands'?",
+          "options": [
+            "Metonymy",
+            "Synecdoche",
+            "Antithesis",
+            "Periphrasis"
+          ],
+          "correctAnswer": "Synecdoche",
+          "Help": "Synecdoche uses a specific part to stand for the whole entity.",
+          "topic": "Figures of Speech",
+          "difficulty": 2
+        },
+        {
+          "question": "What structural technique in narrative fiction involves the arrangement of events in reverse chronological order to explore the roots of an initial disaster?",
+          "options": [
+            "Circular narrative design",
+            "Anticipatory projection",
+            "Retroactive exposition",
+            "Chronological inversion"
+          ],
+          "correctAnswer": "Chronological inversion",
+          "Help": "Chronological inversion disrupts the normal forward timeline to unpack events backwards.",
+          "topic": "Narrative Structure",
+          "difficulty": 2
+        },
+        {
+          "question": "Which literary concept describes the underlying moral, philosophical, or psychological message that a writer weaves into the narrative fabric of a fictional text?",
+          "options": [
+            "The explicit theme",
+            "The overarching plot",
+            "The narrative arc",
+            "The primary setting"
+          ],
+          "correctAnswer": "The explicit theme",
+          "Help": "Theme represents the central message or universal idea explored within a work.",
+          "topic": "Literary Themes",
+          "difficulty": 2
+        },
+        {
+          "question": "Which narrative perspective features an external narrator who knows the private thoughts, feelings, and motives of only a single character throughout the entire story?",
+          "options": [
+            "Third-person limited narrator",
+            "Third-person objective narrator",
+            "First-person singular narrator",
+            "Stream-of-consciousness focalizer"
+          ],
+          "correctAnswer": "Third-person limited narrator",
+          "Help": "A limited perspective restricts the external narrator's insight to one specific individual.",
+          "topic": "Point of View",
+          "difficulty": 2
+        },
+        {
+          "question": "Which critical literary framework analyzes how texts reinforce or challenge power relations, class struggles, and economic inequalities tied to labor and capital?",
+          "options": [
+            "Marxist literary criticism",
+            "Formalist literary analysis",
+            "Biographical literary study",
+            "Archetypal literary theory"
+          ],
+          "correctAnswer": "Marxist literary criticism",
+          "Help": "Marxist criticism examines class structures, wealth distribution, and economic oppression in texts.",
+          "topic": "Literary Criticism",
+          "difficulty": 2
+        },
+        {
+          "question": "Which structural element of a plot occurs immediately after the climax, where the intensity begins to subside and the narrative shifts toward a resolution?",
+          "options": [
+            "The falling action",
+            "The inciting incident",
+            "The rising action",
+            "The initial exposition"
+          ],
+          "correctAnswer": "The falling action",
+          "Help": "Falling action immediately follows the peak tension of the climax and eases the narrative toward closure.",
+          "topic": "plot structure",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific literary term describes the use of recognizable objects, colors, or marks that carry layered meanings beyond their literal interpretations?",
+          "options": [
+            "A complex symbol",
+            "A brief metaphor",
+            "A direct allusion",
+            "A passing motif"
+          ],
+          "correctAnswer": "A complex symbol",
+          "Help": "Symbols represent abstract ideas and themes well beyond their physical existence in the text.",
+          "topic": "symbolism",
+          "difficulty": 2
+        },
+        {
+          "question": "What dramatic term is used for a humorous scene or character introduced into a serious tragedy to alleviate emotional tension?",
+          "options": [
+            "Comic relief",
+            "Dramatic irony",
+            "A narrative foil",
+            "Tragic timing"
+          ],
+          "correctAnswer": "Comic relief",
+          "Help": "Comic relief provides temporary emotional respite in dark or heavy theatrical works.",
+          "topic": "dramatic devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which poetic device features the repetition of identical or similar vowel sounds within nearby words to create internal musicality?",
+          "options": [
+            "Assonance",
+            "Consonance",
+            "Alliteration",
+            "Sibilance"
+          ],
+          "correctAnswer": "Assonance",
+          "Help": "Assonance focuses specifically on repeating vowel sounds inside neighboring words.",
+          "topic": "sound devices",
+          "difficulty": 2
+        },
+        {
+          "question": "What specific narrative term describes the time, geographic location, and social environment in which a story's events take place?",
+          "options": [
+            "The setting",
+            "The atmosphere",
+            "The plot framework",
+            "The overarching mood"
+          ],
+          "correctAnswer": "The setting",
+          "Help": "Setting establishes the physical and cultural backdrop for characters and actions.",
+          "topic": "narrative elements",
+          "difficulty": 2
+        },
+        {
+          "question": "What term designates the dictionary definition of a word, completely isolated from any emotional baggage or cultural connotations?",
+          "options": [
+            "Denotation",
+            "Connotation",
+            "Etymology",
+            "Lexicon"
+          ],
+          "correctAnswer": "Denotation",
+          "Help": "Denotation is the exact, literal meaning found in standard dictionaries.",
+          "topic": "vocabulary",
+          "difficulty": 2
+        },
+        {
+          "question": "Which stylistic device involves the repetition of consonant sounds at the ends or middle of neighboring words rather than just the beginning?",
+          "options": [
+            "Consonance",
+            "Assonance",
+            "Alliteration",
+            "Onomatopoeia"
+          ],
+          "correctAnswer": "Consonance",
+          "Help": "Consonance repeats internal or final consonant sounds to create rhythmic resonance.",
+          "topic": "sound devices",
+          "difficulty": 2
+        },
+        {
+          "question": "What narrative term describes a contrasting character who highlights or emphasizes the distinct traits of the protagonist through opposition?",
+          "options": [
+            "A literary foil",
+            "An antagonist",
+            "A dynamic cipher",
+            "A flat archetype"
+          ],
+          "correctAnswer": "A literary foil",
+          "Help": "A foil serves as a mirror whose differences sharply accentuate the main character's qualities.",
+          "topic": "characterization",
+          "difficulty": 2
+        },
+        {
+          "question": "Which critical theory approach examines how a text reflects or challenges the economic status, class struggles, and labor power relations embedded within a capitalist society?",
+          "options": [
+            "Formalist literary criticism",
+            "Marxist literary criticism",
+            "New critical literary criticism",
+            "Structuralist literary criticism"
+          ],
+          "correctAnswer": "Marxist literary criticism",
+          "Help": "Marxist criticism evaluates texts through the lens of socioeconomic class and power dynamics.",
+          "topic": "Critical Theory",
+          "difficulty": 2
+        },
+        {
+          "question": "Which specific type of irony occurs when the audience or reader possesses crucial information about a situation that the characters on stage or in the story are completely unaware of?",
+          "options": [
+            "Verbal irony",
+            "Situational irony",
+            "Dramatic irony",
+            "Cosmic irony"
+          ],
+          "correctAnswer": "Dramatic irony",
+          "Help": "Dramatic irony creates suspense and engagement by giving the audience superior knowledge.",
+          "topic": "Literary Devices",
+          "difficulty": 2
+        },
+        {
+          "question": "Which rhetorical figure of speech involves the repetition of a word or phrase at the very ends of consecutive clauses or sentences?",
+          "options": [
+            "Polysyndeton",
+            "Epistrophe",
+            "Tautology",
+            "Chiasmus"
+          ],
+          "correctAnswer": "Epistrophe",
+          "Help": "Epistrophe repeats words at the ends of successive lines or clauses, whereas anaphora repeats them at the beginning.",
+          "topic": "Rhetorical devices",
+          "difficulty": 2
+        }
+      ]
+    }
+  ],
+  "displayName": "Acalympics: Language Arts"
+}

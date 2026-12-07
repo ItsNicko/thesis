@@ -1,4 +1,3 @@
-
 {
   "testName": "Advanced Accounting Competitive Event",
   "topics": [
@@ -6,81 +5,88 @@
       "topic": "A. Financial Statements",
       "questions": [
         {
-          "question": "Which financial statement reports an entity's financial position at a specific point in time?",
+          "question": "A company's Balance Sheet shows total assets of $850,000 and total liabilities of $320,000. If the Income Statement reports net income of $95,000 for the period and no dividends were declared, what is the ending equity balance?",
           "options": [
-            "Income Statement",
-            "Statement of Cash Flows",
-            "Balance Sheet",
-            "Statement of Retained Earnings"
+            "$435,000",
+            "$530,000",
+            "$625,000",
+            "$720,000"
           ],
-          "correctAnswer": "Balance Sheet",
-          "Help": "Contribution Margin Ratio = ($500,000 - $300,000) / $500,000 = 0.40. Required Sales = (Fixed Costs + Target Net Income) / Contribution Margin Ratio = ($150,000 + $100,000) / 0.40 = $250,000 / 0.40 = $625,000."
+          "correctAnswer": "$625,000",
+          "Help": "Beginning equity = Assets - Liabilities = $850,000 - $320,000 = $530,000. Ending equity = Beginning equity + Net income = $530,000 + $95,000 = $625,000.",
+          "difficulty": 2
         },
         {
-          "question": "What is the breakeven point in sales dollars?",
+          "question": "A product sells for $45 per unit with variable costs of $27 per unit. Fixed costs are $108,000. At what sales revenue level does the company break even?",
           "options": [
-            "The point where total revenue equals total fixed costs.",
-            "The point where total sales revenue equals total expenses (fixed and variable).",
-            "The point where contribution margin equals net income.",
-            "The point where variable costs equal fixed costs."
+            "$180,000",
+            "$225,000",
+            "$270,000",
+            "$315,000"
           ],
-          "correctAnswer": "The point where total sales revenue equals total expenses (fixed and variable).",
-          "Help": "At the breakeven point, the company has neither profit nor loss; total revenues exactly cover total costs."
+          "correctAnswer": "$270,000",
+          "Help": "Contribution margin ratio = ($45 - $27) / $45 = 0.40. Breakeven sales = Fixed costs / CM ratio = $108,000 / 0.40 = $270,000.",
+          "difficulty": 2
         },
         {
-          "question": "A business offers terms of 3/10, n/30. If a customer makes a $2,000 purchase, how much should they pay if they pay on the 8th day?",
+          "question": "Terms of 2/10, n/30 are offered on a $5,000 sale. The buyer returns $800 of goods on day 5 and pays the net amount on day 9. How much cash does the seller receive?",
           "options": [
-            "$2,000",
-            "$1,940",
-            "$1,970",
-            "$1,800"
+            "$4,116",
+            "$4,200",
+            "$4,120",
+            "$4,080"
           ],
-          "correctAnswer": "$1,940",
-          "Help": "The terms 3/10, n/30 mean a 3% discount if paid within 10 days. Discount = $2,000 * 0.03 = $60. Amount due = $2,000 - $60 = $1,940."
+          "correctAnswer": "$4,116",
+          "Help": "Net purchase after return = $5,000 - $800 = $4,200. Discount = 2% of $4,200 = $84. Cash received = $4,200 - $84 = $4,116.",
+          "difficulty": 3
         },
         {
-          "question": "How does an increase in sales volume, assuming all other factors remain constant, typically affect net income?",
+          "question": "A company has fixed costs of $200,000 and a contribution margin ratio of 40%. If sales increase by $150,000, by how much will net income increase, assuming the tax rate is 25%?",
           "options": [
-            "Net income decreases due to higher variable costs.",
-            "Net income remains unchanged if fixed costs are high.",
-            "Net income increases because contribution margin rises without a proportional increase in fixed costs.",
-            "Net income decreases due to increased administrative burden."
+            "$37,500",
+            "$45,000",
+            "$60,000",
+            "$90,000"
           ],
-          "correctAnswer": "Net income increases because contribution margin rises without a proportional increase in fixed costs.",
-          "Help": "With fixed costs remaining constant, each additional unit sold contributes to covering fixed costs and then to profit."
+          "correctAnswer": "$45,000",
+          "Help": "Incremental contribution margin = $150,000 × 40% = $60,000. After-tax increase = $60,000 × (1 - 0.25) = $45,000.",
+          "difficulty": 3
         },
         {
-          "question": "The total cost of goods sold for a merchandising business includes:",
+          "question": "Beginning inventory was $42,000. Net purchases during the period totaled $185,000. A physical count reveals ending inventory of $38,500, but $3,000 of goods on consignment were incorrectly included in the count. What is the correct cost of goods sold?",
           "options": [
-            "Beginning Inventory + Net Purchases + Ending Inventory",
-            "Beginning Inventory + Net Purchases - Ending Inventory",
-            "Sales Revenue - Gross Profit",
-            "Operating Expenses + Net Sales"
+            "$185,500",
+            "$188,500",
+            "$191,500",
+            "$194,500"
           ],
-          "correctAnswer": "Beginning Inventory + Net Purchases - Ending Inventory",
-          "Help": "This formula calculates the cost of inventory that was sold during a specific period."
+          "correctAnswer": "$191,500",
+          "Help": "Correct ending inventory = $38,500 - $3,000 = $35,500. COGS = $42,000 + $185,000 - $35,500 = $191,500.",
+          "difficulty": 3
         },
         {
-          "question": "A credit memorandum issued by a seller indicates:",
+          "question": "A seller issues a credit memorandum for $1,200 due to a sales allowance. The buyer had previously paid 40% of the original invoice within the discount period, earning a 2% cash discount. What is the net effect on the seller's accounts receivable?",
           "options": [
-            "An increase in the seller's accounts receivable.",
-            "A reduction in the customer's account due to returned goods or an allowance.",
-            "A cash receipt from the customer.",
-            "An increase in the seller's sales revenue."
+            "Decrease of $1,176",
+            "Decrease of $1,200",
+            "Decrease of $720",
+            "Decrease of $480"
           ],
-          "correctAnswer": "A reduction in the customer's account due to returned goods or an allowance.",
-          "Help": "A credit memorandum informs the customer that the seller has credited (reduced) the customer's account receivable, usually for sales returns or allowances."
+          "correctAnswer": "Decrease of $1,200",
+          "Help": "A credit memorandum reduces the buyer's obligation by the full $1,200 regardless of prior partial payments or discounts taken. The allowance is applied to the remaining balance.",
+          "difficulty": 2
         },
         {
-          "question": "An example of a variable cost in the context of sales is:",
+          "question": "A sales compensation plan pays a base salary of $3,000 per month plus $15 per unit sold. In March, 2,400 units were sold. In April, 3,100 units were sold. Using the high-low method, what is the variable cost per unit and the fixed cost per month?",
           "options": [
-            "Annual rent for the sales department office.",
-            "Salary of the sales manager.",
-            "Sales commissions paid per unit sold.",
-            "Depreciation of sales equipment."
+            "$15 per unit; $3,000 fixed",
+            "$12 per unit; $3,000 fixed",
+            "$15 per unit; $6,000 fixed",
+            "$18 per unit; $3,000 fixed"
           ],
-          "correctAnswer": "Sales commissions paid per unit sold.",
-          "Help": "Sales commissions directly vary with the number of units sold, making them a variable cost."
+          "correctAnswer": "$15 per unit; $3,000 fixed",
+          "Help": "High-low: ($49,500 - $39,000) / (3,100 - 2,400) = $10,500 / 700 = $15/unit. Fixed = $39,000 - ($15 × 2,400) = $3,000.",
+          "difficulty": 3
         }
       ]
     }

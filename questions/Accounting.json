@@ -1,4 +1,3 @@
-
 {
   "testName": "Accounting Competitive Exam",
   "topics": [
@@ -6,48 +5,52 @@
       "topic": "Journalizing",
       "questions": [
         {
-          "question": "Which of the following describes the primary purpose of a multi-column journal?",
+          "question": "A merchandising business uses a multi-column journal with separate columns for sales, cash receipts, purchases, and cash payments. What is the main advantage of this design over a single two-column general journal?",
           "options": [
-            "To simplify the calculation of financial ratios.",
-            "To record all daily transactions in one place, categorized for efficiency.",
-            "To solely track cash transactions within a business.",
-            "To prepare the final financial statements directly."
+            "It eliminates the need to post to the general ledger.",
+            "It groups similar transactions so they can be posted in total rather than one at a time.",
+            "It allows the business to skip recording debits and credits for each transaction.",
+            "It automatically calculates the company's net income for the period."
           ],
-          "correctAnswer": "To record all daily transactions in one place, categorized for efficiency.",
-          "Help": "Multi-column journals streamline the recording process by organizing similar types of transactions in dedicated columns, making posting more efficient."
+          "correctAnswer": "It groups similar transactions so they can be posted in total rather than one at a time.",
+          "Help": "A multi-column journal keeps similar transactions together, so their column totals can be posted to the ledger in one step instead of posting each entry individually.",
+          "difficulty": 2
         },
         {
-          "question": "A business receives cash from a customer for services previously rendered on credit. Which journal entry is appropriate?",
+          "question": "A company had previously recorded a credit sale to a customer. The customer now pays the full amount in cash. Which entry records the collection, and what is the effect on total assets?",
           "options": [
-            "Debit Cash, Credit Service Revenue",
-            "Debit Accounts Receivable, Credit Cash",
-            "Debit Cash, Credit Accounts Receivable",
-            "Debit Service Revenue, Credit Cash"
+            "Debit Cash, Credit Accounts Receivable; total assets stay the same.",
+            "Debit Cash, Credit Service Revenue; total assets increase.",
+            "Debit Accounts Receivable, Credit Cash; total assets decrease.",
+            "Debit Service Revenue, Credit Cash; total assets decrease."
           ],
-          "correctAnswer": "Debit Cash, Credit Accounts Receivable",
-          "Help": "When cash is received for a prior credit sale, Cash (an asset) increases, and Accounts Receivable (an asset) decreases. Assets increase with debits and decrease with credits."
+          "correctAnswer": "Debit Cash, Credit Accounts Receivable; total assets stay the same.",
+          "Help": "Collecting a prior credit sale debits Cash (up) and credits Accounts Receivable (down) by the same amount, so total assets are unchanged and revenue is not recorded again.",
+          "difficulty": 3
         },
         {
-          "question": "Which type of entry is typically made at the end of an accounting period to allocate revenues and expenses to the period in which they were incurred?",
+          "question": "A company pays for a 12-month insurance policy on January 1. On January 31, what type of entry is needed to reflect the coverage already used, and which account is credited?",
           "options": [
-            "Opening entry",
-            "Reversing entry",
-            "Adjusting entry",
-            "Correcting entry"
+            "Adjusting entry; Prepaid Insurance is credited.",
+            "Closing entry; Insurance Expense is debited.",
+            "Reversing entry; Prepaid Insurance is debited.",
+            "Correcting entry; Cash is credited."
           ],
-          "correctAnswer": "Adjusting entry",
-          "Help": "Adjusting entries are crucial for adhering to the accrual basis of accounting, ensuring that revenues and expenses are recognized in the correct accounting period."
+          "correctAnswer": "Adjusting entry; Prepaid Insurance is credited.",
+          "Help": "The used portion of prepaid insurance is recognized with an adjusting entry: debit Insurance Expense and credit Prepaid Insurance.",
+          "difficulty": 3
         },
         {
-          "question": "The process of transferring temporary account balances to a permanent account at the end of an accounting period is known as:",
+          "question": "After a year's revenues and expenses are recorded, an accountant moves their balances into a permanent equity account so the temporary accounts start the next year at zero. What is this process called, and where are the balances transferred?",
           "options": [
-            "Reconciliation",
-            "Amortization",
-            "Depreciation",
-            "Closing entries"
+            "Closing entries; transferred to Retained Earnings (or Owner's Capital).",
+            "Adjusting entries; transferred to Cash.",
+            "Reversing entries; transferred to Accounts Payable.",
+            "Correcting entries; transferred to Sales Revenue."
           ],
-          "correctAnswer": "Closing entries",
-          "Help": "Closing entries zero out the balances of temporary accounts (revenues, expenses, dividends/drawing) and transfer them to retained earnings or owner's capital, preparing them for the next accounting period."
+          "correctAnswer": "Closing entries; transferred to Retained Earnings (or Owner's Capital).",
+          "Help": "Closing entries zero out temporary accounts and transfer their net effect to a permanent equity account such as Retained Earnings or Owner's Capital.",
+          "difficulty": 3
         }
       ]
     },
@@ -55,48 +58,52 @@
       "topic": "Account Classification",
       "questions": [
         {
-          "question": "Which of the following is considered a current asset?",
+          "question": "A balance sheet lists land, equipment, accounts payable, and inventory. Which item is a current asset, and why?",
           "options": [
-            "Land",
-            "Equipment",
-            "Accounts Payable",
-            "Inventory"
+            "Inventory, because it is expected to be sold or used up within one operating cycle.",
+            "Land, because the company owns it.",
+            "Equipment, because it is used in operations.",
+            "Accounts Payable, because it will be settled within the year."
           ],
-          "correctAnswer": "Inventory",
-          "Help": "Current assets are assets that are expected to be converted into cash or used up within one year or one operating cycle, whichever is longer. Inventory fits this description."
+          "correctAnswer": "Inventory, because it is expected to be sold or used up within one operating cycle.",
+          "Help": "Current assets are converted to cash or used within one year or one operating cycle; inventory fits this, while land and equipment are long-term and accounts payable is a liability.",
+          "difficulty": 3
         },
         {
-          "question": "A company has a bank loan due in 18 months. How would this loan typically be classified on the balance sheet?",
+          "question": "A company has a bank loan due in 18 months and a note payable due in 6 months. How should each be classified on the balance sheet?",
           "options": [
-            "Current Liability",
-            "Current Asset",
-            "Long-Term Liability",
-            "Owner's Equity"
+            "The 18-month loan as long-term liability and the 6-month note as current liability.",
+            "Both as current liabilities.",
+            "Both as long-term liabilities.",
+            "The 18-month loan as current liability and the 6-month note as long-term liability."
           ],
-          "correctAnswer": "Long-Term Liability",
-          "Help": "Long-term liabilities are obligations that are not expected to be paid within one year or one operating cycle, whichever is longer. A loan due in 18 months falls into this category."
+          "correctAnswer": "The 18-month loan as long-term liability and the 6-month note as current liability.",
+          "Help": "Obligations due within one year (the 6-month note) are current liabilities; those due beyond one year (the 18-month loan) are long-term liabilities.",
+          "difficulty": 3
         },
         {
-          "question": "Which of the following accounts represents owner's equity?",
+          "question": "A corporation's equity section includes contributed capital and one other account that accumulates profits not paid out as dividends. Which account is it, and what type of account is it?",
           "options": [
-            "Salaries Expense",
-            "Accounts Receivable",
-            "Retained Earnings",
-            "Unearned Revenue"
+            "Retained Earnings; an equity account.",
+            "Dividends; a contra-equity account.",
+            "Unearned Revenue; a liability account.",
+            "Common Stock; an asset account."
           ],
-          "correctAnswer": "Retained Earnings",
-          "Help": "Retained Earnings is a component of owner's equity for a corporation, representing the accumulated net income that has not been distributed to shareholders as dividends."
+          "correctAnswer": "Retained Earnings; an equity account.",
+          "Help": "Retained Earnings is the equity account that accumulates undistributed profits; dividends are temporary and not on the balance sheet, unearned revenue is a liability, and common stock is equity (not an asset).",
+          "difficulty": 3
         },
         {
-          "question": "What is the primary purpose of a Chart of Accounts?",
+          "question": "A company assigns each account a unique number and groups them by type (assets, liabilities, equity, revenues, expenses). What is this organized list called, and what is its main purpose?",
           "options": [
-            "To list all individual transactions in chronological order.",
-            "To provide a systematic listing of all accounts used by a business.",
-            "To summarize the financial performance over a period.",
-            "To determine the net worth of a company at a specific point in time."
+            "Chart of Accounts; to systematically list every account the business uses.",
+            "General Ledger; to record transactions chronologically.",
+            "Journal; to list accounts in order of transaction date.",
+            "Trial Balance; to list accounts with their current balances."
           ],
-          "correctAnswer": "To provide a systematic listing of all accounts used by a business.",
-          "Help": "The Chart of Accounts is an organized list of all the accounts a company uses, typically arranged by asset, liability, equity, revenue, and expense, each with a unique number."
+          "correctAnswer": "Chart of Accounts; to systematically list every account the business uses.",
+          "Help": "The Chart of Accounts is the organized, numbered list of all accounts a business uses, grouped by type; the other choices describe different records.",
+          "difficulty": 3
         }
       ]
     },
@@ -104,279 +111,304 @@
       "topic": "Terminology, Concepts, and Practices",
       "questions": [
         {
-          "question": "Which of the following is the correct accounting equation?",
+          "question": "A student rearranged the fundamental accounting relationship three different ways. Which rearrangement is valid, and what does it tell us about how assets are financed?",
           "options": [
-            "Assets = Liabilities - Owner's Equity",
-            "Liabilities = Assets + Owner's Equity",
-            "Owner's Equity = Assets + Liabilities",
-            "Assets = Liabilities + Owner's Equity"
+            "Assets = Liabilities + Owner's Equity; assets are financed by creditors and owners.",
+            "Assets = Liabilities - Owner's Equity; assets exceed financing.",
+            "Owner's Equity = Assets + Liabilities; equity equals total financing.",
+            "Liabilities = Assets + Owner's Equity; liabilities fund everything."
           ],
-          "correctAnswer": "Assets = Liabilities + Owner's Equity",
-          "Help": "The accounting equation represents the fundamental principle of double-entry bookkeeping, showing that a company's assets are financed by either debt (liabilities) or owner's capital (owner's equity)."
+          "correctAnswer": "Assets = Liabilities + Owner's Equity; assets are financed by creditors and owners.",
+          "Help": "The accounting equation is Assets = Liabilities + Owner's Equity, showing that assets are funded by creditors (liabilities) and owners (equity).",
+          "difficulty": 3
         },
         {
-          "question": "Which concept dictates that business transactions should be recorded using objective evidence?",
+          "question": "Two accountants disagree on how to value a piece of equipment. One wants to use the owner's personal estimate; the other insists on the amount shown on the original purchase invoice. Which concept supports the second accountant?",
           "options": [
-            "Materiality principle",
-            "Cost principle",
             "Objectivity principle",
-            "Going concern principle"
+            "Matching principle",
+            "Full disclosure principle",
+            "Materiality principle"
           ],
           "correctAnswer": "Objectivity principle",
-          "Help": "The objectivity principle states that accounting records and statements should be based on reliable and verifiable data, typically supported by source documents."
+          "Help": "The objectivity principle requires records to be based on reliable, verifiable evidence such as an invoice, not on personal estimates.",
+          "difficulty": 3
         },
         {
-          "question": "What is the primary purpose of Generally Accepted Accounting Principles (GAAP)?",
+          "question": "An investor compares the financial statements of two companies in different industries. Which framework makes that comparison meaningful, and what does it provide?",
           "options": [
-            "To maximize a company's taxable income.",
-            "To provide a uniform set of rules for financial reporting.",
-            "To dictate the specific software to be used for accounting.",
-            "To ensure all companies earn a profit."
+            "GAAP; a uniform set of rules that makes statements comparable.",
+            "GAAP; a set of tax rules that minimizes taxable income.",
+            "GAAP; a law that guarantees every company earns a profit.",
+            "GAAP; a software standard for accounting systems."
           ],
-          "correctAnswer": "To provide a uniform set of rules for financial reporting.",
-          "Help": "GAAP provides a common framework for financial reporting, ensuring comparability and transparency across different companies for investors and creditors."
+          "correctAnswer": "GAAP; a uniform set of rules that makes statements comparable.",
+          "Help": "GAAP provides a common framework so financial statements are prepared consistently and can be compared across companies.",
+          "difficulty": 2
         },
         {
-          "question": "The practice of recording expenses when they are incurred, regardless of when cash is paid, is known as:",
+          "question": "A company records a utility expense in December even though it will pay the bill in January, and it records December revenue for work done but not yet collected. Which basis of accounting is being used?",
           "options": [
-            "Cash basis accounting",
             "Accrual basis accounting",
+            "Cash basis accounting",
             "Tax basis accounting",
             "Fund basis accounting"
           ],
           "correctAnswer": "Accrual basis accounting",
-          "Help": "Accrual basis accounting recognizes revenues when earned and expenses when incurred, providing a more accurate picture of a company's financial performance than the cash basis."
+          "Help": "Accrual accounting recognizes revenues when earned and expenses when incurred, regardless of when cash changes hands.",
+          "difficulty": 3
         },
         {
-          "question": "Which of the following would cause Owner's Equity to increase?",
+          "question": "A business owner wants to increase owner's equity without contributing more capital. Which action would do it?",
           "options": [
-            "Payment of an expense",
-            "Withdrawals by the owner",
-            "Earning of revenue",
-            "Purchase of equipment on credit"
+            "Earning revenue for services provided",
+            "Paying off a supplier",
+            "Withdrawing cash for personal use",
+            "Purchasing equipment on credit"
           ],
-          "correctAnswer": "Earning of revenue",
-          "Help": "Revenues increase net income, which in turn increases owner's equity. Expenses and withdrawals decrease owner's equity."
+          "correctAnswer": "Earning revenue for services provided",
+          "Help": "Revenue increases net income, which raises owner's equity; the other actions either reduce equity or leave it unchanged.",
+          "difficulty": 3
         },
         {
-          "question": "A debit to an expense account will have what effect?",
+          "question": "What happens to an expense account when it is debited, and what is its normal balance?",
           "options": [
-            "Decrease the expense",
-            "Increase the expense",
-            "Decrease a liability",
-            "Increase an asset"
+            "The expense increases; its normal balance is a debit.",
+            "The expense decreases; its normal balance is a credit.",
+            "The expense increases; its normal balance is a credit.",
+            "The expense decreases; its normal balance is a debit."
           ],
-          "correctAnswer": "Increase the expense",
-          "Help": "Expense accounts normally have debit balances. To increase an expense, a debit is required."
+          "correctAnswer": "The expense increases; its normal balance is a debit.",
+          "Help": "Expense accounts increase with debits and normally carry debit balances.",
+          "difficulty": 3
         },
         {
-          "question": "Which of the following accounts typically has a credit balance?",
+          "question": "Which account normally carries a credit balance?",
           "options": [
-            "Cash",
-            "Accounts Receivable",
             "Sales Revenue",
-            "Rent Expense"
+            "Cash",
+            "Rent Expense",
+            "Accounts Receivable"
           ],
           "correctAnswer": "Sales Revenue",
-          "Help": "Revenue accounts normally increase with a credit. Assets and expenses normally increase with a debit."
+          "Help": "Revenue accounts increase with credits and normally have credit balances; assets and expenses normally have debit balances.",
+          "difficulty": 2
         },
         {
-          "question": "What is the first step in the accounting cycle?",
+          "question": "In the accounting cycle, a transaction is examined to determine which accounts are affected before any recording occurs. What is this first step called, and what comes immediately after it?",
           "options": [
-            "Post to ledgers",
-            "Prepare a trial balance",
-            "Analyze business transactions",
-            "Journalize transactions"
+            "Analyze business transactions; then journalize.",
+            "Journalize transactions; then post to ledgers.",
+            "Post to ledgers; then prepare a trial balance.",
+            "Prepare a trial balance; then record adjustments."
           ],
-          "correctAnswer": "Analyze business transactions",
-          "Help": "Before recording, transactions must be analyzed to determine their impact on the accounting equation and which accounts are affected."
+          "correctAnswer": "Analyze business transactions; then journalize.",
+          "Help": "The cycle begins with analyzing transactions, followed by journalizing them in the journal.",
+          "difficulty": 3
         },
         {
-          "question": "The final step in the accounting cycle, after preparing post-closing trial balance, is often considered to be:",
+          "question": "After the post-closing trial balance is prepared, some companies take one more optional step to make next period's entries easier. What is it, and why is it optional?",
           "options": [
-            "Journalize adjusting entries",
-            "Prepare financial statements",
-            "Analyze business transactions",
-            "Reverse certain adjusting entries (optional)"
+            "Reversing certain adjusting entries; optional because it only simplifies next period's recording.",
+            "Journalize adjusting entries; required to balance the books.",
+            "Prepare financial statements; required before closing.",
+            "Analyze business transactions; required to start the cycle."
           ],
-          "correctAnswer": "Reverse certain adjusting entries (optional)",
-          "Help": "While optional, reversing entries are sometimes used to simplify the recording of transactions in the next accounting period, especially for accruals."
+          "correctAnswer": "Reversing certain adjusting entries; optional because it only simplifies next period's recording.",
+          "Help": "Reversing entries are an optional final step that simplify recording in the next period, especially for accruals.",
+          "difficulty": 3
         },
         {
-          "question": "What does the term 'asset' refer to in accounting?",
+          "question": "Which description best fits an asset, and which of the following is an example?",
           "options": [
-            "Amounts owed by the business to creditors.",
-            "Future economic benefits controlled by the business.",
-            "The owner's investment in the business.",
-            "Costs incurred in generating revenue."
+            "A future economic benefit controlled by the business; equipment.",
+            "An amount owed to creditors; a bank loan.",
+            "The owner's investment; contributed capital.",
+            "A cost incurred to earn revenue; wages paid."
           ],
-          "correctAnswer": "Future economic benefits controlled by the business.",
-          "Help": "Assets are resources owned or controlled by a company that have economic value and are expected to provide a future benefit."
+          "correctAnswer": "A future economic benefit controlled by the business; equipment.",
+          "Help": "An asset is a controlled future economic benefit; equipment is an asset, while the other pairs describe liabilities, equity, and expenses.",
+          "difficulty": 3
         },
         {
-          "question": "Which term describes an obligation of a business to transfer assets or provide services to other entities in the future?",
+          "question": "A company owes a supplier $5,000 due next month. How is this obligation classified, and on which statement does it appear?",
           "options": [
-            "Equity",
-            "Revenue",
-            "Liability",
-            "Expense"
+            "A liability; on the balance sheet.",
+            "An expense; on the income statement.",
+            "A revenue; on the income statement.",
+            "Owner's equity; on the balance sheet."
           ],
-          "correctAnswer": "Liability",
-          "Help": "Liabilities represent debts or obligations that arise during the course of business operations, which are settled through the transfer of economic benefits."
+          "correctAnswer": "A liability; on the balance sheet.",
+          "Help": "An obligation to transfer assets in the future is a liability, reported on the balance sheet.",
+          "difficulty": 3
         },
         {
-          "question": "What is 'Accounts Payable'?",
+          "question": "A business buys inventory on credit and has not yet paid the supplier. Which account records the amount still owed for that purchase?",
           "options": [
-            "Money owed to the business by its customers.",
-            "Money the business owes to its suppliers for purchases on credit.",
-            "The total amount of cash the business has on hand.",
-            "The owner's initial investment in the business."
+            "Accounts Payable; a current liability.",
+            "Accounts Receivable; a current asset.",
+            "Cash; an asset.",
+            "Sales Revenue; a revenue account."
           ],
-          "correctAnswer": "Money the business owes to its suppliers for purchases on credit.",
-          "Help": "Accounts Payable is a current liability representing short-term obligations to suppliers for goods or services purchased on credit."
+          "correctAnswer": "Accounts Payable; a current liability.",
+          "Help": "The unpaid amount owed to a supplier is Accounts Payable, a current liability.",
+          "difficulty": 3
         },
         {
-          "question": "The owner's claim on the assets of the business is known as:",
+          "question": "A business has assets of $90,000 and liabilities of $30,000. What is the owner's claim called, and what is its amount?",
           "options": [
-            "Retained earnings",
-            "Dividends",
-            "Owner's Equity",
-            "Accounts Payable"
+            "Owner's Equity; $60,000.",
+            "Retained Earnings; $90,000.",
+            "Owner's Equity; $120,000.",
+            "Accounts Payable; $30,000."
           ],
-          "correctAnswer": "Owner's Equity",
-          "Help": "Owner's equity (or capital) represents the residual claim on the assets of a business after deducting liabilities."
+          "correctAnswer": "Owner's Equity; $60,000.",
+          "Help": "Owner's equity is assets minus liabilities: $90,000 - $30,000 = $60,000.",
+          "difficulty": 3
         },
         {
-          "question": "Which of the following is an example of an 'expense'?",
+          "question": "Which item represents a cost incurred in the process of earning revenue?",
           "options": [
+            "Payment for utilities used during the month",
             "Cash received from customers",
-            "Sale of land",
-            "Payment for utilities",
-            "Investment by the owner"
+            "Proceeds from selling land",
+            "The owner's investment of cash"
           ],
-          "correctAnswer": "Payment for utilities",
-          "Help": "Expenses are the costs incurred in the process of earning revenue. Utility payments are a common operating expense."
+          "correctAnswer": "Payment for utilities used during the month",
+          "Help": "Utilities used are an operating expense; the others are revenue, a gain, or an owner investment.",
+          "difficulty": 2
         },
         {
-          "question": "What is the term for the economic benefit earned by providing goods or services to customers?",
+          "question": "A company earns an economic benefit by providing services to customers. What is this inflow called, and on which statement is it reported?",
           "options": [
-            "Asset",
-            "Liability",
-            "Revenue",
-            "Equity"
+            "Revenue; income statement.",
+            "Asset; balance sheet.",
+            "Liability; balance sheet.",
+            "Equity; balance sheet."
           ],
-          "correctAnswer": "Revenue",
-          "Help": "Revenue is the income that a business has from its normal business activities, usually from the sale of goods and services to customers."
+          "correctAnswer": "Revenue; income statement.",
+          "Help": "Revenue is the inflow from providing goods or services and is reported on the income statement.",
+          "difficulty": 3
         },
         {
-          "question": "Double-entry accounting means that every transaction:",
+          "question": "In a double-entry system, a transaction that affects three accounts still must satisfy one rule. What is it?",
           "options": [
-            "Affects only two accounts.",
-            "Is recorded twice, once in a journal and once in a ledger.",
-            "Affects at least two accounts with equal debits and credits.",
-            "Is approved by two different managers."
+            "Total debits equal total credits.",
+            "Exactly two accounts are affected.",
+            "It is recorded twice in the journal.",
+            "It is approved by two managers."
           ],
-          "correctAnswer": "Affects at least two accounts with equal debits and credits.",
-          "Help": "The core principle of double-entry accounting is that for every transaction, the total debits must equal the total credits, maintaining the balance of the accounting equation."
+          "correctAnswer": "Total debits equal total credits.",
+          "Help": "Double-entry requires total debits to equal total credits, no matter how many accounts are affected.",
+          "difficulty": 3
         },
         {
-          "question": "When an asset is purchased on credit, the accounting equation is affected as follows:",
+          "question": "A company buys supplies on credit. Which two parts of the accounting equation change, and in what direction?",
           "options": [
-            "Assets increase, Liabilities decrease",
-            "Assets increase, Owner's Equity increases",
-            "Assets increase, Liabilities increase",
-            "Assets decrease, Liabilities decrease"
+            "Assets increase and liabilities increase.",
+            "Assets increase and owner's equity increases.",
+            "Assets decrease and liabilities decrease.",
+            "Assets increase and liabilities decrease."
           ],
-          "correctAnswer": "Assets increase, Liabilities increase",
-          "Help": "Purchasing an asset increases the asset side of the equation. Since it's on credit, a liability (Accounts Payable) also increases, keeping the equation balanced."
+          "correctAnswer": "Assets increase and liabilities increase.",
+          "Help": "Supplies (an asset) increase, and Accounts Payable (a liability) increases, keeping the equation balanced.",
+          "difficulty": 2
         },
         {
-          "question": "What is the primary role of accounting in the economy?",
+          "question": "Why do investors, creditors, and managers all rely on a company's accounting information?",
           "options": [
-            "To manage government budgets exclusively.",
-            "To provide financial information for decision-making.",
-            "To directly control market prices.",
-            "To solely prepare tax returns."
+            "To make informed economic decisions.",
+            "To control market prices.",
+            "To manage government budgets.",
+            "To prepare tax returns only."
           ],
-          "correctAnswer": "To provide financial information for decision-making.",
-          "Help": "Accounting serves as the language of business, providing vital financial information that helps various stakeholders (investors, creditors, managers) make informed economic decisions."
+          "correctAnswer": "To make informed economic decisions.",
+          "Help": "Accounting provides financial information that helps stakeholders make informed decisions.",
+          "difficulty": 2
         },
         {
-          "question": "Which type of financial statement presents a company's financial position at a specific point in time?",
+          "question": "An investor wants to know what a company owns and owes on December 31 of a single year. Which statement should she examine, and what does it show?",
           "options": [
-            "Income Statement",
-            "Statement of Cash Flows",
-            "Statement of Owner's Equity",
-            "Balance Sheet"
+            "Balance Sheet; assets, liabilities, and owner's equity at that date.",
+            "Income Statement; revenues and expenses for the year.",
+            "Statement of Cash Flows; cash inflows and outflows.",
+            "Statement of Owner's Equity; changes in capital."
           ],
-          "correctAnswer": "Balance Sheet",
-          "Help": "The Balance Sheet provides a snapshot of a company's assets, liabilities, and owner's equity as of a particular date."
+          "correctAnswer": "Balance Sheet; assets, liabilities, and owner's equity at that date.",
+          "Help": "The balance sheet is a snapshot at a single date showing assets, liabilities, and equity.",
+          "difficulty": 3
         },
         {
-          "question": "How does the Income Statement primarily differ from the Balance Sheet?",
+          "question": "One financial statement covers a period of time while the other is a snapshot at a single date. Which pairing is correct?",
           "options": [
-            "The Income Statement reports assets, while the Balance Sheet reports expenses.",
-            "The Income Statement covers a period of time, while the Balance Sheet is for a specific date.",
-            "The Income Statement includes liabilities, while the Balance Sheet shows revenues.",
-            "The Income Statement always balances, while the Balance Sheet does not."
+            "Income Statement covers a period; Balance Sheet is at a date.",
+            "Income Statement at a date; Balance Sheet over a period.",
+            "Both cover a period of time.",
+            "Both are snapshots at a date."
           ],
-          "correctAnswer": "The Income Statement covers a period of time, while the Balance Sheet is for a specific date.",
-          "Help": "The Income Statement measures performance over a period (e.g., a month, quarter, year), while the Balance Sheet shows financial position at a single point in time."
+          "correctAnswer": "Income Statement covers a period; Balance Sheet is at a date.",
+          "Help": "The income statement covers a period; the balance sheet is a point-in-time snapshot.",
+          "difficulty": 3
         },
         {
-          "question": "Which financial statement shows how much profit or loss a company generated over a specific period?",
+          "question": "A manager wants to see whether the company made a profit or loss over the past quarter. Which statement reports this, and what is the final figure called?",
           "options": [
-            "Balance Sheet",
-            "Income Statement",
-            "Statement of Cash Flows",
-            "Statement of Retained Earnings"
+            "Income Statement; net income or net loss.",
+            "Balance Sheet; total assets.",
+            "Statement of Cash Flows; ending cash balance.",
+            "Statement of Owner's Equity; total equity."
           ],
-          "correctAnswer": "Income Statement",
-          "Help": "The Income Statement (also known as the Profit & Loss statement) summarizes a company's revenues, expenses, and net income or loss over a specific accounting period."
+          "correctAnswer": "Income Statement; net income or net loss.",
+          "Help": "The income statement shows profit or loss over a period, ending with net income or net loss.",
+          "difficulty": 3
         },
         {
-          "question": "Which of the following would be a reliable resource for information on current financial laws and regulations?",
+          "question": "A student needs the most authoritative, up-to-date source for current financial laws and regulations. Which should she use, and why?",
           "options": [
-            "Online forum discussions",
-            "Unofficial financial blogs",
-            "Government regulatory body websites (e.g., SEC, IRS)",
-            "Social media influencers"
+            "A government regulatory body website; it is official and current.",
+            "An online forum; it has many opinions.",
+            "A social media influencer; it is popular.",
+            "An unofficial blog; it is easy to read."
           ],
-          "correctAnswer": "Government regulatory body websites (e.g., SEC, IRS)",
-          "Help": "Official government websites and publications are the most authoritative and up-to-date sources for financial laws, regulations, and policies."
+          "correctAnswer": "A government regulatory body website; it is official and current.",
+          "Help": "Official government regulatory sites (e.g., SEC, IRS) are authoritative and current.",
+          "difficulty": 2
         },
         {
-          "question": "Maintaining knowledge of current financial laws and regulations is important for ensuring:",
+          "question": "Why must a business keep up with current financial laws and regulations?",
           "options": [
-            "Maximum profit margins.",
-            "Compliance in financial practices.",
-            "Faster transaction processing.",
-            "Lower employee wages."
+            "To remain compliant and avoid legal penalties.",
+            "To guarantee maximum profit.",
+            "To process transactions faster.",
+            "To lower employee wages."
           ],
-          "correctAnswer": "Compliance in financial practices.",
-          "Help": "Adherence to laws and regulations is critical to avoid legal penalties, maintain a good reputation, and ensure ethical financial operations."
+          "correctAnswer": "To remain compliant and avoid legal penalties.",
+          "Help": "Staying current ensures compliance and avoids penalties while maintaining ethical operations.",
+          "difficulty": 2
         },
         {
-          "question": "A debit is used to decrease which of the following accounts?",
+          "question": "Which of these accounts would be decreased by recording a debit?",
           "options": [
-            "Assets",
-            "Expenses",
             "Revenues",
+            "Cash",
+            "Rent Expense",
             "Dividends"
           ],
           "correctAnswer": "Revenues",
-          "Help": "Revenues normally have a credit balance and are increased by credits. Therefore, a debit would decrease a revenue account."
+          "Help": "Revenues have credit balances and are decreased by debits; assets, expenses, and dividends are increased by debits.",
+          "difficulty": 3
         },
         {
-          "question": "An increase in a liability account is recorded as a:",
+          "question": "A company borrows money, increasing a liability. Is the liability credited or debited, and what is the normal balance of a liability?",
           "options": [
-            "Debit",
-            "Credit",
-            "Journal entry",
-            "Posting"
+            "Credited; liabilities normally have credit balances.",
+            "Debited; liabilities normally have debit balances.",
+            "Credited; liabilities normally have debit balances.",
+            "Debited; liabilities normally have credit balances."
           ],
-          "correctAnswer": "Credit",
-          "Help": "Liabilities, like Owner's Equity and Revenues, are increased by credits and decreased by debits."
+          "correctAnswer": "Credited; liabilities normally have credit balances.",
+          "Help": "Liabilities increase with credits and normally carry credit balances.",
+          "difficulty": 3
         }
       ]
     },
@@ -384,15 +416,16 @@
       "topic": "Income Statement",
       "questions": [
         {
-          "question": "If a company has total revenues of $50,000 and total expenses of $35,000, what is the net income?",
+          "question": "A company has total revenues of $50,000 and total expenses of $62,000. What is the result, and how is it reported?",
           "options": [
-            "$85,000",
-            "$15,000",
-            "$35,000",
-            "$50,000"
+            "A net loss of $12,000.",
+            "A net income of $12,000.",
+            "A net loss of $112,000.",
+            "A net income of $112,000."
           ],
-          "correctAnswer": "$15,000",
-          "Help": "Net Income is calculated as Total Revenues minus Total Expenses. ($50,000 - $35,000 = $15,000)."
+          "correctAnswer": "A net loss of $12,000.",
+          "Help": "Expenses exceed revenues by $12,000 ($62,000 - $50,000), producing a net loss.",
+          "difficulty": 3
         },
         {
           "question": "Which of the following accounts would appear on an Income Statement?",
@@ -403,29 +436,34 @@
             "Cash"
           ],
           "correctAnswer": "Sales Revenue",
-          "Help": "The Income Statement reports revenues and expenses. Sales Revenue is a revenue account, while the others are Balance Sheet accounts."
+          "Help": "The Income Statement reports revenues and expenses. Sales Revenue is a revenue account, while the others are Balance Sheet accounts.",
+          "difficulty": 1,
+          "flagged": true,
+          "flag_reason": "Duplicate skill with Q46 (classifying accounts to the income statement); Q46 is the harder version and is kept."
         },
         {
-          "question": "A company performs services for a client and immediately receives cash. This transaction would directly affect which part of the Income Statement?",
+          "question": "A company completes a job and is paid in cash immediately. Which part of the income statement is affected, and what is the effect on net income?",
           "options": [
-            "Decrease in expenses",
-            "Increase in revenues",
-            "Decrease in net income",
-            "Increase in assets only"
+            "Revenues increase; net income increases.",
+            "Expenses decrease; net income increases.",
+            "Revenues increase; net income decreases.",
+            "Assets increase only; net income is unchanged."
           ],
-          "correctAnswer": "Increase in revenues",
-          "Help": "Performing services for cash immediately recognizes revenue, which increases the revenue section of the Income Statement."
+          "correctAnswer": "Revenues increase; net income increases.",
+          "Help": "Performing services for cash recognizes revenue, which raises net income.",
+          "difficulty": 3
         },
         {
-          "question": "Rent paid for the current month would be classified as a(n) ___________ on the Income Statement.",
+          "question": "A company pays rent for the current month's use of its store. On the income statement, this is classified as what, and what is its effect?",
           "options": [
-            "Asset",
-            "Liability",
-            "Revenue",
-            "Expense"
+            "An expense; it reduces net income.",
+            "An asset; it increases net income.",
+            "A liability; it has no effect.",
+            "A revenue; it increases net income."
           ],
-          "correctAnswer": "Expense",
-          "Help": "Rent paid for the use of property during the current period is an operating expense, which reduces net income."
+          "correctAnswer": "An expense; it reduces net income.",
+          "Help": "Rent for current use is an operating expense that reduces net income.",
+          "difficulty": 3
         },
         {
           "question": "The Income Statement reports a company's financial performance:",
@@ -436,7 +474,10 @@
             "Only for credit transactions."
           ],
           "correctAnswer": "Over a period of time.",
-          "Help": "The Income Statement summarizes revenues and expenses, leading to net income or loss, for a defined accounting period."
+          "Help": "The Income Statement summarizes revenues and expenses, leading to net income or loss, for a defined accounting period.",
+          "difficulty": 1,
+          "flagged": true,
+          "flag_reason": "Duplicate of Q28 (income statement covers a period vs. balance sheet at a date); Q28 is the harder version and is kept."
         },
         {
           "question": "Which of the following is a common subtotal found on a multi-step Income Statement?",
@@ -447,161 +488,178 @@
             "Owner's Equity"
           ],
           "correctAnswer": "Cost of Goods Sold",
-          "Help": "Cost of Goods Sold is deducted from Sales Revenue to arrive at Gross Profit, a key subtotal on the Income Statement for merchandising companies."
+          "Help": "Cost of Goods Sold is deducted from Sales Revenue to arrive at Gross Profit, a key subtotal on the Income Statement for merchandising companies.",
+          "difficulty": 1,
+          "flagged": true,
+          "flag_reason": "Cost of Goods Sold is a line item, not a subtotal (subtotals are Gross Profit and Operating Income); question wording is inaccurate, so left unchanged."
         },
         {
-          "question": "If a company sells goods for $10,000 and the cost of those goods was $6,000, what is the gross profit?",
+          "question": "A company sells goods for $10,000; those goods cost $6,000. What is the gross profit, and what is the gross profit percentage?",
           "options": [
-            "$4,000",
-            "$16,000",
-            "$10,000",
-            "$6,000"
+            "$4,000; 40%.",
+            "$4,000; 60%.",
+            "$16,000; 40%.",
+            "$6,000; 60%."
           ],
-          "correctAnswer": "$4,000",
-          "Help": "Gross Profit is calculated as Sales Revenue minus Cost of Goods Sold. ($10,000 - $6,000 = $4,000)."
+          "correctAnswer": "$4,000; 40%.",
+          "Help": "Gross profit = $10,000 - $6,000 = $4,000; $4,000 / $10,000 = 40%.",
+          "difficulty": 4
         },
         {
-          "question": "An increase in net income would generally lead to an increase in:",
+          "question": "A corporation earns net income. Which part of owner's equity increases as a result?",
           "options": [
-            "Total Liabilities",
-            "Owner's Equity",
-            "Accounts Payable",
-            "Notes Payable"
+            "Retained Earnings",
+            "Common Stock",
+            "Dividends Payable",
+            "Accounts Receivable"
           ],
-          "correctAnswer": "Owner's Equity",
-          "Help": "Net income increases retained earnings (for corporations) or owner's capital (for sole proprietorships/partnerships), which are components of owner's equity."
+          "correctAnswer": "Retained Earnings",
+          "Help": "Net income increases Retained Earnings, a component of owner's equity.",
+          "difficulty": 2
         },
         {
-          "question": "A business incurred $2,000 in advertising expenses but has not yet paid the bill. How does this affect the Income Statement?",
+          "question": "A business incurs $2,000 of advertising expense but has not paid the bill. Under accrual accounting, what is the effect on the income statement, and what happens on the balance sheet?",
           "options": [
-            "No effect until cash is paid.",
-            "Decreases net income by $2,000.",
-            "Increases revenue by $2,000.",
-            "Increases assets by $2,000."
+            "Net income decreases by $2,000; a liability increases.",
+            "No effect until paid; nothing changes.",
+            "Net income decreases; assets decrease.",
+            "Revenue increases by $2,000; equity increases."
           ],
-          "correctAnswer": "Decreases net income by $2,000.",
-          "Help": "Under accrual accounting, expenses are recognized when incurred, regardless of cash payment. This increases advertising expense and reduces net income."
+          "correctAnswer": "Net income decreases by $2,000; a liability increases.",
+          "Help": "The expense is recognized when incurred (lowering net income) and a liability (Accounts Payable) increases since cash has not been paid.",
+          "difficulty": 4
         },
         {
-          "question": "Which of the following is a characteristic of an Income Statement?",
+          "question": "What does the income statement primarily show, and over what period?",
           "options": [
-            "It lists all assets and liabilities.",
-            "It reflects the results of operations.",
-            "It only includes cash transactions.",
-            "It shows the balance of owner's drawings."
+            "The results of operations; over a period of time.",
+            "All assets and liabilities; at a point in time.",
+            "Only cash transactions; over a period.",
+            "Owner's drawings; at a point in time."
           ],
-          "correctAnswer": "It reflects the results of operations.",
-          "Help": "The Income Statement's primary role is to show how profitable a company's operations were over a specific period by matching revenues and expenses."
+          "correctAnswer": "The results of operations; over a period of time.",
+          "Help": "The income statement shows operating results (revenues and expenses) over a period.",
+          "difficulty": 3
         },
         {
-          "question": "A company sold merchandise for $500 on credit. The merchandise cost $300. What amount of revenue will be recognized on the Income Statement?",
+          "question": "A company sells merchandise for $500 on credit; the merchandise cost $300. How much revenue is recognized, and how much gross profit results?",
           "options": [
-            "$0",
-            "$200",
-            "$300",
-            "$500"
+            "Revenue $500; gross profit $200.",
+            "Revenue $500; gross profit $800.",
+            "Revenue $300; gross profit $0.",
+            "Revenue $200; gross profit $200."
           ],
-          "correctAnswer": "$500",
-          "Help": "Revenue is recognized at the selling price of the merchandise ($500) when earned, regardless of whether cash is received immediately."
+          "correctAnswer": "Revenue $500; gross profit $200.",
+          "Help": "Revenue is the selling price ($500); gross profit = $500 - $300 = $200.",
+          "difficulty": 4
         },
         {
-          "question": "If a company’s total revenues are $120,000 and its total expenses are $90,000, and it has owner withdrawals of $10,000, what is the net income?",
+          "question": "A company has revenues of $120,000, expenses of $90,000, and owner withdrawals of $10,000. What is net income, and what is ending owner's equity if beginning equity was $40,000?",
           "options": [
-            "$20,000",
-            "$30,000",
-            "$110,000",
-            "$10,000"
+            "Net income $30,000; ending equity $60,000.",
+            "Net income $30,000; ending equity $80,000.",
+            "Net income $40,000; ending equity $70,000.",
+            "Net income $20,000; ending equity $50,000."
           ],
-          "correctAnswer": "$30,000",
-          "Help": "Net income is Revenue minus Expenses. Owner withdrawals do not affect net income; they are a direct reduction of owner's equity. ($120,000 - $90,000 = $30,000)."
+          "correctAnswer": "Net income $30,000; ending equity $60,000.",
+          "Help": "Net income = $120,000 - $90,000 = $30,000 (withdrawals do not affect it). Ending equity = $40,000 + $30,000 - $10,000 = $60,000.",
+          "difficulty": 5
         },
         {
-          "question": "Which of these accounts would NOT appear on an Income Statement?",
+          "question": "Which account would NOT appear on the income statement, and where does it appear instead?",
           "options": [
-            "Rent Expense",
-            "Service Revenue",
-            "Utilities Expense",
-            "Dividends Payable"
+            "Dividends Payable; it appears on the balance sheet as a liability.",
+            "Rent Expense; it appears on the income statement.",
+            "Service Revenue; it appears on the income statement.",
+            "Utilities Expense; it appears on the income statement."
           ],
-          "correctAnswer": "Dividends Payable",
-          "Help": "Dividends Payable is a liability account and appears on the Balance Sheet. The other options are revenue or expense accounts."
+          "correctAnswer": "Dividends Payable; it appears on the balance sheet as a liability.",
+          "Help": "Dividends Payable is a liability on the balance sheet; the other three are income statement accounts.",
+          "difficulty": 2
         },
         {
-          "question": "The Income Statement is also commonly known as the:",
+          "question": "Which alternative name refers to the same statement that reports revenues, expenses, and net income for a period?",
           "options": [
+            "Profit and Loss Statement",
             "Statement of Financial Position",
             "Statement of Cash Flows",
-            "Profit and Loss Statement",
             "Statement of Owner's Equity"
           ],
           "correctAnswer": "Profit and Loss Statement",
-          "Help": "The Income Statement is often referred to as the P&L because it summarizes a company's profitability over a period."
+          "Help": "The income statement is also called the Profit and Loss Statement; the others are different statements.",
+          "difficulty": 2
         },
         {
-          "question": "When preparing an Income Statement, what calculation is performed after determining Gross Profit?",
+          "question": "On a multi-step income statement, after gross profit is calculated, what is the next computation, and what does it produce?",
           "options": [
-            "Add Owner's Capital",
-            "Subtract Operating Expenses",
-            "Add Total Assets",
-            "Subtract Liabilities"
+            "Subtract operating expenses; produces operating income.",
+            "Add owner's capital; produces total equity.",
+            "Subtract liabilities; produces net assets.",
+            "Add total assets; produces net income."
           ],
-          "correctAnswer": "Subtract Operating Expenses",
-          "Help": "After calculating Gross Profit (Sales Revenue - Cost of Goods Sold), operating expenses are deducted to arrive at Operating Income."
+          "correctAnswer": "Subtract operating expenses; produces operating income.",
+          "Help": "Gross profit minus operating expenses equals operating income.",
+          "difficulty": 3
         },
         {
-          "question": "A company has service revenue of $45,000, advertising expense of $5,000, and salaries expense of $15,000. What is the net income?",
+          "question": "A company has service revenue of $45,000, advertising expense of $5,000, and salaries expense of $15,000. What is net income, and what is the total of expenses?",
           "options": [
-            "$20,000",
-            "$25,000",
-            "$30,000",
-            "$45,000"
+            "Net income $25,000; total expenses $20,000.",
+            "Net income $25,000; total expenses $45,000.",
+            "Net income $30,000; total expenses $15,000.",
+            "Net income $20,000; total expenses $20,000."
           ],
-          "correctAnswer": "$25,000",
-          "Help": "Net Income = Service Revenue - Advertising Expense - Salaries Expense. ($45,000 - $5,000 - $15,000 = $25,000)."
+          "correctAnswer": "Net income $25,000; total expenses $20,000.",
+          "Help": "Total expenses = $5,000 + $15,000 = $20,000; net income = $45,000 - $20,000 = $25,000.",
+          "difficulty": 4
         },
         {
-          "question": "What information does the 'bottom line' of an Income Statement represent?",
+          "question": "The final figure at the bottom of the income statement is called the 'bottom line.' What does it represent, and how is it computed?",
           "options": [
-            "Total Assets",
-            "Net Income or Loss",
-            "Cash Balance",
-            "Total Liabilities"
+            "Net income or loss; total revenues minus total expenses.",
+            "Total assets; assets minus liabilities.",
+            "Cash balance; cash receipts minus payments.",
+            "Total liabilities; what the company owes."
           ],
-          "correctAnswer": "Net Income or Loss",
-          "Help": "The 'bottom line' refers to the net income or net loss, which is the final result of profitability after all revenues and expenses are accounted for."
+          "correctAnswer": "Net income or loss; total revenues minus total expenses.",
+          "Help": "The bottom line is net income or loss, computed as total revenues minus total expenses.",
+          "difficulty": 3
         },
         {
-          "question": "Which accounting principle primarily guides the recognition of revenue on the Income Statement?",
+          "question": "A software company sells a one-year subscription for 1200 on July 1, collecting the full amount upfront. By December 31, the company has provided six months of service. Which principle determines how much revenue appears on the December 31 Income Statement, and what amount should be recognized?",
           "options": [
-            "Matching principle",
-            "Cost principle",
-            "Revenue recognition principle",
-            "Full disclosure principle"
+            "Revenue recognition principle; 600",
+            "Matching principle; 600",
+            "Revenue recognition principle; 1200",
+            "Cost principle; 1200"
           ],
-          "correctAnswer": "Revenue recognition principle",
-          "Help": "The revenue recognition principle dictates that revenue should be recognized when it is earned, regardless of when cash is received."
+          "correctAnswer": "Revenue recognition principle; 600",
+          "Help": "The revenue recognition principle requires revenue to be recognized when earned. Six months of a 12-month service period have elapsed, so 600 (1200 x 6/12) is earned. The matching principle relates expenses to revenues, not revenue timing.",
+          "difficulty": 3
         },
         {
-          "question": "An increase in sales revenue will generally lead to an increase in which financial statement item, assuming all other factors remain constant?",
+          "question": "A company's sales revenue increases by 15% while its cost of goods sold increases by 10% and operating expenses remain unchanged. What is the effect on gross profit margin and net income?",
           "options": [
-            "Accounts Payable",
-            "Accumulated Depreciation",
-            "Net Income",
-            "Notes Payable"
+            "Gross profit margin increases; net income increases",
+            "Gross profit margin decreases; net income increases",
+            "Gross profit margin increases; net income decreases",
+            "Gross profit margin remains unchanged; net income increases"
           ],
-          "correctAnswer": "Net Income",
-          "Help": "Sales revenue is a component of revenue, and an increase in revenue, without an equal increase in expenses, will lead to higher net income."
+          "correctAnswer": "Gross profit margin increases; net income increases",
+          "Help": "When revenue grows faster than COGS (15% vs 10%), gross profit margin expands. With operating expenses fixed, the higher gross profit flows through to higher net income. Both metrics improve.",
+          "difficulty": 3
         },
         {
-          "question": "The purpose of the Income Statement is to help users:",
+          "question": "An investor reviewing an Income Statement can directly assess which of the following?",
           "options": [
-            "Assess the company's liquidity.",
-            "Determine the owner's personal wealth.",
-            "Evaluate the company's profitability.",
-            "Identify future cash outflows."
+            "The company's ability to generate profit from operations",
+            "The company's ability to meet short-term obligations",
+            "The fair market value of the company's assets",
+            "The timing of cash inflows and outflows during the period"
           ],
-          "correctAnswer": "Evaluate the company's profitability.",
-          "Help": "By showing revenues and expenses, the Income Statement allows stakeholders to understand how efficiently a company generates profits from its operations."
+          "correctAnswer": "The company's ability to generate profit from operations",
+          "Help": "The Income Statement measures operational profitability (revenues minus expenses). Liquidity (short-term obligations) requires the Balance Sheet and Cash Flow Statement. Asset fair values are not shown. Cash timing is the Cash Flow Statement's role.",
+          "difficulty": 2
         }
       ]
     },
@@ -609,169 +667,184 @@
       "topic": "Posting",
       "questions": [
         {
-          "question": "What is the process of transferring journal entries to the ledger accounts called?",
+          "question": "After journalizing an adjusting entry for accrued wages at period-end, the bookkeeper immediately posts it to the General Ledger. Which step in the accounting cycle does this posting complete, and what is the immediate effect on the Salaries Payable ledger account?",
           "options": [
-            "Journalizing",
-            "Balancing",
-            "Posting",
-            "Reconciling"
+            "Posting; Salaries Payable increases with a credit",
+            "Journalizing; Salaries Payable increases with a debit",
+            "Posting; Salaries Payable decreases with a credit",
+            "Trial balance preparation; Salaries Payable increases with a debit"
           ],
-          "correctAnswer": "Posting",
-          "Help": "Posting is the systematic process of transferring information from the journal (chronological record) to the ledger (account-based record) to update account balances."
+          "correctAnswer": "Posting; Salaries Payable increases with a credit",
+          "Help": "Posting transfers journal entries to the ledger. Accrued wages require debiting Salaries Expense and crediting Salaries Payable (a liability). Liabilities increase with credits.",
+          "difficulty": 3
         },
         {
-          "question": "A subsidiary ledger contains detailed information for a single account in the general ledger, such as:",
+          "question": "The Accounts Receivable control account in the General Ledger shows a balance of 48500. The sum of individual customer balances in the Accounts Receivable subsidiary ledger totals 47900. Which action should be taken first?",
           "options": [
-            "The total cash balance.",
-            "Individual customer balances for Accounts Receivable.",
-            "The total amount of owner's equity.",
-            "The overall revenue for the period."
+            "Record a 600 write-off in the General Ledger",
+            "Investigate and locate the 600 discrepancy between the two records",
+            "Adjust the subsidiary ledger to match the control account",
+            "Ignore the difference if it is below materiality threshold"
           ],
-          "correctAnswer": "Individual customer balances for Accounts Receivable.",
-          "Help": "Subsidiary ledgers provide detailed breakdowns for controlling accounts in the general ledger, such as individual customer accounts for Accounts Receivable or individual supplier accounts for Accounts Payable."
+          "correctAnswer": "Investigate and locate the 600 discrepancy between the two records",
+          "Help": "The control account and subsidiary ledger must agree. A difference indicates a posting error (e.g., entry made to one but not the other, or to wrong customer). Investigation is required before any adjustment.",
+          "difficulty": 4
         },
         {
-          "question": "After all transactions have been posted to the general ledger, what is the next step in the accounting cycle?",
+          "question": "A company has completed posting all July transactions, including adjusting entries, to the General Ledger. The bookkeeper now prepares a trial balance. What is the primary purpose of this trial balance at this stage?",
           "options": [
-            "Prepare financial statements",
-            "Journalize adjusting entries",
-            "Prepare a trial balance",
-            "Close the books"
+            "To verify that total debits equal total credits after adjusting entries",
+            "To calculate net income for July",
+            "To confirm all temporary accounts have zero balances",
+            "To prepare the Balance Sheet directly"
           ],
-          "correctAnswer": "Prepare a trial balance",
-          "Help": "The trial balance is prepared after posting to ensure that the total debits equal the total credits in the ledger, which is a fundamental check of the double-entry system."
+          "correctAnswer": "To verify that total debits equal total credits after adjusting entries",
+          "Help": "The adjusted trial balance confirms the ledger is in balance after adjustments. It does not calculate net income (that requires the Income Statement), verify zero temporary account balances (that is the post-closing trial balance), or directly prepare the Balance Sheet.",
+          "difficulty": 3
         },
         {
-          "question": "What is the purpose of recording a post reference (e.g., 'J1' or 'G1') in the journal and ledger?",
+          "question": "During a review, an auditor notices a 500 discrepancy in the Equipment account. The General Ledger shows a post reference J12 for the last entry. What does this reference enable the auditor to do?",
           "options": [
-            "To indicate the transaction date.",
-            "To show the dollar amount of the entry.",
-            "To create an audit trail for tracing transactions.",
-            "To calculate the account balance."
+            "Trace the entry back to Journal page 12 to verify the original transaction",
+            "Determine that the entry was posted in December",
+            "Identify which subsidiary ledger the entry originated from",
+            "Calculate the correct Equipment account balance"
           ],
-          "correctAnswer": "To create an audit trail for tracing transactions.",
-          "Help": "Post references allow accountants to easily trace a transaction from the journal to the ledger and vice versa, which is important for verification and error correction."
+          "correctAnswer": "Trace the entry back to Journal page 12 to verify the original transaction",
+          "Help": "Post references (like J12 = Journal page 12) create an audit trail linking ledger entries to their journal source, enabling verification and error correction.",
+          "difficulty": 2
         },
         {
-          "question": "When a debit balance account is posted to the ledger, what is the effect on its balance?",
+          "question": "The Supplies account (a debit-balance asset) has a beginning balance of 800. During the period, 300 of supplies are purchased on credit and 450 of supplies are used. After posting these transactions, what is the Supplies account balance?",
           "options": [
-            "It is always decreased.",
-            "It is always increased.",
-            "It increases if it's a debit, decreases if it's a credit.",
-            "It remains unchanged."
+            "650",
+            "1550",
+            "350",
+            "1100"
           ],
-          "correctAnswer": "It increases if it's a debit, decreases if it's a credit.",
-          "Help": "A debit balance account (like assets and expenses) increases with debits and decreases with credits. The effect of posting depends on whether the entry is a debit or a credit."
+          "correctAnswer": "650",
+          "Help": "Beginning 800 + purchases 300 (debit) - used 450 (credit) = 650. Debit-balance accounts increase with debits, decrease with credits. The net effect is a 150 decrease.",
+          "difficulty": 3
         },
         {
-          "question": "After posting, if the total debits in the trial balance do not equal the total credits, it indicates:",
+          "question": "A trial balance shows equal debits and credits. Which of the following errors would NOT be revealed by this equality?",
           "options": [
-            "The financial statements are incorrect.",
-            "A mathematical error in journalizing or posting.",
-            "The company is unprofitable.",
-            "The ledger accounts are balanced correctly."
+            "A 500 cash payment recorded as a 50 debit to Cash and 50 credit to Accounts Payable",
+            "A 1000 sale on credit completely omitted from the journal",
+            "A 200 debit to Rent Expense posted as a 200 credit to Rent Expense",
+            "A 300 purchase of equipment debited to Equipment and credited to Cash for 300"
           ],
-          "correctAnswer": "A mathematical error in journalizing or posting.",
-          "Help": "An unequal trial balance indicates an error in the recording or posting process, violating the fundamental double-entry principle that debits must equal credits."
+          "correctAnswer": "A 1000 sale on credit completely omitted from the journal",
+          "Help": "A trial balance only catches errors that cause debits != credits. A completely omitted transaction affects neither side. Transposition (A), wrong account side (C), and correct-but-wrong-accounts (D) would still balance.",
+          "difficulty": 4
         },
         {
-          "question": "Which of the following is an example of an account that would have a corresponding subsidiary ledger?",
+          "question": "Which pair correctly matches a general ledger control account with its typical subsidiary ledger detail?",
           "options": [
-            "Cash",
-            "Salaries Expense",
-            "Accounts Payable",
-            "Service Revenue"
+            "Accounts Receivable - individual customer balances",
+            "Cash - individual bank deposit slips",
+            "Sales Revenue - individual product line revenues",
+            "Salaries Expense - individual employee pay rates"
           ],
-          "correctAnswer": "Accounts Payable",
-          "Help": "Accounts Payable often requires a subsidiary ledger to track amounts owed to each individual vendor, while the general ledger 'Accounts Payable' account shows the total."
+          "correctAnswer": "Accounts Receivable - individual customer balances",
+          "Help": "Control accounts (Accounts Receivable, Accounts Payable) summarize subsidiary ledger details. Cash, revenue, and expense accounts typically do not maintain subsidiary ledgers of individual transactions in this manner.",
+          "difficulty": 2
         },
         {
-          "question": "What is the primary function of a General Ledger?",
+          "question": "How does the General Ledger differ from the General Journal in terms of organization and purpose?",
           "options": [
-            "To record transactions chronologically.",
-            "To provide a detailed listing of all customers.",
-            "To maintain a record of all accounts with their current balances.",
-            "To summarize all financial statements."
+            "The General Ledger organizes by account; the General Journal organizes chronologically",
+            "The General Ledger records only adjusting entries; the General Journal records daily transactions",
+            "The General Ledger replaces the need for a trial balance; the General Journal does not",
+            "The General Ledger shows only permanent accounts; the General Journal shows all accounts"
           ],
-          "correctAnswer": "To maintain a record of all accounts with their current balances.",
-          "Help": "The General Ledger is the master set of accounts for a company, showing the summarized balance for each account after all transactions have been posted."
+          "correctAnswer": "The General Ledger organizes by account; the General Journal organizes chronologically",
+          "Help": "The journal is a chronological record of transactions. The ledger reorganizes those entries by account to show each account's running balance and activity.",
+          "difficulty": 2
         },
         {
-          "question": "When posting an adjusting entry to record accrued salaries, which account would be debited in the General Ledger?",
+          "question": "Employees earn 2500 in salaries for the last three days of December, payable on January 5. The December 31 adjusting entry debits Salaries Expense and credits Salaries Payable for 2500. When the January 5 payment is recorded, what is the correct entry?",
           "options": [
-            "Cash",
-            "Salaries Expense",
-            "Salaries Payable",
-            "Owner's Capital"
+            "Debit Salaries Payable 2500; Credit Cash 2500",
+            "Debit Salaries Expense 2500; Credit Cash 2500",
+            "Debit Cash 2500; Credit Salaries Payable 2500",
+            "Debit Salaries Expense 2500; Credit Salaries Payable 2500"
           ],
-          "correctAnswer": "Salaries Expense",
-          "Help": "An accrued salary adjusting entry involves debiting Salaries Expense (to recognize the expense incurred) and crediting Salaries Payable (to record the liability)."
+          "correctAnswer": "Debit Salaries Payable 2500; Credit Cash 2500",
+          "Help": "The adjusting entry created the liability (Salaries Payable). Payment eliminates the liability with a debit to Salaries Payable and credits Cash. Salaries Expense is not touched again.",
+          "difficulty": 3
         },
         {
-          "question": "Which of the following ensures that ledger accounts are ready for the next accounting period?",
+          "question": "After the Income Statement is prepared, the Revenue account has a 75000 credit balance and Rent Expense has a 12000 debit balance. What must happen to these balances before the next period begins, and which accounts receive the net effect?",
           "options": [
-            "Preparing a trial balance.",
-            "Posting subsidiary ledger accounts.",
-            "Balancing temporary accounts to zero.",
-            "Reconciling bank statements."
+            "Closed to Income Summary; then Income Summary closed to Owner's Capital",
+            "Transferred directly to Owner's Capital",
+            "Left unchanged as permanent account balances",
+            "Reversed with opposite entries on the first day of the new period"
           ],
-          "correctAnswer": "Balancing temporary accounts to zero.",
-          "Help": "Closing entries, which involve balancing temporary accounts (revenues, expenses, drawings) to zero, prepare these accounts for the accumulation of data in the next period."
+          "correctAnswer": "Closed to Income Summary; then Income Summary closed to Owner's Capital",
+          "Help": "Temporary accounts (revenues, expenses) are closed to Income Summary, which is then closed to Owner's Capital. This zeros them for the new period. Reversing entries apply only to certain accruals, not all temporary accounts.",
+          "difficulty": 3
         },
         {
-          "question": "The total of the individual balances in the Accounts Receivable subsidiary ledger should equal the balance of which account in the General Ledger?",
+          "question": "The Accounts Receivable control account shows 52000. The subsidiary ledger shows Customer A 18000, Customer B 22000, Customer C 11000. A 1000 cash receipt from Customer B was recorded in the General Ledger but not posted to Customer B's subsidiary account. What will the subsidiary ledger total show, and what action corrects it?",
           "options": [
-            "Cash",
-            "Sales Revenue",
-            "Accounts Payable",
-            "Accounts Receivable"
+            "51000; post the 1000 credit to Customer B's subsidiary account",
+            "52000; post a 1000 debit to Customer B's subsidiary account",
+            "53000; reduce the control account by 1000",
+            "51000; increase the control account by 1000"
           ],
-          "correctAnswer": "Accounts Receivable",
-          "Help": "The Accounts Receivable general ledger account is a 'control account,' and its balance must match the sum of all individual customer balances in the Accounts Receivable subsidiary ledger."
+          "correctAnswer": "51000; post the 1000 credit to Customer B's subsidiary account",
+          "Help": "Subsidiary total = 18000 + 22000 + 11000 = 51000 (missing the 1000 credit). The control account is correct at 52000. The fix is posting the missing credit to Customer B's subsidiary record.",
+          "difficulty": 4
         },
         {
-          "question": "If a business posts an expense of $500, how does this affect the respective ledger account?",
+          "question": "A company incurs 1200 in utility expenses for December, to be paid in January. The December 31 adjusting entry debits Utilities Expense and credits Utilities Payable. After posting, how do the ledger balances change?",
           "options": [
-            "The expense account is credited for $500.",
-            "The expense account is debited for $500.",
-            "The expense account balance remains unchanged.",
-            "The expense account balance is decreased by $500."
+            "Utilities Expense increases by 1200; Utilities Payable increases by 1200",
+            "Utilities Expense decreases by 1200; Utilities Payable increases by 1200",
+            "Utilities Expense increases by 1200; Utilities Payable decreases by 1200",
+            "Utilities Expense unchanged; Utilities Payable increases by 1200"
           ],
-          "correctAnswer": "The expense account is debited for $500.",
-          "Help": "Expenses increase with debits. Therefore, posting an expense involves debiting the specific expense account."
+          "correctAnswer": "Utilities Expense increases by 1200; Utilities Payable increases by 1200",
+          "Help": "Debiting Utilities Expense (an expense) increases it. Crediting Utilities Payable (a liability) increases it. Both accounts show higher balances after posting.",
+          "difficulty": 2
         },
         {
-          "question": "What is the primary purpose of preparing a post-closing trial balance?",
+          "question": "Which accounts appear on a post-closing trial balance, and what does their equality confirm?",
           "options": [
-            "To ensure all revenue and expense accounts have zero balances.",
-            "To verify that all assets, liabilities, and equity accounts are in balance after closing entries.",
-            "To calculate the net income for the period.",
-            "To check the accuracy of journal entries before posting."
+            "Only permanent accounts; that the ledger is balanced for the new period",
+            "All accounts including revenues and expenses; that net income was calculated correctly",
+            "Only temporary accounts; that they have zero balances",
+            "Only asset and liability accounts; that the accounting equation balances"
           ],
-          "correctAnswer": "To verify that all assets, liabilities, and equity accounts are in balance after closing entries.",
-          "Help": "The post-closing trial balance includes only permanent accounts (assets, liabilities, owner's equity) and confirms that they are balanced before the start of the next accounting period."
+          "correctAnswer": "Only permanent accounts; that the ledger is balanced for the new period",
+          "Help": "Post-closing trial balance contains only permanent accounts (assets, liabilities, equity) after temporary accounts are closed to zero. It confirms the ledger is ready for the next period.",
+          "difficulty": 3
         },
         {
-          "question": "Which of the following would be an example of a schedule prepared for a subsidiary ledger?",
+          "question": "An Accounts Payable schedule lists Vendor X 4500, Vendor Y 3200, Vendor Z 2800. The Accounts Payable control account shows 11000. After investigation, a 500 credit memo from Vendor Y was found posted to the control account but omitted from Vendor Y's subsidiary record. What is the corrected schedule total?",
           "options": [
-            "A list of all employees and their salaries.",
-            "A detailed list of inventory items and their costs.",
-            "A summary of all cash receipts.",
-            "A list of amounts owed to individual creditors (Accounts Payable schedule)."
+            "11000",
+            "10500",
+            "11500",
+            "10000"
           ],
-          "correctAnswer": "A list of amounts owed to individual creditors (Accounts Payable schedule).",
-          "Help": "A schedule for a subsidiary ledger details the individual balances that make up the total balance of its control account in the general ledger."
+          "correctAnswer": "11000",
+          "Help": "Original schedule total = 4500 + 3200 + 2800 = 10500. Adding the missing 500 credit memo for Vendor Y brings it to 11000, matching the control account. The schedule must agree with the control account.",
+          "difficulty": 3
         },
         {
-          "question": "When posting a cash payment for an expense, the Cash account in the General Ledger will be:",
+          "question": "A company pays a 2000 Accounts Payable balance within the discount period, receiving a 2% cash discount. The payment entry debits Accounts Payable 2000. What are the credits?",
           "options": [
-            "Debited",
-            "Credited",
-            "Increased",
-            "Unchanged"
+            "Credit Cash 1960; Credit Purchase Discounts 40",
+            "Credit Cash 2000; Debit Purchase Discounts 40",
+            "Credit Cash 1960; Debit Purchase Discounts 40",
+            "Credit Cash 2040; Credit Purchase Discounts 40"
           ],
-          "correctAnswer": "Credited",
-          "Help": "Cash is an asset account. When cash is paid, the asset decreases, and assets decrease with a credit."
+          "correctAnswer": "Credit Cash 1960; Credit Purchase Discounts 40",
+          "Help": "Cash paid = 2000 - 40 discount = 1960 (credit). The 40 discount reduces the liability, so it is credited to Purchase Discounts (a contra-expense/revenue account). Accounts Payable is debited for the full 2000 to clear it.",
+          "difficulty": 4
         }
       ]
     },
@@ -779,114 +852,124 @@
       "topic": "Balance Sheet",
       "questions": [
         {
-          "question": "Which of the following accounts is an asset on the Balance Sheet?",
+          "question": "Which of the following would be reported as an asset on a classified Balance Sheet?",
           "options": [
-            "Accounts Payable",
-            "Salaries Expense",
-            "Prepaid Insurance",
-            "Service Revenue"
+            "Accumulated Depreciation - Equipment",
+            "Unearned Service Revenue",
+            "Prepaid Rent",
+            "Dividends Payable"
           ],
-          "correctAnswer": "Prepaid Insurance",
-          "Help": "Prepaid insurance represents an asset because it is a payment for future services that will provide economic benefit to the business."
+          "correctAnswer": "Prepaid Rent",
+          "Help": "Prepaid Rent is a current asset (future economic benefit). Accumulated Depreciation is a contra-asset (reduces assets). Unearned Revenue and Dividends Payable are liabilities.",
+          "difficulty": 2
         },
         {
-          "question": "If a company has total assets of $100,000 and total owner's equity of $60,000, what are its total liabilities?",
+          "question": "A company began the year with assets of 200000 and liabilities of 120000. During the year, assets increased by 50000 and owner's equity increased by 30000. What are ending liabilities?",
           "options": [
-            "$40,000",
-            "$160,000",
-            "$60,000",
-            "$100,000"
+            "140000",
+            "100000",
+            "170000",
+            "220000"
           ],
-          "correctAnswer": "$40,000",
-          "Help": "Using the accounting equation (Assets = Liabilities + Owner's Equity), Liabilities = Assets - Owner's Equity. ($100,000 - $60,000 = $40,000)."
+          "correctAnswer": "140000",
+          "Help": "Beginning equity = Assets - Liabilities = 200000 - 120000 = 80000. Ending equity = 80000 + 30000 = 110000. Ending assets = 200000 + 50000 = 250000. Ending liabilities = Ending assets - Ending equity = 250000 - 110000 = 140000.",
+          "difficulty": 3
         },
         {
-          "question": "The Balance Sheet provides information about a company's financial health:",
+          "question": "A Balance Sheet dated December 31, 2023, and an Income Statement for the year ended December 31, 2023, are both prepared. Which statement reflects a specific moment, and which reflects a duration?",
           "options": [
-            "Over a specific period, like a month or year.",
-            "As of a specific date.",
-            "Only for its cash flows.",
-            "Only for its operational efficiency."
+            "Balance Sheet: specific moment; Income Statement: duration",
+            "Balance Sheet: duration; Income Statement: specific moment",
+            "Both reflect a specific moment",
+            "Both reflect a duration"
           ],
-          "correctAnswer": "As of a specific date.",
-          "Help": "The Balance Sheet is a snapshot of financial position at a single point in time, showing what a company owns, owes, and the owner's investment."
+          "correctAnswer": "Balance Sheet: specific moment; Income Statement: duration",
+          "Help": "The Balance Sheet is a snapshot at a point in time (December 31). The Income Statement covers activity over a period (the year). This fundamental difference affects how each is interpreted.",
+          "difficulty": 2
         },
         {
-          "question": "Which of these is typically classified as a long-term asset?",
+          "question": "Which of the following would be classified as a non-current (long-term) asset on a classified Balance Sheet?",
           "options": [
-            "Inventory",
-            "Cash",
-            "Building",
-            "Accounts Receivable"
+            "Accounts Receivable - due in 60 days",
+            "Patent with 12-year remaining life",
+            "Inventory - raw materials",
+            "Prepaid Insurance - 6-month policy"
           ],
-          "correctAnswer": "Building",
-          "Help": "Buildings are considered property, plant, and equipment, which are long-term assets expected to provide benefits for more than one year."
+          "correctAnswer": "Patent with 12-year remaining life",
+          "Help": "Intangible assets with useful lives exceeding one year (patents, copyrights) are non-current. The other options are current assets (collectible/usable within one year or operating cycle).",
+          "difficulty": 2
         },
         {
-          "question": "What does 'Owner's Equity' on a Balance Sheet primarily represent?",
+          "question": "Owner's Equity on the Balance Sheet consists of two primary components for a corporation. Which pair correctly identifies them?",
           "options": [
-            "The total amount of debt owed by the business.",
-            "The total value of all assets owned by the business.",
-            "The residual claim of the owner(s) on the assets after liabilities are paid.",
-            "The total revenue earned during the period."
+            "Contributed Capital and Retained Earnings",
+            "Assets and Liabilities",
+            "Revenue and Expenses",
+            "Common Stock and Treasury Stock"
           ],
-          "correctAnswer": "The residual claim of the owner(s) on the assets after liabilities are paid.",
-          "Help": "Owner's Equity is the difference between assets and liabilities, representing the net worth of the business from the owner's perspective."
+          "correctAnswer": "Contributed Capital and Retained Earnings",
+          "Help": "Corporate equity = Contributed Capital (paid-in capital from shareholders) + Retained Earnings (accumulated net income minus dividends). Treasury stock is a contra-equity account, not a primary component.",
+          "difficulty": 2
         },
         {
-          "question": "If a company purchases equipment for cash, how does this affect the Balance Sheet?",
+          "question": "A company purchases equipment for 50000, paying 15000 cash and signing a note payable for the remainder. What is the effect on total assets and total liabilities?",
           "options": [
-            "Total assets increase.",
-            "Total assets decrease.",
-            "Total assets remain unchanged.",
-            "Total liabilities increase."
+            "Total assets increase 35000; total liabilities increase 35000",
+            "Total assets increase 50000; total liabilities increase 35000",
+            "Total assets unchanged; total liabilities increase 35000",
+            "Total assets increase 35000; total liabilities unchanged"
           ],
-          "correctAnswer": "Total assets remain unchanged.",
-          "Help": "Cash (an asset) decreases, and Equipment (another asset) increases by the same amount, resulting in no change to total assets."
+          "correctAnswer": "Total assets increase 35000; total liabilities increase 35000",
+          "Help": "Equipment (+50000 asset) and Cash (-15000 asset) net to +35000 assets. Note Payable (+35000 liability) increases liabilities by 35000. The accounting equation stays balanced.",
+          "difficulty": 3
         },
         {
-          "question": "Which section of the Balance Sheet includes Notes Payable due in three years?",
+          "question": "A company has a 120000 note payable due in three years, with 20000 principal due within the next 12 months. How should this be reported on a classified Balance Sheet?",
           "options": [
-            "Current Assets",
-            "Current Liabilities",
-            "Long-Term Liabilities",
-            "Owner's Equity"
+            "Current Liabilities 20000; Long-Term Liabilities 100000",
+            "Current Liabilities 120000; Long-Term Liabilities 0",
+            "Current Liabilities 0; Long-Term Liabilities 120000",
+            "Current Liabilities 100000; Long-Term Liabilities 20000"
           ],
-          "correctAnswer": "Long-Term Liabilities",
-          "Help": "Notes Payable due in more than one year are classified as long-term liabilities because they are not expected to be settled within the operating cycle or 12 months."
+          "correctAnswer": "Current Liabilities 20000; Long-Term Liabilities 100000",
+          "Help": "The portion due within one year (20000) is current. The remainder (100000) is long-term. This split presentation is required for classified balance sheets.",
+          "difficulty": 3
         },
         {
-          "question": "A company issues stock to investors for $25,000. How does this affect the Balance Sheet?",
+          "question": "A corporation issues 1000 shares of 1 par value common stock for 15 per share. How does this transaction affect the Balance Sheet?",
           "options": [
-            "Assets decrease, Owner's Equity decreases.",
-            "Assets increase, Liabilities increase.",
-            "Assets increase, Owner's Equity increases.",
-            "Liabilities increase, Owner's Equity decreases."
+            "Assets +15000; Common Stock +1000; Additional Paid-In Capital +14000",
+            "Assets +15000; Common Stock +15000",
+            "Assets +1000; Common Stock +1000; APIC +14000",
+            "Assets +15000; Common Stock +14000; APIC +1000"
           ],
-          "correctAnswer": "Assets increase, Owner's Equity increases.",
-          "Help": "Issuing stock brings in cash (an asset) and increases the capital contributed by owners, thus increasing owner's equity."
+          "correctAnswer": "Assets +15000; Common Stock +1000; Additional Paid-In Capital +14000",
+          "Help": "Cash increases by 15000 (1000 x 15). Common Stock records par value (1 x 1000 = 1000). The excess (14000) goes to Additional Paid-In Capital. Total equity increases by 15000.",
+          "difficulty": 4
         },
         {
-          "question": "What is the primary objective of a Balance Sheet?",
+          "question": "Which financial statement would a creditor primarily use to assess a company's liquidity and solvency?",
           "options": [
-            "To report net income or loss.",
-            "To show cash inflows and outflows.",
-            "To present the financial position of a business.",
-            "To summarize changes in owner's capital."
+            "Balance Sheet",
+            "Income Statement",
+            "Statement of Cash Flows",
+            "Statement of Retained Earnings"
           ],
-          "correctAnswer": "To present the financial position of a business.",
-          "Help": "The Balance Sheet is designed to show what a company owns (assets), what it owes (liabilities), and the owner's stake (equity) at a particular moment."
+          "correctAnswer": "Balance Sheet",
+          "Help": "The Balance Sheet shows assets, liabilities, and equity at a point in time, enabling calculation of liquidity ratios (current ratio) and solvency ratios (debt-to-equity). The Income Statement shows profitability; Cash Flows shows cash movement.",
+          "difficulty": 2
         },
         {
-          "question": "If a company has current assets of $30,000, non-current assets of $70,000, current liabilities of $15,000, and long-term liabilities of $25,000, what is its total owner's equity?",
+          "question": "A company has current assets of 90000, non-current assets of 210000, current liabilities of 60000, and long-term liabilities of 90000. What are the company's working capital and debt-to-equity ratio?",
           "options": [
-            "$40,000",
-            "$60,000",
-            "$70,000",
-            "$100,000"
+            "Working capital 30000; debt-to-equity 1.0",
+            "Working capital 30000; debt-to-equity 0.5",
+            "Working capital 150000; debt-to-equity 1.0",
+            "Working capital 50000; debt-to-equity 0.6"
           ],
-          "correctAnswer": "$60,000",
-          "Help": "Total Assets = Current Assets + Non-Current Assets = $30,000 + $70,000 = $100,000. Total Liabilities = Current Liabilities + Long-Term Liabilities = $15,000 + $25,000 = $40,000. Owner's Equity = Total Assets - Total Liabilities = $100,000 - $40,000 = $60,000."
+          "correctAnswer": "Working capital 30000; debt-to-equity 1.0",
+          "Help": "Working capital = 90000 - 60000 = 30000. Total Assets = 300000. Total Liabilities = 150000. Equity = 150000. Debt-to-equity = 150000 / 150000 = 1.0.",
+          "difficulty": 3
         }
       ]
     },
@@ -894,59 +977,64 @@
       "topic": "Worksheet",
       "questions": [
         {
-          "question": "Which of the following is typically the first section prepared on an accounting worksheet?",
+          "question": "In what order do the following worksheet columns flow from left to right?",
           "options": [
-            "Income Statement columns",
-            "Adjusted Trial Balance columns",
-            "Unadjusted Trial Balance columns",
-            "Balance Sheet columns"
+            "Unadjusted Trial Balance - Adjustments - Adjusted Trial Balance - Income Statement - Balance Sheet",
+            "Adjusted Trial Balance - Unadjusted Trial Balance - Adjustments - Balance Sheet - Income Statement",
+            "Unadjusted Trial Balance - Adjusted Trial Balance - Adjustments - Income Statement - Balance Sheet",
+            "Adjustments - Unadjusted Trial Balance - Adjusted Trial Balance - Balance Sheet - Income Statement"
           ],
-          "correctAnswer": "Unadjusted Trial Balance columns",
-          "Help": "The worksheet begins with the unadjusted trial balance, which lists all ledger accounts and their balances before any adjustments are made."
+          "correctAnswer": "Unadjusted Trial Balance - Adjustments - Adjusted Trial Balance - Income Statement - Balance Sheet",
+          "Help": "Worksheet flow: start with unadjusted trial balance, enter adjustments, compute adjusted trial balance, then extend revenue/expense to Income Statement columns and asset/liability/equity to Balance Sheet columns.",
+          "difficulty": 2
         },
         {
-          "question": "Adjustments are recorded on a worksheet in order to:",
+          "question": "At year-end, a company has 3000 of supplies on hand. The Supplies account shows a 7500 debit balance before adjustment. The adjusting entry will:",
           "options": [
-            "Correct errors found in the general ledger.",
-            "Ensure that all cash transactions are properly recorded.",
-            "Allocate revenues and expenses to the correct accounting period.",
-            "Determine the amount of cash available for dividends."
+            "Debit Supplies Expense 4500; Credit Supplies 4500",
+            "Debit Supplies 4500; Credit Supplies Expense 4500",
+            "Debit Supplies Expense 3000; Credit Supplies 3000",
+            "Debit Supplies 7500; Credit Supplies Expense 7500"
           ],
-          "correctAnswer": "Allocate revenues and expenses to the correct accounting period.",
-          "Help": "Adjusting entries on the worksheet help bring accounts up to date, ensuring that financial statements accurately reflect revenues earned and expenses incurred under the accrual basis."
+          "correctAnswer": "Debit Supplies Expense 4500; Credit Supplies 4500",
+          "Help": "Supplies used = Beginning balance (7500) - Ending on hand (3000) = 4500. Debit Supplies Expense (increase expense), Credit Supplies (decrease asset) for the amount used.",
+          "difficulty": 3
         },
         {
-          "question": "The Income Statement columns on a worksheet typically contain which type of accounts?",
+          "question": "After completing the Adjusted Trial Balance on a worksheet, the accountant extends the Service Revenue (45000 credit) and Rent Expense (12000 debit) balances. To which column pairs are these extended?",
           "options": [
-            "Assets and Liabilities",
-            "Revenues and Expenses",
-            "Owner's Equity and Drawings",
-            "Only cash accounts"
+            "Service Revenue - Income Statement Credit; Rent Expense - Income Statement Debit",
+            "Service Revenue - Income Statement Debit; Rent Expense - Income Statement Credit",
+            "Service Revenue - Balance Sheet Credit; Rent Expense - Balance Sheet Debit",
+            "Service Revenue - Balance Sheet Debit; Rent Expense - Balance Sheet Credit"
           ],
-          "correctAnswer": "Revenues and Expenses",
-          "Help": "The Income Statement sections of the worksheet are used to summarize the balances of all revenue and expense accounts, which are then used to calculate net income or loss."
+          "correctAnswer": "Service Revenue - Income Statement Credit; Rent Expense - Income Statement Debit",
+          "Help": "Revenues (credits) extend to Income Statement credit column. Expenses (debits) extend to Income Statement debit column. The difference between column totals is net income/loss.",
+          "difficulty": 2
         },
         {
-          "question": "After the Income Statement columns of a worksheet are completed, the difference between total debits and total credits represents the:",
+          "question": "A worksheet's Income Statement columns show total debits of 85000 (expenses) and total credits of 110000 (revenues). The net income is entered as a balancing figure. Where does this net income amount flow next on the worksheet?",
           "options": [
-            "Cash balance",
-            "Net income or net loss",
-            "Total assets",
-            "Owner's capital balance"
+            "Balance Sheet credit column (increases equity)",
+            "Balance Sheet debit column (decreases equity)",
+            "Income Statement debit column (balances the columns)",
+            "Adjusted Trial Balance credit column"
           ],
-          "correctAnswer": "Net income or net loss",
-          "Help": "If total credits (revenues) exceed total debits (expenses), there is a net income. If total debits exceed total credits, there is a net loss. This difference is then transferred to the Balance Sheet columns."
+          "correctAnswer": "Balance Sheet credit column (increases equity)",
+          "Help": "Net income = 110000 - 85000 = 25000. It is entered as a debit in the Income Statement columns to balance them, then extends as a credit to the Balance Sheet columns, increasing Owner's Equity (via Retained Earnings/Capital).",
+          "difficulty": 3
         },
         {
-          "question": "What is the primary benefit of preparing an accounting worksheet?",
+          "question": "How does a completed worksheet facilitate the preparation of financial statements and closing entries?",
           "options": [
-            "It eliminates the need for journalizing transactions.",
-            "It simplifies the preparation of financial statements and adjusting/closing entries.",
-            "It serves as a substitute for the General Ledger.",
-            "It provides a detailed breakdown of all subsidiary ledger accounts."
+            "It provides adjusted balances and shows net income flow to equity in one view",
+            "It replaces the need for a General Ledger",
+            "It eliminates the need for adjusting entries",
+            "It serves as the formal Balance Sheet for external users"
           ],
-          "correctAnswer": "It simplifies the preparation of financial statements and adjusting/closing entries.",
-          "Help": "The worksheet is a useful tool that organizes all account balances and adjustments in one place, making the subsequent steps of preparing financial statements and entries more efficient."
+          "correctAnswer": "It provides adjusted balances and shows net income flow to equity in one view",
+          "Help": "The worksheet consolidates the entire process: unadjusted balances, adjustments, adjusted balances, income statement extension, balance sheet extension, and the net income transfer to equity. It is an internal tool, not a formal statement.",
+          "difficulty": 2
         }
       ]
     },
@@ -954,48 +1042,52 @@
       "topic": "Payroll",
       "questions": [
         {
-          "question": "Which of the following is NOT a common method to determine an employee's gross earnings?",
+          "question": "An employee earns 18/hour with time-and-a-half for hours over 40. In one week, they work 48 hours. What is their gross pay?",
           "options": [
-            "Hourly wage",
-            "Piece-rate",
-            "Straight-line method",
-            "Commission"
+            "864",
+            "936",
+            "1008",
+            "864.00"
           ],
-          "correctAnswer": "Straight-line method",
-          "Help": "The straight-line method is a depreciation method, not a method for calculating employee gross earnings. Hourly, piece-rate, and commission are common."
+          "correctAnswer": "936",
+          "Help": "Regular: 40 x 18 = 720. Overtime: 8 x 27 (1.5 x 18) = 216. Total = 936. Straight-line is depreciation, not a pay method.",
+          "difficulty": 3
         },
         {
-          "question": "What is the primary purpose of withholding federal income tax from an employee's gross pay?",
+          "question": "Which statement correctly describes the employer's role regarding federal income tax withholding?",
           "options": [
-            "To increase the employee's net pay.",
-            "To reduce the employer's tax liability.",
-            "To prepay the employee's estimated income tax liability.",
-            "To fund unemployment benefits."
+            "The employer withholds based on the employee's W-4 and remits to the IRS; the employer does not pay this tax from its own funds",
+            "The employer pays the withheld tax from its own funds as a business expense",
+            "The employer withholds a flat 20% regardless of the employee's W-4",
+            "The employer is responsible for the employee's total tax liability at year-end"
           ],
-          "correctAnswer": "To prepay the employee's estimated income tax liability.",
-          "Help": "Withholding taxes from an employee's paycheck ensures that their tax liability is gradually paid throughout the year, rather than as a single lump sum at year-end."
+          "correctAnswer": "The employer withholds based on the employee's W-4 and remits to the IRS; the employer does not pay this tax from its own funds",
+          "Help": "Withholding is the employee's money, held in trust by the employer. The employer acts as collection agent. The W-4 determines the amount. The employer's separate payroll tax obligation (FICA, FUTA) is different.",
+          "difficulty": 3
         },
         {
-          "question": "An employee earns $15.00 per hour and worked 40 hours in a week. Their gross pay for the week is:",
+          "question": "A piece-rate worker earns 2.50 per unit produced. In a 40-hour week, they produce 220 units. The applicable minimum wage is 14/hour. What is the worker's gross pay for the week?",
           "options": [
-            "$500.00",
-            "$550.00",
-            "$600.00",
-            "$650.00"
+            "550",
+            "560",
+            "575",
+            "550 (piece rate) with 10 minimum wage adjustment"
           ],
-          "correctAnswer": "$600.00",
-          "Help": "Gross pay is calculated by multiplying the hourly wage by the number of hours worked. ($15.00/hour * 40 hours = $600.00)."
+          "correctAnswer": "560",
+          "Help": "Piece rate: 220 x 2.50 = 550. Minimum wage floor: 40 x 14 = 560. The employer must pay the higher of piece-rate earnings or minimum wage guarantee. 560 > 550, so gross pay = 560.",
+          "difficulty": 3
         },
         {
-          "question": "Which form is used by an employee to inform their employer of the correct amount of federal income tax to withhold from their paycheck?",
+          "question": "Match each form to its primary purpose:",
           "options": [
-            "W-2",
-            "W-4",
-            "1099-MISC",
-            "I-9"
+            "W-4: Employee withholding certificate; W-2: Annual wage/tax statement; 1099-NEC: Non-employee compensation; I-9: Employment eligibility verification",
+            "W-4: Annual wage/tax statement; W-2: Employee withholding certificate; 1099-NEC: Employment eligibility; I-9: Non-employee compensation",
+            "W-4: Non-employee compensation; W-2: Employment eligibility; 1099-NEC: Employee withholding; I-9: Annual wage statement",
+            "W-4: Employment eligibility; W-2: Non-employee compensation; 1099-NEC: Annual wage statement; I-9: Employee withholding"
           ],
-          "correctAnswer": "W-4",
-          "Help": "Form W-4, Employee's Withholding Certificate, is filled out by the employee to indicate their withholding allowances and marital status, which determines the amount of income tax withheld."
+          "correctAnswer": "W-4: Employee withholding certificate; W-2: Annual wage/tax statement; 1099-NEC: Non-employee compensation; I-9: Employment eligibility verification",
+          "Help": "W-4 tells employer how much to withhold. W-2 reports annual wages/taxes to employee/IRS. 1099-NEC reports payments to contractors. I-9 verifies legal work authorization.",
+          "difficulty": 2
         }
       ]
     },
@@ -1003,48 +1095,52 @@
       "topic": "Types of Ownership",
       "questions": [
         {
-          "question": "Which type of business ownership is characterized by unlimited personal liability for the owner?",
+          "question": "An entrepreneur wants to start a business but is concerned about personal asset protection. Which ownership structure provides limited liability for all owners?",
           "options": [
-            "Corporation",
-            "Partnership",
+            "General Partnership",
+            "Sole Proprietorship",
             "Limited Liability Company (LLC)",
+            "General Partnership with insurance"
+          ],
+          "correctAnswer": "Limited Liability Company (LLC)",
+          "Help": "LLCs provide limited liability to all members. Sole proprietorships and general partnerships expose owners to unlimited personal liability. Insurance mitigates but does not eliminate the legal exposure.",
+          "difficulty": 2
+        },
+        {
+          "question": "In a general partnership, Partner A signs a contract for 50000 of inventory without Partner B's knowledge. The partnership cannot pay. Which statement is correct?",
+          "options": [
+            "Both partners are personally liable for the full 50000 due to mutual agency",
+            "Only Partner A is liable since Partner B didn't authorize it",
+            "Liability is limited to each partner's capital contribution",
+            "The partnership entity alone is liable; personal assets are protected"
+          ],
+          "correctAnswer": "Both partners are personally liable for the full 50000 due to mutual agency",
+          "Help": "Mutual agency means each partner can bind the partnership. All general partners have joint and several liability for partnership debts, regardless of who authorized the transaction.",
+          "difficulty": 3
+        },
+        {
+          "question": "Which statement accurately describes a trade-off of incorporating a business?",
+          "options": [
+            "Corporations provide limited liability but face potential double taxation of profits",
+            "Corporations provide limited liability and avoid all entity-level taxation",
+            "Corporations are simpler to form and maintain than partnerships",
+            "Corporations allow unlimited liability protection for all business debts including personal guarantees"
+          ],
+          "correctAnswer": "Corporations provide limited liability but face potential double taxation of profits",
+          "Help": "Limited liability is the key advantage. The trade-off: C-corporations pay corporate tax on profits, then shareholders pay tax on dividends (double taxation). Formation is more complex. Personal guarantees on business loans still expose owners.",
+          "difficulty": 3
+        },
+        {
+          "question": "A business earns 100000 profit. The owner receives the entire amount as a distribution. Under which structure would this 100000 potentially be taxed twice (entity + owner level)?",
+          "options": [
+            "C-Corporation",
+            "S-Corporation",
+            "LLC (default classification)",
             "Sole Proprietorship"
           ],
-          "correctAnswer": "Sole Proprietorship",
-          "Help": "In a sole proprietorship, the owner and the business are legally one entity, meaning the owner's personal assets are not protected from business debts or liabilities."
-        },
-        {
-          "question": "A key characteristic of a partnership is that:",
-          "options": [
-            "It has a separate legal existence from its owners.",
-            "Owners have limited liability for business debts.",
-            "Profits are shared among two or more owners.",
-            "It requires extensive legal formalities to establish."
-          ],
-          "correctAnswer": "Profits are shared among two or more owners.",
-          "Help": "A partnership involves two or more individuals who agree to carry on a business together, sharing profits and losses according to a partnership agreement."
-        },
-        {
-          "question": "What is a significant advantage of a corporation compared to a sole proprietorship or partnership?",
-          "options": [
-            "Easier to form and manage.",
-            "Unlimited personal liability for owners.",
-            "Limited liability for shareholders.",
-            "Profits are taxed only once at the personal level."
-          ],
-          "correctAnswer": "Limited liability for shareholders.",
-          "Help": "Shareholders of a corporation are typically only liable up to the amount of their investment, protecting their personal assets from business debts and lawsuits."
-        },
-        {
-          "question": "From an accounting perspective, which type of business ownership often faces 'double taxation' of its profits?",
-          "options": [
-            "Sole Proprietorship",
-            "Partnership",
-            "S-Corporation",
-            "C-Corporation"
-          ],
           "correctAnswer": "C-Corporation",
-          "Help": "C-Corporations are subject to corporate income tax on their profits, and then shareholders are taxed again on dividends received, leading to 'double taxation.'"
+          "Help": "C-Corps pay corporate tax on 100000 profit. Dividends are taxed again at shareholder level. S-Corps, LLCs, and sole proprietorships are pass-through entities - income taxed once at owner level.",
+          "difficulty": 2
         }
       ]
     },
@@ -1052,37 +1148,40 @@
       "topic": "Depreciation",
       "questions": [
         {
-          "question": "A company purchased a machine for $20,000 with a salvage value of $2,000 and a useful life of 5 years. Using the straight-line method, what is the annual depreciation expense?",
+          "question": "Equipment costing 48000 with a 3000 salvage value and 5-year life is purchased on April 1. Using straight-line depreciation, what is the depreciation expense for the first year (9 months) and the annual rate?",
           "options": [
-            "$4,000",
-            "$3,600",
-            "$2,000",
-            "$3,000"
+            "6750 expense; 20% annual rate",
+            "7200 expense; 20% annual rate",
+            "6750 expense; 25% annual rate",
+            "9000 expense; 20% annual rate"
           ],
-          "correctAnswer": "$3,600",
-          "Help": "Straight-line depreciation = (Cost - Salvage Value) / Useful Life. ($20,000 - $2,000) / 5 years = $18,000 / 5 = $3,600."
+          "correctAnswer": "6750 expense; 20% annual rate",
+          "Help": "Annual depreciation = (48000 - 3000) / 5 = 9000. Rate = 1/5 = 20%. First year (9 months) = 9000 x 9/12 = 6750.",
+          "difficulty": 3
         },
         {
-          "question": "Which depreciation method results in a higher depreciation expense in the early years of an asset's life?",
+          "question": "An asset costs 10000, salvage 1000, 4-year life. Year 2 depreciation under double-declining balance (DDB) vs. sum-of-years'-digits (SYD): which is higher?",
           "options": [
-            "Straight-line method",
-            "Units-of-production method",
-            "Sum-of-the-years' digits method",
-            "Salvage value method"
+            "DDB is higher in Year 2",
+            "SYD is higher in Year 2",
+            "Both are equal in Year 2",
+            "Cannot determine without computing both"
           ],
-          "correctAnswer": "Sum-of-the-years' digits method",
-          "Help": "Accelerated depreciation methods like sum-of-the-years' digits and double-declining balance recognize more depreciation expense in the initial years of an asset's useful life."
+          "correctAnswer": "SYD is higher in Year 2",
+          "Help": "DDB: 50% rate. Year 1 = 5000. Year 2 = 50% x 5000 = 2500. SYD: Sum = 10. Year 1 = 4/10 x 9000 = 3600. Year 2 = 3/10 x 9000 = 2700. SYD (2700) > DDB (2500) in Year 2.",
+          "difficulty": 4
         },
         {
-          "question": "The journal entry to record depreciation expense involves:",
+          "question": "Equipment cost 60000. Accumulated Depreciation has a 22000 credit balance. This year's depreciation is 8000. After posting the adjusting entry, what is the equipment's book value?",
           "options": [
-            "Debiting Cash, Crediting Depreciation Expense",
-            "Debiting Accumulated Depreciation, Crediting Depreciation Expense",
-            "Debiting Depreciation Expense, Crediting Accumulated Depreciation",
-            "Debiting Depreciation Expense, Crediting Cash"
+            "30000",
+            "38000",
+            "22000",
+            "30000 credit"
           ],
-          "correctAnswer": "Debiting Depreciation Expense, Crediting Accumulated Depreciation",
-          "Help": "Depreciation Expense is debited to recognize the expense, and Accumulated Depreciation (a contra-asset account) is credited to reduce the book value of the asset over time."
+          "correctAnswer": "30000",
+          "Help": "Book value = Cost - Accumulated Depreciation. After entry: Accumulated Depreciation = 22000 + 8000 = 30000. Book value = 60000 - 30000 = 30000. The entry: Debit Depreciation Expense 8000; Credit Accumulated Depreciation 8000.",
+          "difficulty": 3
         }
       ]
     },
@@ -1090,37 +1189,40 @@
       "topic": "Manual and Computerized Systems",
       "questions": [
         {
-          "question": "What is a significant advantage of computerized accounting systems over manual systems?",
+          "question": "Which feature of computerized accounting systems most directly strengthens internal control over financial reporting?",
           "options": [
-            "They require no human intervention.",
-            "They eliminate the need for understanding accounting principles.",
-            "They offer increased speed, accuracy, and efficiency in processing transactions.",
-            "They are completely immune to data security breaches."
+            "Automatic numbering and immutability of posted entries with user-access logs",
+            "Faster report generation",
+            "Elimination of all human error",
+            "Lower hardware costs than manual ledger books"
           ],
-          "correctAnswer": "They offer increased speed, accuracy, and efficiency in processing transactions.",
-          "Help": "Computerized systems automate many repetitive tasks, reducing manual errors and significantly speeding up the recording, processing, and reporting of financial data."
+          "correctAnswer": "Automatic numbering and immutability of posted entries with user-access logs",
+          "Help": "Computerized systems enforce sequential numbering, prevent silent modification of posted entries, and log all user activity - creating a strong audit trail. Speed is efficiency, not control. Errors can still occur (GIGO). Hardware cost is not the primary advantage.",
+          "difficulty": 3
         },
         {
-          "question": "Which software application is commonly used to perform calculations, create budgets, and generate various financial reports using formulas?",
+          "question": "In a spreadsheet, a formula in cell B10 reads =A*B. If this formula is copied from B10 to C12, what will the new formula read?",
           "options": [
-            "Word processor",
-            "Database management system",
-            "Electronic spreadsheet",
-            "Presentation software"
+            "=B*C",
+            "=A*B",
+            "=C*D",
+            "=*"
           ],
-          "correctAnswer": "Electronic spreadsheet",
-          "Help": "Electronic spreadsheets (like Microsoft Excel or Google Sheets) are powerful tools for financial analysis, modeling, and report generation due to their cell-based calculation capabilities."
+          "correctAnswer": "=B*C",
+          "Help": "Row references with $ are absolute (stay 5 and 2). Column references without $ are relative: B-C (one column right), B-C (one column right). So A-B, B-C. Result: =B*C.",
+          "difficulty": 2
         },
         {
-          "question": "When adapting accounting functions to a computerized system, a key consideration is to:",
+          "question": "During the transition from a manual to a computerized accounting system, what is the purpose of running both systems in parallel for a period?",
           "options": [
-            "Stop using all manual records immediately.",
-            "Ensure data integrity and proper system configuration.",
-            "Hire only IT specialists for all accounting roles.",
-            "Avoid any external software integrations."
+            "To verify the computerized system produces identical results before cutting over",
+            "To train staff on the new system while keeping the old as backup",
+            "To meet regulatory requirements for dual recordkeeping",
+            "To reduce workload by splitting transactions between systems"
           ],
-          "correctAnswer": "Ensure data integrity and proper system configuration.",
-          "Help": "Transitioning to a computerized system requires careful planning to ensure that financial data is accurately transferred, accounts are correctly set up, and the system functions as intended."
+          "correctAnswer": "To verify the computerized system produces identical results before cutting over",
+          "Help": "Parallel running validates that the new system outputs (trial balances, financial statements) match the manual system for the same transactions. It is a critical validation step before full migration.",
+          "difficulty": 3
         }
       ]
     },
@@ -1128,37 +1230,40 @@
       "topic": "Ethics",
       "questions": [
         {
-          "question": "Maintaining client confidentiality in accounting means:",
+          "question": "Under the AICPA Code of Professional Conduct, a CPA may disclose confidential client information without consent in which situation?",
           "options": [
-            "Sharing client information only with family members.",
-            "Discussing client data openly with colleagues who are not involved.",
-            "Keeping client financial information private and secure.",
-            "Using client data for personal investment decisions."
+            "In response to a validly issued subpoena",
+            "When discussing the client with a colleague at another firm",
+            "When the information would help the CPA other clients",
+            "After the professional relationship ends"
           ],
-          "correctAnswer": "Keeping client financial information private and secure.",
-          "Help": "Confidentiality is a cornerstone of professional ethics in accounting, requiring accountants to protect sensitive client information from unauthorized disclosure."
+          "correctAnswer": "In response to a validly issued subpoena",
+          "Help": "Confidentiality is paramount but has limited exceptions: valid subpoena, summons, or legal obligation. Peer discussion, client benefit, or relationship termination do not override the duty.",
+          "difficulty": 3
         },
         {
-          "question": "Which of the following best demonstrates professional conduct in an accounting role?",
+          "question": "An accountant discovers a material error in last year issued financial statements. According to professional standards, what is the appropriate course of action?",
           "options": [
-            "Prioritizing personal gain over client interests.",
-            "Consistently meeting deadlines and providing accurate information.",
-            "Sharing confidential company data with competitors.",
-            "Ignoring established company rules and policies."
+            "Inform management and those charged with governance; recommend restatement or disclosure",
+            "Correct it silently in the current year adjusting entries",
+            "Ignore it since the statements are already issued",
+            "Report it only if the client asks about it"
           ],
-          "correctAnswer": "Consistently meeting deadlines and providing accurate information.",
-          "Help": "Professional conduct involves diligence, accuracy, reliability, and adherence to ethical standards in all aspects of one's work."
+          "correctAnswer": "Inform management and those charged with governance; recommend restatement or disclosure",
+          "Help": "Due care and integrity require communicating known material errors to the appropriate parties and recommending correction (restatement or disclosure). Silent correction or concealment violates professional standards.",
+          "difficulty": 3
         },
         {
-          "question": "Implementing security measures for financial data primarily aims to:",
+          "question": "The three core objectives of information security for financial data are known as the CIA triad. What do they stand for?",
           "options": [
-            "Increase data entry speed.",
-            "Reduce the need for backups.",
-            "Minimize loss, prevent fraud, and maintain trust.",
-            "Share data more broadly across departments."
+            "Confidentiality, Integrity, Availability",
+            "Control, Integrity, Authentication",
+            "Confidentiality, Identification, Authorization",
+            "Compliance, Integrity, Auditability"
           ],
-          "correctAnswer": "Minimize loss, prevent fraud, and maintain trust.",
-          "Help": "Data security protects sensitive financial information from unauthorized access, alteration, or destruction, which is vital for preventing fraud and maintaining stakeholder trust."
+          "correctAnswer": "Confidentiality, Integrity, Availability",
+          "Help": "CIA triad: Confidentiality (authorized access only), Integrity (accuracy/completeness), Availability (accessible when needed). These guide security measure design for financial systems.",
+          "difficulty": 2
         }
       ]
     }

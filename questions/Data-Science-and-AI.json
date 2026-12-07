@@ -276,7 +276,7 @@
             "Grouping customers into segments based on purchase history",
             "Recognizing objects in an image"
           ],
-          "correctAnswer": "Predicting a continuous numerical value, suchs as house prices",
+          "correctAnswer": "Predicting a continuous numerical value, such as house prices",
           "Help": "Linear regression is a supervised learning algorithm used for predictive analysis where the output is a continuous variable."
         },
         {

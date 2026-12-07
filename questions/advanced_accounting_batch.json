@@ -1,0 +1,86 @@
+﻿[
+  {
+    "question": "A company's Balance Sheet shows total assets of $850,000 and total liabilities of $320,000. If the Income Statement reports net income of $95,000 for the period and no dividends were declared, what is the ending equity balance?",
+    "options": [
+      "$435,000",
+      "$530,000",
+      "$625,000",
+      "$720,000"
+    ],
+    "correctAnswer": "$625,000",
+    "Help": "Beginning equity = Assets - Liabilities = $850,000 - $320,000 = $530,000. Ending equity = Beginning equity + Net income = $530,000 + $95,000 = $625,000.",
+    "difficulty": 2
+  },
+  {
+    "question": "A product sells for $45 per unit with variable costs of $27 per unit. Fixed costs are $108,000. At what sales revenue level does the company break even?",
+    "options": [
+      "$180,000",
+      "$225,000",
+      "$270,000",
+      "$315,000"
+    ],
+    "correctAnswer": "$270,000",
+    "Help": "Contribution margin ratio = ($45 - $27) / $45 = 0.40. Breakeven sales = Fixed costs / CM ratio = $108,000 / 0.40 = $270,000.",
+    "difficulty": 2
+  },
+  {
+    "question": "Terms of 2/10, n/30 are offered on a $5,000 sale. The buyer returns $800 of goods on day 5 and pays the net amount on day 9. How much cash does the seller receive?",
+    "options": [
+      "$4,116",
+      "$4,200",
+      "$4,120",
+      "$4,080"
+    ],
+    "correctAnswer": "$4,116",
+    "Help": "Net purchase after return = $5,000 - $800 = $4,200. Discount = 2% of $4,200 = $84. Cash received = $4,200 - $84 = $4,116.",
+    "difficulty": 3
+  },
+  {
+    "question": "A company has fixed costs of $200,000 and a contribution margin ratio of 40%. If sales increase by $150,000, by how much will net income increase, assuming the tax rate is 25%?",
+    "options": [
+      "$37,500",
+      "$45,000",
+      "$60,000",
+      "$90,000"
+    ],
+    "correctAnswer": "$45,000",
+    "Help": "Incremental contribution margin = $150,000 × 40% = $60,000. After-tax increase = $60,000 × (1 - 0.25) = $45,000.",
+    "difficulty": 3
+  },
+  {
+    "question": "Beginning inventory was $42,000. Net purchases during the period totaled $185,000. A physical count reveals ending inventory of $38,500, but $3,000 of goods on consignment were incorrectly included in the count. What is the correct cost of goods sold?",
+    "options": [
+      "$185,500",
+      "$188,500",
+      "$191,500",
+      "$194,500"
+    ],
+    "correctAnswer": "$191,500",
+    "Help": "Correct ending inventory = $38,500 - $3,000 = $35,500. COGS = $42,000 + $185,000 - $35,500 = $191,500.",
+    "difficulty": 3
+  },
+  {
+    "question": "A seller issues a credit memorandum for $1,200 due to a sales allowance. The buyer had previously paid 40% of the original invoice within the discount period, earning a 2% cash discount. What is the net effect on the seller's accounts receivable?",
+    "options": [
+      "Decrease of $1,176",
+      "Decrease of $1,200",
+      "Decrease of $720",
+      "Decrease of $480"
+    ],
+    "correctAnswer": "Decrease of $1,200",
+    "Help": "A credit memorandum reduces the buyer's obligation by the full $1,200 regardless of prior partial payments or discounts taken. The allowance is applied to the remaining balance.",
+    "difficulty": 2
+  },
+  {
+    "question": "A sales compensation plan pays a base salary of $3,000 per month plus $15 per unit sold. In March, 2,400 units were sold. In April, 3,100 units were sold. Using the high-low method, what is the variable cost per unit and the fixed cost per month?",
+    "options": [
+      "$15 per unit; $3,000 fixed",
+      "$12 per unit; $3,000 fixed",
+      "$15 per unit; $6,000 fixed",
+      "$18 per unit; $3,000 fixed"
+    ],
+    "correctAnswer": "$15 per unit; $3,000 fixed",
+    "Help": "High-low: ($49,500 - $39,000) / (3,100 - 2,400) = $10,500 / 700 = $15/unit. Fixed = $39,000 - ($15 × 2,400) = $3,000.",
+    "difficulty": 3
+  }
+]

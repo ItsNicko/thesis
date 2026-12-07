@@ -1,0 +1,1311 @@
+{
+  "testName": "Acalympics Electives Focus",
+  "topics": [
+    {
+      "topic": "Electives",
+      "questions": [
+        {
+          "question": "An early 20th-century artistic movement centered in Paris broke subjects down into geometric planes and shapes. Which movement is characterized by this analytical approach?",
+          "options": [
+            "Cubism",
+            "Impressionism",
+            "Baroque",
+            "Surrealism"
+          ],
+          "correctAnswer": "Cubism",
+          "Help": "Cubism revolutionized painting by using geometric structures to depict forms from multiple viewpoints simultaneously.",
+          "topic": "Art movements",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner in track and field must leap over a rigid barrier placed on the running path. What is this standard event called?",
+          "options": [
+            "Hurdles",
+            "Discus",
+            "Long jump",
+            "Pole vault"
+          ],
+          "correctAnswer": "Hurdles",
+          "Help": "Hurdling requires athletes to sprint and clear structured frames set at regular intervals across the track.",
+          "topic": "Track and field",
+          "difficulty": 2
+        },
+        {
+          "question": "A manager monitors worker productivity and evaluates output against established operational goals. What is this administrative activity called?",
+          "options": [
+            "Control",
+            "Outsourcing",
+            "Diversification",
+            "Delegation"
+          ],
+          "correctAnswer": "Control",
+          "Help": "The control function in management ensures that actual organizational activities align with planned performance metrics.",
+          "topic": "Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer adjusts an exposure setting that controls how long the camera sensor is exposed to light. What is this mechanism called?",
+          "options": [
+            "Shutter speed",
+            "ISO rating",
+            "Focal length",
+            "Aperture diameter"
+          ],
+          "correctAnswer": "Shutter speed",
+          "Help": "Shutter speed dictates the duration for which light reaches the camera sensor, affecting motion blur and exposure.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A company measures the percentage of website visitors who complete a desired purchase or sign-up. What is this performance indicator called?",
+          "options": [
+            "Conversion rate",
+            "Bounce rate",
+            "Click-through rate",
+            "Retention rate"
+          ],
+          "correctAnswer": "Conversion rate",
+          "Help": "Conversion rate tracks user actions that translate casual traffic into valuable business outcomes.",
+          "topic": "Marketing metrics",
+          "difficulty": 2
+        },
+        {
+          "question": "An investor purchases a security representing ownership in a corporation, entitling them to a share of profits. What financial instrument is this?",
+          "options": [
+            "Equity",
+            "Bond",
+            "Annuity",
+            "Certificate of deposit"
+          ],
+          "correctAnswer": "Equity",
+          "Help": "Equity shares represent fractional ownership and residual claims on a company's assets and earnings.",
+          "topic": "Investments",
+          "difficulty": 2
+        },
+        {
+          "question": "In a team sport, a player uses their stick to propel a small rubber disc across the ice toward the opponent's goal. What is this sport?",
+          "options": [
+            "Ice hockey",
+            "Lacrosse",
+            "Field hockey",
+            "Curling"
+          ],
+          "correctAnswer": "Ice hockey",
+          "Help": "Ice hockey is played on an ice rink where skaters use sticks to maneuver a vulcanized rubber puck.",
+          "topic": "Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "An accountant subtracts the cost of goods sold from total revenue to determine the financial gain before operating expenses. What is this figure called?",
+          "options": [
+            "Gross profit",
+            "Net income",
+            "Operating revenue",
+            "Retained earnings"
+          ],
+          "correctAnswer": "Gross profit",
+          "Help": "Gross profit reflects the direct profitability of producing goods before accounting for general business expenses.",
+          "topic": "Accounting",
+          "difficulty": 2
+        },
+        {
+          "question": "A visual artist arranges various physical materials such as paper, photographs, and fabric onto a flat surface to create a single composition. What is this technique called?",
+          "options": [
+            "Collage",
+            "Etching",
+            "Fresco",
+            "Lithography"
+          ],
+          "correctAnswer": "Collage",
+          "Help": "Collage involves gluing different artistic elements and media onto a foundational backing to produce a unified piece.",
+          "topic": "Art techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner on a track field carries a rigid baton and passes it to a teammate within a designated transition zone. What is this type of running race called?",
+          "options": [
+            "A relay race",
+            "A sprint",
+            "A hurdle race",
+            "A steeplechase"
+          ],
+          "correctAnswer": "A relay race",
+          "Help": "A relay race involves a team of runners passing a baton consecutively.",
+          "topic": "Track and field",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer adjusts a mechanism inside the lens that regulates the size of the opening through which light enters the camera. What is this mechanism called?",
+          "options": [
+            "The aperture",
+            "The shutter",
+            "The ISO sensor",
+            "The focal ring"
+          ],
+          "correctAnswer": "The aperture",
+          "Help": "Aperture controls the size of the lens opening, influencing exposure and depth of field.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A company issues a fixed-income financial instrument that obligates the issuer to pay periodic interest and return the principal upon maturity. What is this security called?",
+          "options": [
+            "A bond",
+            "A stock share",
+            "A mutual fund",
+            "A commodity option"
+          ],
+          "correctAnswer": "A bond",
+          "Help": "Bonds are debt securities where an investor loans money to an entity with scheduled interest payments.",
+          "topic": "Finance",
+          "difficulty": 2
+        },
+        {
+          "question": "An early 20th-century artistic movement sought to capture the psychological experience of dreams and the unconscious mind through bizarre, dreamlike imagery. What is this movement called?",
+          "options": [
+            "Surrealism",
+            "Impressionism",
+            "Realism",
+            "Baroque"
+          ],
+          "correctAnswer": "Surrealism",
+          "Help": "Surrealism explored the subconscious mind, featuring dream-like and illogical scenes.",
+          "topic": "Art",
+          "difficulty": 2
+        },
+        {
+          "question": "A restaurant manager subtracts all operating expenses, taxes, and interest from total revenue to find the final net earnings for the period. What is this resulting figure called?",
+          "options": [
+            "Net income",
+            "Gross profit",
+            "Operating revenue",
+            "Contribution margin"
+          ],
+          "correctAnswer": "Net income",
+          "Help": "Net income represents the total profit remaining after all expenses are deducted from total revenue.",
+          "topic": "Business",
+          "difficulty": 2
+        },
+        {
+          "question": "A swimmer executes a stroke while lying on their chest, alternating powerful arm recoveries above the water paired with a fluttering leg kick. What swimming stroke is this?",
+          "options": [
+            "Freestyle",
+            "Breaststroke",
+            "Backstroke",
+            "Butterfly"
+          ],
+          "correctAnswer": "Freestyle",
+          "Help": "Freestyle, often using the front crawl, features alternating arm movements over the water and a flutter kick.",
+          "topic": "Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner clears the final hurdle and accelerates intensely along the last straight path of the track toward the finish line. What is this final segment of a race commonly called?",
+          "options": [
+            "The home stretch",
+            "The breakaway lane",
+            "The closing circle",
+            "The winning sector"
+          ],
+          "correctAnswer": "The home stretch",
+          "Help": "The home stretch is the final straight portion of a track where athletes sprint to the finish.",
+          "topic": "Track and Field",
+          "difficulty": 2
+        },
+        {
+          "question": "A team leader regularly holds informal check-ins, actively listens to concerns, and adjusts workloads to prevent burnout among staff members. What management practice is this?",
+          "options": [
+            "Employee well-being support",
+            "Strategic resource allocation",
+            "Operational process auditing",
+            "Customer relationship tracking"
+          ],
+          "correctAnswer": "Employee well-being support",
+          "Help": "Well-being support focuses on maintaining worker health, morale, and preventing occupational burnout.",
+          "topic": "Human Resources and Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer shifts the camera settings to control how sensitive the image sensor is to incoming light during a low-light indoor shoot. What setting is being adjusted?",
+          "options": [
+            "ISO",
+            "Focal length",
+            "White balance",
+            "Shutter speed"
+          ],
+          "correctAnswer": "ISO",
+          "Help": "ISO measures the camera sensor's sensitivity to light, allowing shooting in dim environments.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A basketball player maneuvers the ball low to the floor with rapid hand movements while moving past defenders without committing a violation. What is this essential skill called?",
+          "options": [
+            "Dribbling",
+            "Pivoting",
+            "Passing",
+            "Rebounding"
+          ],
+          "correctAnswer": "Dribbling",
+          "Help": "Dribbling involves bouncing the ball continuously with one hand while walking or running.",
+          "topic": "Basketball",
+          "difficulty": 2
+        },
+        {
+          "question": "A sculptor carves away marble to reveal a smooth, flowing human form that catches light across its polished curves. Which element of art is primarily emphasized by these light transitions?",
+          "options": [
+            "Form",
+            "Texture",
+            "Line",
+            "Hue"
+          ],
+          "correctAnswer": "Form",
+          "Help": "Form refers to the three-dimensional volume and mass of an object, enhanced by light and shadow.",
+          "topic": "Visual Arts",
+          "difficulty": 2
+        },
+        {
+          "question": "A soccer player uses the top of their foot to stop an airborne cross and bring it instantly to the ground under control. What is this fundamental skill called?",
+          "options": [
+            "Trapping",
+            "Tackling",
+            "Heading",
+            "Shielding"
+          ],
+          "correctAnswer": "Trapping",
+          "Help": "Trapping is the act of receiving and controlling a moving ball using various body parts.",
+          "topic": "Soccer",
+          "difficulty": 2
+        },
+        {
+          "question": "A project manager creates a visual timeline charting tasks along horizontal bars to show start dates, durations, and completion deadlines. What is this planning diagram called?",
+          "options": [
+            "A Gantt chart",
+            "A scatter plot",
+            "A balance sheet",
+            "A flow network"
+          ],
+          "correctAnswer": "A Gantt chart",
+          "Help": "A Gantt chart illustrates a project schedule, showing the dependency and timing of various tasks.",
+          "topic": "Project Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner on a track field takes off from a starting block using a low crouch and explosive push to maximize acceleration at the sound of the starting pistol. What is this beginning phase of a sprint race called?",
+          "options": [
+            "The start",
+            "The acceleration phase",
+            "The blocks launch",
+            "The initial takeoff"
+          ],
+          "correctAnswer": "The start",
+          "Help": "The start sets the sprinter into motion from the blocks.",
+          "topic": "Track and Field",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer attaches a filter to the front of a camera lens to block polarized light waves, successfully reducing glare from water surfaces and deepening the blue of the sky. What filter is being used?",
+          "options": [
+            "A polarizing filter",
+            "A neutral density filter",
+            "An ultraviolet glass",
+            "A graduated warmth filter"
+          ],
+          "correctAnswer": "A polarizing filter",
+          "Help": "Polarizing filters cut reflections and enhance sky contrast.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A financial analyst examines a company's ability to cover its short-term obligations using its most liquid assets without relying on inventory sales. Which ratio is typically calculated for this assessment?",
+          "options": [
+            "Quick ratio",
+            "Current ratio",
+            "Debt-to-equity ratio",
+            "Asset turnover ratio"
+          ],
+          "correctAnswer": "Quick ratio",
+          "Help": "The quick ratio measures immediate short-term liquidity.",
+          "topic": "Finance",
+          "difficulty": 2
+        },
+        {
+          "question": "A tennis player hits the ball using a swing where the palm of the hand faces the direction of the stroke, contacting the ball on the dominant side of the body. What is this stroke called?",
+          "options": [
+            "A forehand",
+            "A backhand",
+            "An overhead smash",
+            "A baseline drive"
+          ],
+          "correctAnswer": "A forehand",
+          "Help": "A forehand uses the palm-leading side of the body.",
+          "topic": "Tennis",
+          "difficulty": 2
+        },
+        {
+          "question": "An artist creates a mural by applying pigments directly onto wet lime plaster so that the plaster absorbs the color and becomes a permanent part of the wall. What is this traditional painting method called?",
+          "options": [
+            "Fresco",
+            "Tempera",
+            "Gouache",
+            "Encaustic"
+          ],
+          "correctAnswer": "Fresco",
+          "Help": "Fresco painting bonds pigment directly into wet plaster.",
+          "topic": "Fine Arts",
+          "difficulty": 2
+        },
+        {
+          "question": "A corporate executive establishes a clear, inspiring direction for the company over the next decade, focusing on innovation and global expansion. Which term best describes this forward-looking statement?",
+          "options": [
+            "A vision statement",
+            "A mission statement",
+            "A strategic objective",
+            "A corporate charter"
+          ],
+          "correctAnswer": "A vision statement",
+          "Help": "A vision statement outlines a long-term inspirational future.",
+          "topic": "Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A cyclist shifts gears to a larger rear sprocket to ease the effort required while climbing a steep incline on a road course. What fundamental mechanical advantage is being utilized?",
+          "options": [
+            "Increased torque",
+            "Higher top speed",
+            "Reduced friction",
+            "Balanced momentum"
+          ],
+          "correctAnswer": "Increased torque",
+          "Help": "Lower gear ratios increase torque for climbing hills.",
+          "topic": "Cycling",
+          "difficulty": 2
+        },
+        {
+          "question": "An accountant uses double-entry bookkeeping to record a transaction where an asset account increases while a liability account simultaneously increases by the exact same amount. What is the fundamental accounting equation being maintained?",
+          "options": [
+            "Assets equals liabilities plus equity",
+            "Revenue minus expenses equals net income",
+            "Current assets minus current liabilities equals working capital",
+            "Cash inflows minus cash outflows equals net cash change"
+          ],
+          "correctAnswer": "Assets equals liabilities plus equity",
+          "Help": "The balance sheet equation must always remain in equilibrium.",
+          "topic": "Accounting",
+          "difficulty": 2
+        },
+        {
+          "question": "An artist creates a textured surface by mixing thick paint with sand and applying it heavily with a palette knife so that the dried medium physically stands out from the canvas. What is this painting technique called?",
+          "options": [
+            "Impasto",
+            "Sfumato",
+            "Pointillism",
+            "Underpainting"
+          ],
+          "correctAnswer": "Impasto",
+          "Help": "Impasto involves laying paint on a surface in very thick layers that stand out.",
+          "topic": "Art Techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner in track and field clears a high horizontal bar by launching their body head-first and arching their back over the bar before landing on a cushioned mat. What is this specific jumping technique called?",
+          "options": [
+            "The Fosbury flop",
+            "The Western roll",
+            "The scissors jump",
+            "The straddle technique"
+          ],
+          "correctAnswer": "The Fosbury flop",
+          "Help": "The Fosbury flop is the dominant high jump technique used in modern athletics.",
+          "topic": "Track and Field",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer uses a studio setup where the main light source is placed at an angle behind the subject, illuminating the outline of their hair and shoulders to separate them from a dark background. What is this specialized lighting called?",
+          "options": [
+            "Rim lighting",
+            "Butterfly lighting",
+            "Split illumination",
+            "Broad lighting setup"
+          ],
+          "correctAnswer": "Rim lighting",
+          "Help": "Rim lighting creates a bright edge around the subject to isolate them visually from the background.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A volleyball player lunges low to the ground and extends one flat arm underneath a rapidly dropping ball just inches above the floor, sending it upward to a teammate. What is this defensive save called?",
+          "options": [
+            "A dig",
+            "A spike",
+            "A block",
+            "A service ace"
+          ],
+          "correctAnswer": "A dig",
+          "Help": "A dig is a defensive maneuver used to prevent the ball from hitting the floor after an opponent's attack.",
+          "topic": "Volleyball",
+          "difficulty": 2
+        },
+        {
+          "question": "An enterprise organization evaluates external macroeconomic trends, technological shifts, and regulatory changes that could impact its future growth trajectory. Which strategic assessment framework categorizes these external macro forces?",
+          "options": [
+            "PESTEL analysis",
+            "Value chain analysis",
+            "Core competency audit",
+            "Balanced scorecard review"
+          ],
+          "correctAnswer": "PESTEL analysis",
+          "Help": "PESTEL examines Political, Economic, Social, Technological, Environmental, and Legal factors.",
+          "topic": "Strategic Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A printmaker carves away the non-image areas of a smooth linoleum block, rolls ink onto the remaining raised surface, and presses paper onto it to create multiple identical prints. What printmaking method is this?",
+          "options": [
+            "Linocut",
+            "Etching",
+            "Lithography",
+            "Screen printing"
+          ],
+          "correctAnswer": "Linocut",
+          "Help": "Linocut is a relief printmaking technique where a design is cut into a linoleum surface.",
+          "topic": "Printmaking",
+          "difficulty": 2
+        },
+        {
+          "question": "A badminton player strikes the shuttlecock with an overhead stroke, driving it steeply and with great force downward into the opponent's court. What is this offensive shot called?",
+          "options": [
+            "A smash",
+            "A clear shot",
+            "A drop shot",
+            "A drive return"
+          ],
+          "correctAnswer": "A smash",
+          "Help": "A smash is an aggressive, powerful overhead shot intended to end the rally immediately.",
+          "topic": "Badminton",
+          "difficulty": 2
+        },
+        {
+          "question": "A human resources department tracks the percentage of employees who leave the organization over a specific annual period, prompting management to investigate workplace satisfaction. What is this metric called?",
+          "options": [
+            "Turnover rate",
+            "Retention index",
+            "Attrition baseline",
+            "Mobility coefficient"
+          ],
+          "correctAnswer": "Turnover rate",
+          "Help": "Turnover rate measures the frequency with which employees leave an organization and need replacement.",
+          "topic": "Human Resources",
+          "difficulty": 2
+        },
+        {
+          "question": "A digital marketer tracks the total revenue generated from an online advertising campaign divided by the total amount spent running those ads to evaluate financial effectiveness. What is this metric called?",
+          "options": [
+            "Return on ad spend",
+            "Cost per acquisition",
+            "Click-through ratio",
+            "Customer lifetime value"
+          ],
+          "correctAnswer": "Return on ad spend",
+          "Help": "Return on ad spend (ROAS) evaluates how much revenue a company receives for every dollar spent on advertising.",
+          "topic": "Digital Marketing",
+          "difficulty": 2
+        },
+        {
+          "question": "A basketball player receives a pass while running at high speed, catches the ball cleanly, takes two running steps to gather balance, and then launches directly upward into the air toward the basket without putting the ball down on the floor. What is this legal motion called?",
+          "options": [
+            "A jump stop",
+            "A pivot step",
+            "A legal gather step",
+            "A triple threat move"
+          ],
+          "correctAnswer": "A legal gather step",
+          "Help": "Players are permitted a gather and two steps after catching the ball.",
+          "topic": "Basketball rules",
+          "difficulty": 2
+        },
+        {
+          "question": "A painter lays down a wet layer of oil paint directly into another wet layer of paint already on the canvas, allowing the colors to blend smoothly together right on the surface. What traditional painting method is this?",
+          "options": [
+            "Underpainting technique",
+            "Sgraffito method",
+            "Wet-on-wet technique",
+            "Scumbling technique"
+          ],
+          "correctAnswer": "Wet-on-wet technique",
+          "Help": "Wet-on-wet, oralla prima, involves painting into wet layers directly.",
+          "topic": "Painting techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "An enterprise assesses potential political instability, currency exchange fluctuations, and international trade tariffs before expanding operations into a new overseas territory. What type of assessment is the organization conducting?",
+          "options": [
+            "A country risk analysis",
+            "A competitor matrix",
+            "An internal audit review",
+            "A feasibility check"
+          ],
+          "correctAnswer": "A country risk analysis",
+          "Help": "Country risk analysis evaluates external macroeconomic and geopolitical hazards abroad.",
+          "topic": "International business strategy",
+          "difficulty": 2
+        },
+        {
+          "question": "A golfer strikes the ball from the tee box on a long par-5 hole, sending it soaring down the fairway toward the green with tremendous distance. What common term describes this powerful initial drive?",
+          "options": [
+            "A chip shot",
+            "A long tee shot",
+            "A pitch shot",
+            "A drive"
+          ],
+          "correctAnswer": "A drive",
+          "Help": "A drive is the long-distance shot typically executed from the teeing ground.",
+          "topic": "Golf terminology",
+          "difficulty": 2
+        },
+        {
+          "question": "A digital marketing team tracks the total number of unique users who click on an online display advertisement divided by the total number of times that specific advertisement was displayed on web pages. What performance indicator is this?",
+          "options": [
+            "Cost per acquisition",
+            "Click-through rate",
+            "Impression share",
+            "Engagement rate"
+          ],
+          "correctAnswer": "Click-through rate",
+          "Help": "Click-through rate measures the proportion of viewers who click an ad.",
+          "topic": "Digital marketing metrics",
+          "difficulty": 2
+        },
+        {
+          "question": "A sculptor uses a metal loop tool to scrape away thin ribbons of damp clay from a rotating vessel on a potter's wheel to refine its shape and wall thickness. What traditional ceramic process is this?",
+          "options": [
+            "Wedging the clay",
+            "Trimming the piece",
+            "Glazing the surface",
+            "Scoring the joints"
+          ],
+          "correctAnswer": "Trimming the piece",
+          "Help": "Trimming involves carving excess clay from leather-hard pottery.",
+          "topic": "Sculpture and ceramics",
+          "difficulty": 2
+        },
+        {
+          "question": "A company creates an internal communication channel where employees from different departments share feedback, recognize peer achievements, and participate in collaborative discussions. What organizational objective does this practice primarily support?",
+          "options": [
+            "Employee engagement",
+            "Financial auditing",
+            "Supply chain tracking",
+            "Asset management"
+          ],
+          "correctAnswer": "Employee engagement",
+          "Help": "Internal communication platforms foster strong employee engagement and morale.",
+          "topic": "Human resources management",
+          "difficulty": 2
+        },
+        {
+          "question": "A tennis player executing a groundstroke imparts rapid forward spin on the ball by brushing the racket strings upward across the back of the ball during contact. What is the primary effect of this spin?",
+          "options": [
+            "It causes the ball to float unpredictably in the air",
+            "It makes the ball curve sharply to the left side",
+            "It causes the ball to dip quickly and bounce high",
+            "It stops the ball dead upon hitting the court"
+          ],
+          "correctAnswer": "It causes the ball to dip quickly and bounce high",
+          "Help": "Topspin creates aerodynamic forces that pull the ball down into the court with a high bounce.",
+          "topic": "Tennis techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer shifts the focus ring on a camera lens so that objects located twenty feet away are sharply defined, while elements in the immediate foreground and distant background blur softly. What fundamental optical property is being manipulated?",
+          "options": [
+            "Shutter speed duration",
+            "Point of focus",
+            "Sensor exposure latitude",
+            "Focal length magnification"
+          ],
+          "correctAnswer": "Point of focus",
+          "Help": "Adjusting the focus ring determines the specific plane of sharpest clarity in an image.",
+          "topic": "Focus",
+          "difficulty": 2
+        },
+        {
+          "question": "A basketball player jumps near the rim, catches a rebound in mid-air, and lands firmly on both feet while holding the ball before pivoting to pass. Which legal maneuver has the player successfully executed?",
+          "options": [
+            "A legal two-foot jump stop",
+            "An illegal traveling violation",
+            "A double dribble infraction",
+            "A designated pivot foot pivot"
+          ],
+          "correctAnswer": "A legal two-foot jump stop",
+          "Help": "Landing simultaneously on both feet allows a player to establish either foot as a pivot.",
+          "topic": "Basketball mechanics",
+          "difficulty": 2
+        },
+        {
+          "question": "A soccer player sprints down the flank, receives a long cross, and uses the inside of the foot to redirect the rolling ball smoothly along the ground into the path of an oncoming teammate. What fundamental skill has been demonstrated?",
+          "options": [
+            "A precise tactical pass",
+            "An airborne defensive clearance",
+            "A high-velocity volley strike",
+            "A defensive shielding tackle"
+          ],
+          "correctAnswer": "A precise tactical pass",
+          "Help": "Redirecting a ball to a teammate constitutes a pass.",
+          "topic": "Soccer skills",
+          "difficulty": 2
+        },
+        {
+          "question": "A painter applies a heavily diluted wash of dark burnt umber paint across a dried light-colored canvas, allowing the pigment to settle into the recessed crevices of a textured surface to simulate aging. What artistic technique is this?",
+          "options": [
+            "An antiquing wash",
+            "A heavy impasto stroke",
+            "A flat color blocking",
+            "A dry brush highlight"
+          ],
+          "correctAnswer": "An antiquing wash",
+          "Help": "Using thin washes that settle into recesses creates an aged or weathered appearance.",
+          "topic": "Painting techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "An early 20th-century art movement rejected traditional artistic perspectives in favor of fragmented geometric planes, showing multiple viewpoints of an object simultaneously on a flat canvas. What is this movement called?",
+          "options": [
+            "Cubism",
+            "Realism",
+            "Baroque",
+            "Impressionism"
+          ],
+          "correctAnswer": "Cubism",
+          "Help": "Cubism broke subjects down into geometric shapes and multiple overlapping perspectives.",
+          "topic": "Art history",
+          "difficulty": 2
+        },
+        {
+          "question": "A tennis player moves quickly toward the net to meet an opponent's high lob, jumping upward to strike the ball downward with maximum power before it can bounce. What is this overhead attacking stroke called?",
+          "options": [
+            "A tennis smash",
+            "A baseline drive",
+            "A defensive chop",
+            "A crosscourt drop"
+          ],
+          "correctAnswer": "A tennis smash",
+          "Help": "An overhead shot hit with high velocity is known as a smash or overhead.",
+          "topic": "Tennis strokes",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner in track and field clears a low barrier placed at regular intervals along a straight path without breaking stride. What is this track event called?",
+          "options": [
+            "Steeplechase",
+            "Hurdle race",
+            "Sprint medley",
+            "Marathon relay"
+          ],
+          "correctAnswer": "Hurdle race",
+          "Help": "A hurdle race involves athletes jumping over a series of barriers while sprinting down the track.",
+          "topic": "Track and Field",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer selects a slow shutter speed to allow light to gather over several seconds while capturing a cascading waterfall, creating a smooth, silky blur. What visual effect is achieved?",
+          "options": [
+            "Motion blur",
+            "High-speed freeze",
+            "Sharp panning",
+            "Deep focus"
+          ],
+          "correctAnswer": "Motion blur",
+          "Help": "Motion blur occurs when moving elements register as streaks across the image sensor due to an extended exposure time.",
+          "topic": "Photography Techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "A basketball player jumps in the air to catch a pass but lands back on the floor without releasing the ball or starting a dribble, moving one foot while keeping the other planted. What is this legal footwork called?",
+          "options": [
+            "A pivot",
+            "A travel",
+            "A crossover",
+            "A screen"
+          ],
+          "correctAnswer": "A pivot",
+          "Help": "A pivot allows a player to step in any direction with one foot while the other foot stays fixed to the floor.",
+          "topic": "Basketball Rules",
+          "difficulty": 2
+        },
+        {
+          "question": "A soccer coach organizes a training drill where players practice passing the ball quickly among themselves in a confined grid while defenders try to intercept it. What is this classic training exercise commonly called?",
+          "options": [
+            "A rondo",
+            "A scrimmage",
+            "A set piece",
+            "A penalty shootout"
+          ],
+          "correctAnswer": "A rondo",
+          "Help": "A rondo is a possession-based practice game where a small group keeps the ball away from fewer defenders.",
+          "topic": "Soccer Training",
+          "difficulty": 2
+        },
+        {
+          "question": "A tennis player strikes the ball with a swing where the back of the hand faces the direction of the stroke, contacting the ball on the non-dominant side of the body. What is this stroke called?",
+          "options": [
+            "A backhand",
+            "A forehand",
+            "A drop shot",
+            "A volley"
+          ],
+          "correctAnswer": "A backhand",
+          "Help": "A backhand stroke is executed with the back of the hand leading the motion across the body.",
+          "topic": "Tennis Techniques",
+          "difficulty": 2
+        },
+        {
+          "question": "A golfer uses a specialized club with a heavily lofted face to blast the ball out of a deep sand hazard and onto the putting green. What is this specific club called?",
+          "options": [
+            "A sand wedge",
+            "A putter",
+            "A driving iron",
+            "A hybrid wood"
+          ],
+          "correctAnswer": "A sand wedge",
+          "Help": "A sand wedge is designed with a wide sole and high loft to lift balls cleanly out of sand traps.",
+          "topic": "Golf Equipment",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner in track and field maintains a steady stride while completing a full oval lap around the stadium track, finishing right where they started. What is the standard length of this outdoor running track?",
+          "options": [
+            "400 meters",
+            "800 meters",
+            "200 meters",
+            "1,500 meters"
+          ],
+          "correctAnswer": "400 meters",
+          "Help": "Standard outdoor running tracks measure 400 meters around the inner lane.",
+          "topic": "Track and Field",
+          "difficulty": 2
+        },
+        {
+          "question": "An artist carefully applies liquid gum arabic and stone to prepare a flat matrix, then rolls greasy ink that adheres only to the drawn image areas before pressing it onto paper. What printmaking process is this?",
+          "options": [
+            "Lithography",
+            "Screen printing",
+            "Intaglio engraving",
+            "Woodblock carving"
+          ],
+          "correctAnswer": "Lithography",
+          "Help": "Lithography relies on the chemical repulsion of oil and water on a flat stone or metal plate.",
+          "topic": "Visual Arts",
+          "difficulty": 2
+        },
+        {
+          "question": "A financial manager calculates the proportion of total debt financing relative to shareholders' equity to evaluate how a company is funding its overall operations. What is this metric called?",
+          "options": [
+            "Debt-to-equity ratio",
+            "Current liquidity ratio",
+            "Asset turnover rate",
+            "Operating margin"
+          ],
+          "correctAnswer": "Debt-to-equity ratio",
+          "Help": "The debt-to-equity ratio compares a company's total liabilities to its shareholder equity.",
+          "topic": "Finance",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer adjusts the camera's mechanical aperture blades to create a very wide opening, allowing a flood of light to hit the sensor and resulting in a shallow zone of sharp focus. What term describes this physical lens opening?",
+          "options": [
+            "Aperture",
+            "Shutter speed",
+            "ISO rating",
+            "Focal length"
+          ],
+          "correctAnswer": "Aperture",
+          "Help": "Aperture refers to the opening in a lens through which light passes to enter the camera body.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A business team uses sticky notes on a wall to map out every single touchpoint a user experiences when interacting with their software product over time. What is this analytical tool called?",
+          "options": [
+            "Customer journey map",
+            "Balance sheet forecast",
+            "Organizational chart",
+            "Competitor matrix"
+          ],
+          "correctAnswer": "Customer journey map",
+          "Help": "A customer journey map visually illustrates the complete experience a customer has with a brand.",
+          "topic": "Business Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A golfer uses a putter on the manicured grass surrounding the cup to gently roll the ball across the turf rather than lofting it through the air. What is this smooth playing surface called?",
+          "options": [
+            "The green",
+            "The fairway",
+            "The rough",
+            "The tee box"
+          ],
+          "correctAnswer": "The green",
+          "Help": "The green is the specially prepared area of short grass surrounding the hole on a golf course.",
+          "topic": "Sports",
+          "difficulty": 2
+        },
+        {
+          "question": "An art movement originating in the early 20th century featured dreamlike, bizarre scenes and illogical juxtapositions designed to tap into the subconscious mind. What is this movement called?",
+          "options": [
+            "Surrealism",
+            "Impressionism",
+            "Realism",
+            "Neoclassicism"
+          ],
+          "correctAnswer": "Surrealism",
+          "Help": "Surrealism explored the subconscious and dream imagery through uncanny and fantastical visual compositions.",
+          "topic": "Art History",
+          "difficulty": 2
+        },
+        {
+          "question": "A project manager creates a visual network diagram that maps out task dependencies using nodes and arrows to calculate the longest sequence of dependent steps. What is this scheduling method called?",
+          "options": [
+            "Critical path method",
+            "SWOT analysis framework",
+            "Break-even calculation",
+            "Balance sheet audit"
+          ],
+          "correctAnswer": "Critical path method",
+          "Help": "The critical path method identifies the longest sequence of dependent tasks that determines project duration.",
+          "topic": "Project Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner in track and field passes a baton to a teammate within a designated marked zone on the oval track. What is this specific relay exchange area called?",
+          "options": [
+            "The exchange zone",
+            "The transition box",
+            "The handover strip",
+            "The baton sector"
+          ],
+          "correctAnswer": "The exchange zone",
+          "Help": "The exchange zone is the specific area on the track where relay runners must complete the baton pass.",
+          "topic": "Track and Field",
+          "difficulty": 2
+        },
+        {
+          "question": "An artist dips a coarse-bristled brush into paint and pulls a blade across the bristles to spray a fine mist of tiny colored droplets onto paper. What is this traditional artistic technique called?",
+          "options": [
+            "Spattering",
+            "Airbrushing",
+            "Stippling",
+            "Dusting"
+          ],
+          "correctAnswer": "Spattering",
+          "Help": "Spattering creates a textured field of fine paint dots by flicking a loaded brush.",
+          "topic": "Visual Arts",
+          "difficulty": 2
+        },
+        {
+          "question": "A financial analyst calculates the percentage by which a company's net income exceeds its total shareholder equity to evaluate how efficiently management uses equity to generate profits. What is this metric called?",
+          "options": [
+            "Return on equity",
+            "Profit margin ratio",
+            "Asset utilization rate",
+            "Earnings per share"
+          ],
+          "correctAnswer": "Return on equity",
+          "Help": "Return on equity measures profitability relative to the money invested by shareholders.",
+          "topic": "Finance",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer attaches a glass filter to the camera lens that blocks ultraviolet rays and reduces atmospheric haze in distant outdoor landscapes without altering exposure settings. What is this filter commonly called?",
+          "options": [
+            "A UV filter",
+            "A neutral density filter",
+            "A polarizing filter",
+            "A warming filter"
+          ],
+          "correctAnswer": "A UV filter",
+          "Help": "A UV filter is primarily used to protect the front lens element and cut through atmospheric haze.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A project manager creates a horizontal bar chart that illustrates a project schedule, displaying task durations, start dates, and completion milestones across a timeline. What is this popular chart called?",
+          "options": [
+            "A Gantt chart",
+            "A PERT diagram",
+            "A milestone matrix",
+            "A workflow timeline"
+          ],
+          "correctAnswer": "A Gantt chart",
+          "Help": "A Gantt chart is a project management tool that maps tasks against a calendar timeline.",
+          "topic": "Project Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A tennis player hits a ball so that it travels with a very low trajectory, skimming just inches above the net with minimal arc and deep placement. What is this type of powerful, flat shot often called?",
+          "options": [
+            "A drive",
+            "A lob",
+            "A drop shot",
+            "A block"
+          ],
+          "correctAnswer": "A drive",
+          "Help": "A drive is a hard, flat groundstroke hit deep into the opponent's court.",
+          "topic": "Tennis",
+          "difficulty": 2
+        },
+        {
+          "question": "A golfer strikes the ball from a sandy hazard, and it lands softly on the putting green, rolling directly toward the hole and coming to rest inches away. What is this skillful approach shot commonly called?",
+          "options": [
+            "A bunker shot",
+            "A chip-in",
+            "A recovery putt",
+            "An approach save"
+          ],
+          "correctAnswer": "A bunker shot",
+          "Help": "A bunker shot successfully extracts the ball from a sand trap onto the playing surface.",
+          "topic": "Golf",
+          "difficulty": 2
+        },
+        {
+          "question": "A printmaker carves fine lines directly into a bare metal plate using a sharp steel stylus, raising a small metal burr that holds ink to create rich, velvety printed lines. What is this intaglio printing method called?",
+          "options": [
+            "Drypoint",
+            "Etching",
+            "Engraving",
+            "Aquatint"
+          ],
+          "correctAnswer": "Drypoint",
+          "Help": "Drypoint involves scratching directly into a metal plate, creating a characteristic burr that softens the printed lines.",
+          "topic": "Printmaking",
+          "difficulty": 2
+        },
+        {
+          "question": "A business leader sets clear behavioral standards, enforces ethical practices across all departments, and acts as a role model for honesty and transparency. Which organizational element is being actively reinforced?",
+          "options": [
+            "Business ethics and corporate culture",
+            "The annual financial audit report",
+            "External stakeholder relations strategy",
+            "Operational inventory control policies"
+          ],
+          "correctAnswer": "Business ethics and corporate culture",
+          "Help": "Ethical leadership and modeled behavior shape the internal norms and values of an organization.",
+          "topic": "Business Culture",
+          "difficulty": 2
+        },
+        {
+          "question": "An artist mixes a small amount of black pigment into a pure blue paint to darken its overall value and create a deep evening shadow effect. What is this resulting darker version of the color called?",
+          "options": [
+            "A shade",
+            "A tint",
+            "A tone",
+            "A neutral"
+          ],
+          "correctAnswer": "A shade",
+          "Help": "Adding black to a color produces a shade, while adding white produces a tint.",
+          "topic": "Color Theory",
+          "difficulty": 2
+        },
+        {
+          "question": "A golfer addresses the ball on the putting green, carefully reads the slope of the turf, and strokes the ball so that it rolls smoothly across the surface directly toward the cup. What is this specific stroke called?",
+          "options": [
+            "A putt",
+            "A chip",
+            "A drive",
+            "A pitch"
+          ],
+          "correctAnswer": "A putt",
+          "Help": "A putt is a gentle stroke used on the green to roll the ball along the ground toward the hole.",
+          "topic": "Golf",
+          "difficulty": 2
+        },
+        {
+          "question": "A company analyzes its internal workforce demographics, evaluates upcoming industry trends, and plans targeted recruitment campaigns to fill anticipated future skill shortages. Which administrative function is carrying out this planning?",
+          "options": [
+            "Human resource planning",
+            "Supply chain management",
+            "Quality assurance testing",
+            "Public relations management"
+          ],
+          "correctAnswer": "Human resource planning",
+          "Help": "HR planning involves anticipating staffing needs and aligning recruitment strategies with future organizational goals.",
+          "topic": "Human Resources",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer uses a camera setting that delays the closing of the shutter for several seconds after the button is pressed, allowing enough light to record a bright image in a very dark room. What camera setting is being adjusted?",
+          "options": [
+            "Shutter speed",
+            "Aperture blades",
+            "ISO sensitivity",
+            "Focal length"
+          ],
+          "correctAnswer": "Shutter speed",
+          "Help": "Shutter speed controls the duration that light is allowed to hit the camera sensor.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A tennis player strikes the ball with a smooth, sweeping motion where the palm of the hand faces forward in the direction of the intended shot, contacting the ball on the dominant side of the body. What is this foundational stroke called?",
+          "options": [
+            "A forehand",
+            "A backhand",
+            "An overhead smash",
+            "A volley"
+          ],
+          "correctAnswer": "A forehand",
+          "Help": "The forehand is executed with the palm facing forward on the dominant side.",
+          "topic": "Tennis",
+          "difficulty": 2
+        },
+        {
+          "question": "A project manager reviews the sequence of dependent tasks, identifies the longest path of critical activities, and determines the absolute minimum time required to complete the entire project. What is this analytical project management technique called?",
+          "options": [
+            "Critical path method",
+            "Financial variance analysis",
+            "Customer journey mapping",
+            "Market segmentation analysis"
+          ],
+          "correctAnswer": "Critical path method",
+          "Help": "The critical path method identifies the longest sequence of dependent tasks to determine project duration.",
+          "topic": "Project Management",
+          "difficulty": 2
+        },
+        {
+          "question": "An art movement emerging in the mid-20th century drew inspiration from popular culture, advertising, comic books, and mass-produced commercial products, incorporating them into vibrant works of fine art. What is this movement called?",
+          "options": [
+            "Pop Art",
+            "Abstract Expressionism",
+            "Neoclassicism",
+            "Impressionism"
+          ],
+          "correctAnswer": "Pop Art",
+          "Help": "Pop Art celebrated imagery and icons from mass media and consumer culture.",
+          "topic": "Art History",
+          "difficulty": 2
+        },
+        {
+          "question": "A soccer player kicks the ball high into the air from a corner flag toward a cluster of teammates and opponents positioned right in front of the opposing goal. What is this specific restart of play called?",
+          "options": [
+            "A corner kick",
+            "A penalty kick",
+            "A goal kick",
+            "A direct free kick"
+          ],
+          "correctAnswer": "A corner kick",
+          "Help": "A corner kick is awarded to the attacking team when the ball goes out of bounds over the goal line last touched by the defending team.",
+          "topic": "Soccer",
+          "difficulty": 2
+        },
+        {
+          "question": "A runner in track and field places both hands on the track behind the starting line, rests one knee on the ground, and waits for the starting pistol while elevating the hips. What is this starting posture called?",
+          "options": [
+            "A crouching start",
+            "A standing start",
+            "A blocks start",
+            "A sprinter start"
+          ],
+          "correctAnswer": "A blocks start",
+          "Help": "Sprinters use starting blocks for optimal explosive power and acceleration out of the blocks.",
+          "topic": "Track and field",
+          "difficulty": 2
+        },
+        {
+          "question": "A financial analyst calculates the ratio of a company's current assets to its current liabilities to determine its ability to cover short-term obligations. What is this standard liquidity metric called?",
+          "options": [
+            "The quick ratio",
+            "The current ratio",
+            "The solvency ratio",
+            "The liquidity margin"
+          ],
+          "correctAnswer": "The current ratio",
+          "Help": "The current ratio measures short-term liquidity by comparing all current assets to all current liabilities.",
+          "topic": "Finance",
+          "difficulty": 2
+        },
+        {
+          "question": "A tennis player hits a ball so that it bounces high near the baseline, forcing the opponent to retreat deep behind the court to return it. What is this tactical high-arcing shot called?",
+          "options": [
+            "A lob",
+            "A drive",
+            "A drop shot",
+            "A smash"
+          ],
+          "correctAnswer": "A lob",
+          "Help": "A lob sends the ball high into the air over the opponent's head to push them back.",
+          "topic": "Tennis",
+          "difficulty": 2
+        },
+        {
+          "question": "An artist pours liquid bronze into a hollow ceramic mold, lets it cool, and then breaks away the outer shell to reveal a detailed metal sculpture. What traditional sculptural casting process is this?",
+          "options": [
+            "Lost-wax casting",
+            "Sand-mold carving",
+            "Direct metal welding",
+            "Relief stamping"
+          ],
+          "correctAnswer": "Lost-wax casting",
+          "Help": "Lost-wax casting is a classic technique used to produce intricate metal sculptures from a wax original.",
+          "topic": "Visual Arts",
+          "difficulty": 2
+        },
+        {
+          "question": "A business leader hosts an open forum where employees can voice concerns, ask questions directly to executives, and participate in company-wide problem solving. What organizational communication approach is this?",
+          "options": [
+            "Town hall meeting",
+            "Cascading memo system",
+            "Performance review session",
+            "Direct chain of command"
+          ],
+          "correctAnswer": "Town hall meeting",
+          "Help": "Town hall meetings foster transparent, two-way communication between leadership and staff.",
+          "topic": "Business Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A photographer attaches a specialized lens element that magnifies tiny subjects, allowing the camera to capture extreme close-ups of insects and flower petals in sharp detail. What is this lens type called?",
+          "options": [
+            "A macro lens",
+            "A wide-angle lens",
+            "A telephoto converter",
+            "A prime optic lens"
+          ],
+          "correctAnswer": "A macro lens",
+          "Help": "Macro lenses are designed specifically for close-up photography at a 1:1 reproduction ratio or greater.",
+          "topic": "Photography",
+          "difficulty": 2
+        },
+        {
+          "question": "A project manager creates a clear visual matrix that assigns project tasks to specific team members, explicitly designating who is responsible, accountable, consulted, and informed. What is this project governance matrix called?",
+          "options": [
+            "A RACI chart",
+            "A WBS breakdown",
+            "A PERT diagram",
+            "A milestone log"
+          ],
+          "correctAnswer": "A RACI chart",
+          "Help": "A RACI chart clarifies roles and responsibilities across a project team to prevent confusion.",
+          "topic": "Project Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A soccer player uses the sole of the boot to trap and stop a fast-moving ground pass instantly, keeping the ball close to the body under tight defensive pressure. What fundamental skill is demonstrated?",
+          "options": [
+            "Trapping the ball",
+            "Shielding the opponent",
+            "Dribbling past defenders",
+            "Volleying on the run"
+          ],
+          "correctAnswer": "Trapping the ball",
+          "Help": "Trapping allows a player to gain control of a moving ball quickly using various body parts.",
+          "topic": "Soccer",
+          "difficulty": 2
+        },
+        {
+          "question": "An investor purchases a portfolio of short-term government debt securities that mature in less than a year to preserve capital while earning modest interest. What category of low-risk investments are these?",
+          "options": [
+            "Cash equivalents",
+            "Growth equities",
+            "Venture capitals",
+            "Derivative contracts"
+          ],
+          "correctAnswer": "Cash equivalents",
+          "Help": "Cash equivalents and money market instruments are highly liquid, low-risk short-term debt securities.",
+          "topic": "Finance",
+          "difficulty": 2
+        },
+        {
+          "question": "An artist presses a heavy wooden roller over a inked carved wooden block to transfer an image onto a sheet of handmade paper. What traditional relief printmaking process is this?",
+          "options": [
+            "Woodcut printing",
+            "Engraving process",
+            "Screen printing method",
+            "Etching press technique"
+          ],
+          "correctAnswer": "Woodcut printing",
+          "Help": "Woodcut is a relief printmaking method where an artist carves an image into the surface of a block of wood.",
+          "topic": "Art Printmaking",
+          "difficulty": 2
+        },
+        {
+          "question": "A tennis player strikes an incoming ball out of the air near the net with a quick, punchy downward motion to direct it sharply into the opponent's court. What is this aggressive overhead stroke called?",
+          "options": [
+            "An overhead smash",
+            "A baseline drive",
+            "A defensive drop shot",
+            "A crosscourt volley"
+          ],
+          "correctAnswer": "An overhead smash",
+          "Help": "An overhead smash is hit similar to a serve when an opponent plays a high, looping ball near the net.",
+          "topic": "Tennis Tactics",
+          "difficulty": 2
+        },
+        {
+          "question": "A project manager establishes a formal process to review, evaluate, and approve or reject any alterations to the project's original scope or deliverables. What is this administrative procedure called?",
+          "options": [
+            "Change control system",
+            "Risk mitigation matrix",
+            "Deliverable audit workflow",
+            "Quality assurance protocol"
+          ],
+          "correctAnswer": "Change control system",
+          "Help": "A change control system ensures that all modifications to project scope are formally documented and evaluated.",
+          "topic": "Project Management",
+          "difficulty": 2
+        },
+        {
+          "question": "A golfer addresses the ball on a sloping hillside lie, adjusting their stance and club selection to compensate for the uneven ground before making the swing. What specific skill is being applied?",
+          "options": [
+            "Managing uneven lies",
+            "Executing a bunker shot",
+            "Reading putting greens",
+            "Adjusting tee height"
+          ],
+          "correctAnswer": "Managing uneven lies",
+          "Help": "Playing shots from slopes requires stance adjustments to maintain balance and strike the ball cleanly.",
+          "topic": "Golf Skills",
+          "difficulty": 2
+        },
+        {
+          "question": "An artist adds white pigment to a pure red paint to lighten its overall value and create a soft, pastel pink effect. What is this resulting lighter version of the color called?",
+          "options": [
+            "A color tint",
+            "A color shade",
+            "A neutral tone",
+            "A primary hue"
+          ],
+          "correctAnswer": "A color tint",
+          "Help": "A tint is created by mixing a color with white, whereas a shade is created by mixing it with black.",
+          "topic": "Color Theory",
+          "difficulty": 2
+        },
+        {
+          "question": "A soccer player kicks the ball high across the penalty area from a wide position on the field to create a scoring opportunity for teammates in the center. What is this tactical cross called?",
+          "options": [
+            "A wing cross",
+            "A direct corner",
+            "A blind clearance",
+            "A central chip"
+          ],
+          "correctAnswer": "A wing cross",
+          "Help": "A cross is a long-range pass delivered from the flanks into the penalty box to create goal-scoring chances.",
+          "topic": "Soccer Tactics",
+          "difficulty": 2
+        },
+        {
+          "question": "A business team uses a large whiteboard to brainstorm every potential operational bottleneck, economic downturn, and supplier delay that could jeopardize their upcoming product launch. What risk management activity are they performing?",
+          "options": [
+            "Risk identification",
+            "Risk response planning",
+            "Quality assurance auditing",
+            "Value engineering analysis"
+          ],
+          "correctAnswer": "Risk identification",
+          "Help": "Identifying and listing potential threats is the initial step of risk management.",
+          "topic": "Risk management",
+          "difficulty": 2
+        }
+      ]
+    }
+  ],
+  "displayName": "Acalympics: Electives"
+}

@@ -283,7 +283,7 @@
         {
           "question": "Items that can be traced back to living things are called:",
           "options": ["Synthetic materials", "Organic materials", "Inorganic materials", "Polymers"],
-          "correctAnswer": "Organic Materials",
+          "correctAnswer": "Organic materials",
           "Help": "Derived from plant or animal matter."
         },
         {
@@ -475,13 +475,13 @@
         {
           "question": "Another name for a town house is:",
           "options": ["Row house", "Duplex", "Bungalow", "Condominium"],
-          "correctAnswer": "row house",
+          "correctAnswer": "Row house",
           "Help": "Multi-family home sharing side walls."
         },
         {
           "question": "The supports at the ends of bridges are called:",
           "options": ["Piers", "Abutments", "Footings", "Columns"],
-          "correctAnswer": "abutments",
+          "correctAnswer": "Abutments",
           "Help": "Structures that hold back earth and support the bridge ends."
         },
         {
@@ -535,13 +535,13 @@
         {
           "question": "A common use of calipers is to measure:",
           "options": ["Cylindrical objects", "Flat surfaces", "Angles", "Weight"],
-          "correctAnswer": "Calipers",
+          "correctAnswer": "Cylindrical objects",
           "Help": "Precision tool for measuring diameters or thickness."
         },
         {
           "question": "A transportation system is defined as one that:",
           "options": ["Produces goods", "Moves people or freight from origin to destination", "Regulates trade", "Calculates risk"],
-          "correctAnswer": "Transportation",
+          "correctAnswer": "Moves people or freight from origin to destination",
           "Help": "Enables the movement of items and individuals."
         },
         {
@@ -589,7 +589,7 @@
         {
           "question": "In house design, a den is characterized as:",
           "options": ["A room for cooking", "A storage area", "A quiet room for study, reading, or relaxing", "A space for exercise"],
-          "correctAnswer": "Den",
+          "correctAnswer": "A quiet room for study, reading, or relaxing",
           "Help": "A common multipurpose living area."
         },
         {

@@ -2,7 +2,56 @@
   "tests": [
     {
       "testName": "Acalympics",
-      "path": "../questions/Acalympics.json"
+      "path": "../questions/Acalympics.json",
+      "tag": "Acalympics"
+    },
+    {
+      "testName": "Acalympics English Language Arts Focus",
+      "displayName": "Acalympics: Language Arts",
+      "sourceTopic": "English Language Arts",
+      "path": "../questions/Acalympics-English-Language-Arts-Focus.json",
+      "questionCount": 100,
+      "tag": "Acalympics"
+    },
+    {
+      "testName": "Acalympics Science Focus",
+      "displayName": "Acalympics: Science",
+      "sourceTopic": "Science",
+      "path": "../questions/Acalympics-Science-Focus.json",
+      "questionCount": 100,
+      "tag": "Acalympics"
+    },
+    {
+      "testName": "Acalympics Mathematics Focus",
+      "displayName": "Acalympics: Mathematics",
+      "sourceTopic": "Mathematics",
+      "path": "../questions/Acalympics-Mathematics-Focus.json",
+      "questionCount": 100,
+      "tag": "Acalympics"
+    },
+    {
+      "testName": "Acalympics Social Studies Focus",
+      "displayName": "Acalympics: Social Studies",
+      "sourceTopic": "Social Studies",
+      "path": "../questions/Acalympics-Social-Studies-Focus.json",
+      "questionCount": 100,
+      "tag": "Acalympics"
+    },
+    {
+      "testName": "Acalympics Electives Focus",
+      "displayName": "Acalympics: Electives",
+      "sourceTopic": "Electives",
+      "path": "../questions/Acalympics-Electives-Focus.json",
+      "questionCount": 100,
+      "tag": "Acalympics"
+    },
+    {
+      "testName": "Acalympics Current Events Review",
+      "displayName": "Acalympics: Current Events Review (2023–2024)",
+      "sourceTopic": "Current Events",
+      "path": "../questions/Acalympics-Current-Events-Review.json",
+      "questionCount": 100,
+      "tag": "Acalympics"
     },
     {
       "testName": "Accounting",

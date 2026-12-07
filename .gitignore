@@ -1,0 +1,34 @@
+# Dependencies and local build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Firebase local tooling
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test runner output
+playwright-report/
+test-results/
+.kilo/
+.agents/
+PLAN.md
+skills-lock.json
